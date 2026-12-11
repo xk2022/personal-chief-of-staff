@@ -30,5 +30,6 @@
 | 2026-12-11        | `logs/` 由首席管家直接 commit 到 `main`；規範檔仍走 PR                                                     | 生效                                 |
 | 2026-12-10        | 董事長指定：XK SYSTEM 相關工作一律使用公司帳號 `system.xk2022`（Gmail／日曆／Drive）。私人、家庭、扶青維持 personal `imomi329`。此為「僅董事長指定時用公司帳號」之已指定情形 | 生效                                 |
 | 2026-12-11        | XK SYSTEM 自有私人公司 repo 可記載客戶真實姓名、專案名稱與金額（董事長核准）。不放寬本業（華威／遠雄）Air-Gap。UAT／測試帳密、token、金鑰不得寫入任何 git repo，改存 `system.xk2022` Drive 限權 Google Doc（僅與董事長共用、不開放連結分享），repo 只留文件連結。已 commit 的憑證仍留在 git 歷史，是否輪替由董事長決定 | 生效                                 |
+| 2026-12-11        | 集團名稱暫定「萬拓集團」（英文 WANTUO GROUP，創始科技線保留 XK／Xplore Kaleidoscope）；頂層架構 1＋6×8＝49 法人，採「藍圖由大到小、登記由小至大」分階段演進。存放於 `vision/group-vision.md`（GitHub）與 imomi329 Drive Google Doc（董事長選定 A＋C） | 待董事長確認（PR 未 merge）         |
 
 優先級順序（安全與健康、有日期的期限、家庭、工作）仍是 v0.1，待董事長確認，故不列入上表。
