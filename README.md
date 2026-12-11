@@ -1,7 +1,7 @@
 # personal-chief-of-staff
 
 私人幕僚長（Personal Chief of Staff）多代理人規則庫。
-本儲存庫**僅存放系統規則與作業協定**；個人明細、健康數據、財務帳本與業務檔案一律存放於外部雲端（Google Drive），嚴禁寫入本庫。
+本儲存庫存放**系統規則與作業協定**，以及董事長指定收錄之**集團願景文件**（`vision/`，2026-12-11 董事長選定）；個人明細、健康數據、財務帳本與業務檔案一律存放於外部雲端（Google Drive），嚴禁寫入本庫。
 
 ## 一、 指揮鏈與邊界（Chain of Command）
 
@@ -43,6 +43,8 @@ personal-chief-of-staff/
 │   └── publishing-producer.md     # 04 創作與資產：出版製作人（Amazon KDP 繪本、著色書企劃）
 ├── templates/                     # 標準作業範本庫
 │   └── weekly-review.md           # 每週跨領域復盤與排程標準範本
+├── vision/                        # 集團願景文件（董事長指定收錄）
+│   └── group-vision.md            # 萬拓集團願景與頂層架構藍圖
 └── logs/                          # 週期檢核、決策與狀態紀錄
     ├── weekly/                    # 每週獨立復盤紀錄（命名基準：YYYY-Www.md）
     ├── decision-log.md            # 重大決策與取捨脈絡
