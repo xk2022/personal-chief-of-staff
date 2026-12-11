@@ -47,6 +47,7 @@ personal-chief-of-staff/
 │   └── group-vision.md            # 萬拓集團願景與頂層架構藍圖
 └── logs/                          # 週期檢核、決策與狀態紀錄
     ├── weekly/                    # 每週獨立復盤紀錄（命名基準：YYYY-Www.md）
+    ├── daily/                     # 全體助理每日共編工作紀錄（命名基準：YYYY-MM-DD.md，UTC+8）
     ├── decision-log.md            # 重大決策與取捨脈絡
     ├── pending-items.md           # 跨週期懸而未決追蹤清單
     └── gpt-migration.md           # GPT 時期排程與資料待搬遷清單（轉軌完成後封存）
