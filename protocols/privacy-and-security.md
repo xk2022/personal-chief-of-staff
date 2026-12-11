@@ -31,7 +31,7 @@
 ## 隱私隔離與去識別化
 
 - 個人與家庭資料不進入公司 repo。
-- 要進入 `company-brain-docs` 時，只經 `external-angel/xk-interface.md` 做去識別化轉譯。
+- 要進入 `company-brain-docs` 時，只經企業介面窗口（`external-angel/business-interface.md`）做去識別化轉譯。
 - 轉譯須移除可識別個人、家庭、健康與財務的內容。欄位細項：待董事長定義。
 - 未完成去識別化，不得寫入公司 repo。
 
