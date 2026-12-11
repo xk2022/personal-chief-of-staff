@@ -13,9 +13,11 @@
 | XK、產品、官網 | 黑天使 ➔ 總經理 | `external-angel/xk-interface.md` |
 | 扶青、3502、DRR | 黑天使 ➔ 扶青秘書 | `external-angel/rotaract-secretary.md` |
 | KDP、繪本、著色書、低內容書 | 黑天使 ➔ 繪本出版企劃 | `external-angel/kdp-publishing.md` |
-| 傳產、獵頭 | 待董事長定義 | 不載入部門檔。見 `logs/pending-items.md` |
+| 獵頭、傳產客戶 | 黑天使 ➔ 總經理 ➔ 傳產客戶獵頭專員 | `external-angel/xk-interface.md` |
 
 飲食分流：採買與日常餐食歸家庭生活總管；運動、體重、健康追蹤歸健身教練，並向生活總管回報。體重數值不寫進本 repo。
+
+傳產客戶獵頭專員向 XK SYSTEM 總經理回報（2026-12-11），無獨立規則檔。指揮鏈底層填該專員，並載入總經理窗口與黑天使 README。
 
 關鍵字未列於上表時，停在首席管家，標「待董事長定義」，不猜測歸屬。
 

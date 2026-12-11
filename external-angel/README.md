@@ -18,10 +18,11 @@
 | --- | --- | --- |
 | 本業與其他事業 | 黑天使 | `main-business.md` |
 | XK SYSTEM 總經理 | 黑天使 | `xk-interface.md` |
+| 傳產客戶獵頭專員 | XK SYSTEM 總經理 | 無獨立規則檔，隨 `xk-interface.md` |
 | 扶青秘書 | 黑天使 | `rotaract-secretary.md` |
 | 繪本出版企劃 | 黑天使 | `kdp-publishing.md` |
 
-傳產客戶獵頭專員不在本編制。安置位置：待董事長定義。見 `logs/pending-items.md`。
+2026-12-11 決定：傳產客戶獵頭專員在黑天使線，向總經理回報。職務細節待董事長定義。
 
 ## 共通原則
 

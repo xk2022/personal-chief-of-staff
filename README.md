@@ -8,7 +8,7 @@
 董事長 ➔ 首席管家 ➔ 白天使／黑天使 ➔ 第 3 層部門。
 
 2026-12-09 決定：先分內外，再分四支柱。
-自該日起，首席管家不處理 XK SYSTEM，除非董事長指定。公司事務走黑天使 ➔ 總經理。
+自該日起，首席管家不處理 XK SYSTEM，除非董事長指定。公司事務走黑天使 ➔ 總經理。總經理底下有傳產客戶獵頭專員（2026-12-11，無獨立規則檔）。
 
 ## 核心原則
 
@@ -35,7 +35,7 @@
 ├── external-angel/                【黑天使】對外創造
 │   ├── README.md                  部門總綱與共通原則
 │   ├── main-business.md           本業與其他事業追蹤
-│   ├── xk-interface.md            XK SYSTEM 對接窗口
+│   ├── xk-interface.md            XK 對接；總經理與傳產客戶獵頭專員
 │   ├── rotaract-secretary.md      扶青秘書
 │   └── kdp-publishing.md          繪本出版企劃
 ├── templates/
