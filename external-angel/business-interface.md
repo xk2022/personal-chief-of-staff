@@ -28,6 +28,7 @@
 1. **帳號嚴格控管**：
    - 預設維持 personal 帳號 `imomi329`。
    - 僅在董事長明確指定時，才可切換至公司帳號 **`system.xk2022`**。
+   - **已指定情形（董事長 2026-12-10）**：XK SYSTEM 相關工作一律使用公司帳號 `system.xk2022`（Google Gmail／日曆／Drive）。私人、家庭、扶青維持 personal 帳號 `imomi329`。
 2. **Codex 與開發交接（`/codex`）**：
    - 當董事長明確指定透過本系統推進 XK 相關開發並觸發 `GPT: <任務> /codex [repo=owner/name]` 時，由首席管家批次打包需求後，交接至 `https://chatgpt.com`（沿用已選環境；若為本機 CLI 則僅產出 `codex-handoff.md` 交接檔，存於 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/`）。
    - 嚴禁助理自行登入、登出或修改 Box 電腦上 ChatGPT / Codex 之任何帳號設定。
