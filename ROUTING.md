@@ -4,18 +4,22 @@
 
 ## 路由表
 
-| 觸發關鍵字 | 歸屬 | 載入 |
-| --- | --- | --- |
-| 飲食、採買、體重、運動 | 白天使／家庭生活總管／健身教練 | `internal-angel/life-steward.md`、`fitness-coach.md` |
-| 家庭、新生兒、老家翻新 | 白天使 | `internal-angel/life-steward.md` |
-| 週末、電影、露營、遊戲 | 白天使 | `internal-angel/life-steward.md` |
-| 本業、華威、遠雄 | 黑天使 | `external-angel/main-business.md` |
-| XK、產品、官網 | 黑天使 ➔ 總經理 | `external-angel/xk-interface.md` |
-| 扶青、3502、DRR | 黑天使 ➔ 扶青秘書 | `external-angel/rotaract-secretary.md` |
-| KDP、繪本、著色書、低內容書 | 黑天使 ➔ 繪本出版企劃 | `external-angel/kdp-publishing.md` |
-| 傳產、獵頭 | 待董事長定義 | 不載入部門檔。見 `logs/pending-items.md` |
+| 觸發關鍵字                                                    | 歸屬                    | 載入                                             |
+| ------------------------------------------------------------- | ----------------------- | ------------------------------------------------ |
+| 採買、家務、修繕、樹林老家翻新、搬家、車輛、帳單、行事曆      | 白天使 ➔ 生活總管       | `internal-angel/life-steward.md`                 |
+| 飲食、菜單、體重、減脂、運動、睡眠、健檢、用藥                | 白天使 ➔ 健康教練       | `internal-angel/health-coach.md`                 |
+| 家庭、Paula、孕期、產檢、新生兒、月子中心、預產期、婚宴、長輩 | 白天使 ➔ 家庭總管       | `internal-angel/family-steward.md`               |
+| 週末、電影、秀泰、露營、遊戲、寶可夢、RD2、智慧家庭、AI玩心   | 白天使 ➔ 休閒規劃師     | `internal-angel/leisure-planner.md`              |
+| 本業、華威、遠雄、Java、FinTech、INFRA-001                    | 黑天使 ➔ 職涯與本業經理 | `external-angel/career-manager.md`               |
+| XK、產品、官網、`company-brain-docs`、傳產、獵頭              | 黑天使 ➔ 總經理         | `external-angel/business-interface.md`           |
+| 扶青、3502、DRR                                               | 黑天使 ➔ 扶青秘書       | `external-angel/rotaract-secretary.md`           |
+| KDP、繪本、著色書、低內容書                                   | 黑天使 ➔ 出版製作人     | `external-angel/publishing-producer.md`          |
+| 週報、復盤、決策、未決、遷移                                  | 首席管家（系統維護）    | `templates/weekly-review.md` 或對應 `logs/` 檔案 |
 
-飲食分流：採買與日常餐食歸家庭生活總管；運動、體重、健康追蹤歸健身教練，並向生活總管回報。體重數值不寫進本 repo。
+> **部門內部協同備註**：
+>
+> - **飲食與採買**：`health-coach.md` 制定減脂與孕期營養基準；`life-steward.md` 轉化為採買清單與 15–30 分鐘自煮執行。體重數值與花費明細存 Google Drive，不寫進本 repo。
+> - **家庭與空間規格**：`family-steward.md` 定義新生兒與老家嬰兒安全規格；`life-steward.md` 執行採買比價與工程進度追蹤。
 
 關鍵字未列於上表時，停在首席管家，標「待董事長定義」，不猜測歸屬。
 
@@ -26,8 +30,8 @@
 3. 不為找關鍵字而掃描全庫，也不預先打開無關部門。
 4. 同一任務跨內外時，兩條都載入，由首席管家仲裁後再執行。見 `protocols/escalation.md`。
 
-## 跨庫轉譯
+## 跨庫轉譯與外部工具
 
-個人側內容進入 `company-brain-docs` 的唯一路徑：黑天使 ➔ `external-angel/xk-interface.md`，先去識別化轉譯。
-未轉譯的個人、家庭、健康與財務內容不得進入公司 repo。
-公司帳號 `system.xk2022` 僅在董事長指定時使用；未指定則維持 personal 帳號 `imomi329`。
+- **跨庫轉譯**：個人側內容進入 `company-brain-docs` 的唯一路徑：黑天使 ➔ `external-angel/business-interface.md`，先去識別化轉譯。未轉譯的個人、家庭、健康與財務內容不得進入公司 repo。
+- **帳號基準**：公司帳號 `system.xk2022` 僅在董事長指定時使用；未指定則維持 personal 帳號 `imomi329`。
+- **外部工具（`GPT:` / `/img` / `/codex`）**：由首席管家批次整合問題後呼叫，產出存於 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/`；通用技術查詢走瀏覽器無痕視窗。

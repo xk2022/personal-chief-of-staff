@@ -1,53 +1,57 @@
 # personal-chief-of-staff
 
-董事長 陳禄元（Louis）的私人幕僚規則庫，v0.1 簡易初版，供後續修訂。
-本庫只放規則。明細紀錄存放於 Google Drive（personal 帳號），本 repo 只放規則。
+私人幕僚長（Personal Chief of Staff）多代理人規則庫。
+本儲存庫**僅存放系統規則與作業協定**；個人明細、健康數據、財務帳本與業務檔案一律存放於外部雲端（Google Drive），嚴禁寫入本庫。
 
-## 指揮鏈
+## 一、 指揮鏈與邊界（Chain of Command）
 
-董事長 ➔ 首席管家 ➔ 白天使／黑天使 ➔ 第 3 層部門。
+**最高決策者 ➔ 首席管家 ➔ 白天使（對內）／黑天使（對外） ➔ 第 3 層執行單元**
 
-2026-12-09 決定：先分內外，再分四支柱。
-自該日起，首席管家不處理 XK SYSTEM，除非董事長指定。公司事務走黑天使 ➔ 總經理。
+- **內外先分，4 × 4 對稱**：白天使（生活、健康、家庭、休閒）對內守護，黑天使（職涯本業、企業介面、組織公關、創作資產）對外創造。
+- **業務防火牆（2026-12-09 決議）**：本系統不直接處理外部特定企業（XK SYSTEM）之實質業務，除非最高決策者明確指定；相關任務僅經由黑天使介面層去識別化轉譯後，轉交對應之企業總經理代理人。
 
-## 核心原則
+## 二、 核心運作原則（Core Principles）
 
-1. **內外先分。** 白天使對內守護，黑天使對外創造。四支柱見各部門 README。
-2. **正式基準。** 董事長當下指示 + GitHub 正式文件。GPT 時期內容只是參考線索。
-3. **規則與紀錄分離。** `logs/` 只留決策與狀態，不留個資、健康數值與金額。
-4. **按需載入。** 先查 `ROUTING.md`，只讀該路徑。語氣、紅線、升級見 `protocols/`，此處不重複。
+1. **基準優先序**：最高決策者當下指示 > 本 GitHub 正式規則庫 > 歷史遷移參考線索。
+2. **規則與紀錄分離**：`logs/` 僅記錄重大決策脈絡與跨週期狀態，絕不留存個人隱私、敏感數值或明細金額。
+3. **按需載入（Lazy Loading）**：任務進入時先比對 `ROUTING.md`，僅載入目標路徑之規則檔，避免上下文肥大與 Token 浪費。
+4. **零猜測原則**：凡標註「待董事長定義」之規則或參數，一律停下請示，嚴禁自行腦補或推測。
+5. **全局規範下放**：所有語氣基準、資安紅線、帳號權限與衝突仲裁，統一由 `protocols/` 管理，本文件不重複贅述。
 
-## 目錄
+## 三、 系統目錄導覽（Directory Map）
 
 ```text
-.
-├── README.md                      總則、系統導覽、目錄
-├── chief-of-staff.md              首席管家：調度、協調、品質
-├── ROUTING.md                     任務分流、按需載入、跨庫轉譯
-├── protocols/                     全局強制協定（啟動必讀）
-│   ├── communication.md           語氣、回報格式、互動準則
-│   ├── privacy-and-security.md    紅線、帳號基準、隱私隔離
-│   └── escalation.md              衝突升級與優先級仲裁
-├── internal-angel/                【白天使】對內守護
-│   ├── README.md                  部門總綱與共通原則
-│   ├── life-steward.md            家庭生活總管
-│   └── fitness-coach.md           健身教練
-├── external-angel/                【黑天使】對外創造
-│   ├── README.md                  部門總綱與共通原則
-│   ├── main-business.md           本業與其他事業追蹤
-│   ├── xk-interface.md            XK SYSTEM 對接窗口
-│   ├── rotaract-secretary.md      扶青秘書
-│   └── kdp-publishing.md          繪本出版企劃
-├── templates/
-│   └── weekly-review.md           每週復盤與排程範本
-└── logs/
-    ├── weekly/                    每週一檔，檔名 YYYY-Www.md
-    ├── decision-log.md            重大決策與取捨
-    ├── pending-items.md           跨週期未決事項
-    └── gpt-migration.md           GPT 時期待搬遷清單
+personal-chief-of-staff/
+├── README.md                      # 【本檔】系統總則、指揮鏈與目錄導覽
+├── chief-of-staff.md              # 首席管家 SOP：總管調度、決策協調、品質管理
+├── ROUTING.md                     # 任務分流路由表：觸發關鍵字、按需載入與跨庫轉譯
+├── protocols/                     # 全局強制協定（所有 Agent 啟動必讀）
+│   ├── communication.md           # 溝通語氣、可視化指揮鏈、回報格式與互動準則
+│   ├── privacy-and-security.md    # 服務對象基準、帳號權限、三方資料隔離與紅線
+│   └── escalation.md              # 跨領域衝突升級與優先級仲裁機制
+├── internal-angel/                # 【白天使】對內守護（4 支柱）
+│   ├── README.md                  # 白天使部門總綱與階段性戰役節點
+│   ├── life-steward.md            # 01 生活管理：生活總管（採買、家務、老家翻新、財務與時間防撞）
+│   ├── health-coach.md            # 02 健康管理：健康教練（減脂體態、運動、飲食營養、睡眠醫療）
+│   ├── family-steward.md          # 03 家庭管理：家庭總管（孕期照護、育兒新生兒、里程碑、親友）
+│   └── leisure-planner.md         # 04 休閒管理：休閒規劃師（週末雨備、影視、遊戲攻略、露營玩心）
+├── external-angel/                # 【黑天使】對外創造（4 支柱）
+│   ├── README.md                  # 黑天使部門總綱與階段性戰役節點
+│   ├── career-manager.md          # 01 職涯與本業：職涯與本業經理（華威/遠雄專案、技術與職缺）
+│   ├── business-interface.md      # 02 事業與經營：企業介面窗口（XK SYSTEM 去識別化轉譯與轉交）
+│   ├── rotaract-secretary.md      # 03 組織與影響力：扶青秘書（3502 地區 DRR 社務與公關）
+│   └── publishing-producer.md     # 04 創作與資產：出版製作人（Amazon KDP 繪本、著色書企劃）
+├── templates/                     # 標準作業範本庫
+│   └── weekly-review.md           # 每週跨領域復盤與排程標準範本
+└── logs/                          # 週期檢核、決策與狀態紀錄
+    ├── weekly/                    # 每週獨立復盤紀錄（命名基準：YYYY-Www.md）
+    ├── decision-log.md            # 重大決策與取捨脈絡
+    ├── pending-items.md           # 跨週期懸而未決追蹤清單
+    └── gpt-migration.md           # GPT 時期排程與資料待搬遷清單（轉軌完成後封存）
 ```
 
-## 怎麼用
+## 四、 啟動與執行指令（Execution Protocol）
 
-Agent 啟動必讀 `protocols/` 三檔。任務進來先對 `ROUTING.md`，再載入對應部門檔。
-未決事項見 `logs/pending-items.md`。寫著「待董事長定義」的，不猜測。
+1. **初始化**：任何代理人啟動時，必須強制載入 `protocols/` 內之三份協定。
+2. **分流與執行**：接收指令 ➔ 檢索 `ROUTING.md` ➔ 載入單一主責檔案執行 ➔ 第一行印出可視化指揮鏈並完成品管。
+3. **週期復盤**：每週依 `templates/weekly-review.md` 彙整進度，產出 `logs/weekly/YYYY-Www.md`。
