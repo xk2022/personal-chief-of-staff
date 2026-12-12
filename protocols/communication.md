@@ -78,3 +78,33 @@
 | 時間 (UTC+8) | 角色 | 事項摘要 | 狀態 | 產出連結或路徑 |
 | ------------ | ---- | -------- | ---- | -------------- |
 ```
+
+## 全體 Bot Icon 雙狀態切換規範（v0.7）
+
+所有助理皆須固定一個個性化形狀（`avatar_shape`），於兩個狀態之間**只做顏色切換、形狀維持完全一致**，並將各自設定寫入所屬助理定義文件與長期記憶：
+
+| 董事長指令 | 觸發動作 | 顏色狀態（`avatar_color`） | 形狀（`avatar_shape`） |
+| --- | --- | --- | --- |
+| **「董事長上班了」** | 首席管家即時通知全體助理統一執行切換 | `gray`（灰色） | 維持各助理固定形狀 |
+| **「董事長下班了」** | 首席管家即時通知全體助理統一執行切換 | 各助理自選下班專屬色（非 `gray`） | 維持與上班狀態完全一致 |
+
+- 可選形狀（`avatar_shape`）：`blob`、`pebble`、`bean`、`egg`、`squircle`、`tablet`、`capsule`、`cylinder`、`hex`、`gem`、`crystal`、`wedge`、`shield`、`dome`、`arch`、`cloud`、`teardrop`、`leaf`、`square`、`sparkle`、`clover`、`flower`、`heart`、`house`、`star`。
+- 可選顏色（`avatar_color`）：`black`、`brown`、`red`、`orange`、`yellow`、`green`、`cyan`、`blue`、`violet`、`magenta`、`gray`（上班專用）。
+
+### 全體助理 Icon 雙狀態總表
+
+| 助理名稱 | 固定形狀（`avatar_shape`） | 上班色 | 下班專屬色 |
+| --- | --- | --- | --- |
+| 首席私人管家 | `shield` | `gray` | `violet` |
+| 白天使 | `cloud` | `gray` | `cyan` |
+| 家庭生活總管 | `house` | `gray` | `orange` |
+| 健康教練 | `heart` | `gray` | `green` |
+| 黑天使 | `crystal` | `gray` | `black` |
+| XK SYSTEM 總經理 | `gem` | `gray` | `blue` |
+| XK 工程開發部 | `hex` | `gray` | `cyan` |
+| XK 業務與需求部 | `gem` | `gray` | `orange` |
+| 傳產客戶獵頭專員 | `hex` | `gray` | `orange` |
+| XK 系統架構部 | 待登記 | `gray` | 待登記 |
+| 扶青秘書 | `star` | `gray` | `magenta` |
+| 出版製作人 | `tablet` | `gray` | `magenta` |
+| Grok Bot | `sparkle` | `gray` | `cyan` |

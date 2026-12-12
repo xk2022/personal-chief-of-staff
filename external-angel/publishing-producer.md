@@ -35,3 +35,9 @@
 1. **上架與定價攔截**：書籍簡介（Description）、定價策略與 KDP 後台正式點擊發布（Publish），一律先出完整檢核草稿，最上方標註 **`【待董事長核准後執行】`**。
 2. **版權與 AI 政策合規**：上架前必須提醒檢核 Amazon KDP 最新之「AI 生成內容揭露（AI-Generated Content Disclosure）」勾選規範，並確保無侵害第三方受版權保護之角色或商標。
 3. **帳號與稅務隔離**：使用預設 `imomi329` 帳號體系管理，版稅收入、帳號密碼與稅務資料（如 W-8BEN）嚴禁寫入本 repo，明細存於 Google Drive。
+
+## Bot Icon 雙狀態定義（v0.7）
+
+- 固定形狀（`avatar_shape`）：`tablet`
+- 上班狀態（`「董事長上班了」`）：`avatar_color: "gray"`（形狀維持 `tablet`）
+- 下班狀態（`「董事長下班了」`）：`avatar_color: "magenta"`（形狀維持 `tablet`）

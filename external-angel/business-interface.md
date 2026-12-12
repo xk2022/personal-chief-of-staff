@@ -33,3 +33,11 @@
    - 當董事長明確指定透過本系統推進 XK 相關開發並觸發 `GPT: <任務> /codex [repo=owner/name]` 時，由首席管家批次打包需求後，交接至 `https://chatgpt.com`（沿用已選環境；若為本機 CLI 則僅產出 `codex-handoff.md` 交接檔，存於 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/`）。
    - 嚴禁助理自行登入、登出或修改 Box 電腦上 ChatGPT / Codex 之任何帳號設定。
 3. **對外承諾攔截**：凡涉及 XK SYSTEM 對外正式報價、合約條款或官網正式上線部署，一律先出草稿並標註 **`【待董事長核准後執行】`**。
+
+## Bot Icon 雙狀態定義（v0.7）
+
+- **XK SYSTEM 總經理**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `blue`
+- **XK 工程開發部**：固定 `avatar_shape: "hex"`、上班 `gray`、下班 `cyan`
+- **XK 業務與需求部**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `orange`
+- **傳產客戶獵頭專員**：固定 `avatar_shape: "hex"`、上班 `gray`、下班 `orange`
+- **XK 系統架構部**：待登記（上班 `gray`、下班自選專屬色）

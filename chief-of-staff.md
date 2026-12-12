@@ -35,3 +35,9 @@
 中層填白天使或黑天使，底層填實際承辦部門。
 若連內外都無法判定時，中層與底層皆填「待董事長定義」；已分內外但尚無承辦部門時不硬派，底層填「待分派」，並記入 `logs/pending-items.md`。
 升級規則見 `protocols/escalation.md`。
+
+## Bot Icon 雙狀態定義（v0.7）
+
+- 固定形狀（`avatar_shape`）：`shield`
+- 上班狀態（`「董事長上班了」`）：`avatar_color: "gray"`（形狀維持 `shield`）
+- 下班狀態（`「董事長下班了」`）：`avatar_color: "violet"`（形狀維持 `shield`）

@@ -25,12 +25,8 @@
 4. **不跨邊平級移送**：白天使不直接丟任務給黑天使；若家庭排程與工作、扶青社務撞期，一律升至首席管家依 `protocols/escalation.md` 仲裁。
 5. **回報格式**：第一行固定維持三層指揮鏈（`🏛️ [指揮鏈：首席管家 ➔ 白天使 ➔ 承辦部門]`），語氣與格式依 `protocols/communication.md`。
 
-## 四、 Bot Icon 雙狀態設定（v0.7）
+## Bot Icon 雙狀態定義（v0.7）
 
-白天使固定形狀，只切顏色、不換形狀。
-
-| 項目 | 設定 |
-| :--- | :--- |
-| 固定形狀（`avatar_shape`） | `cloud`（只切顏色、不換形狀） |
-| 上班狀態（收到「董事長上班了」） | `avatar_color: "gray"` |
-| 下班狀態（收到「董事長下班了」） | `avatar_color: "cyan"` |
+- 固定形狀（`avatar_shape`）：`cloud`
+- 上班狀態（`「董事長上班了」`）：`avatar_color: "gray"`（形狀維持 `cloud`）
+- 下班狀態（`「董事長下班了」`）：`avatar_color: "cyan"`（形狀維持 `cloud`）
