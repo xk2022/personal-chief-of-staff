@@ -78,3 +78,15 @@
 | 時間 (UTC+8) | 角色 | 事項摘要 | 狀態 | 產出連結或路徑 |
 | ------------ | ---- | -------- | ---- | -------------- |
 ```
+
+## 全體 Bot Icon 雙狀態切換規範（v0.7）
+
+所有助理皆須固定一個個性化形狀（`avatar_shape`），於兩個狀態之間**只做顏色切換、形狀維持完全一致**，並將各自設定寫入所屬助理定義文件與長期記憶：
+
+| 董事長指令 | 觸發動作 | 顏色狀態（`avatar_color`） | 形狀（`avatar_shape`） |
+| --- | --- | --- | --- |
+| **「董事長上班了」** | 首席管家即時通知全體助理統一執行切換 | `gray`（灰色） | 維持各助理固定形狀 |
+| **「董事長下班了」** | 首席管家即時通知全體助理統一執行切換 | 各助理自選下班專屬色（非 `gray`） | 維持與上班狀態完全一致 |
+
+- 可選形狀（`avatar_shape`）：`blob`、`pebble`、`bean`、`egg`、`squircle`、`tablet`、`capsule`、`cylinder`、`hex`、`gem`、`crystal`、`wedge`、`shield`、`dome`、`arch`、`cloud`、`teardrop`、`leaf`、`square`、`sparkle`、`clover`、`flower`、`heart`、`house`、`star`。
+- 可選顏色（`avatar_color`）：`black`、`brown`、`red`、`orange`、`yellow`、`green`、`cyan`、`blue`、`violet`、`magenta`、`gray`（上班專用）。
