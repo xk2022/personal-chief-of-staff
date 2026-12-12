@@ -36,7 +36,8 @@
 
 ## Bot Icon 雙狀態定義（v0.7）
 
-- **固定個性化形狀（`avatar_shape`）**：`待 XK SYSTEM 總經理自選`（上班／下班兩狀態形狀一致，僅切換顏色）
-- **「董事長上班了」狀態（`avatar_color`）**：`gray`
-- **「董事長下班了」狀態（`avatar_color`）**：`待 XK SYSTEM 總經理自選`
-- **備註**：已通告總經理及所轄開發部／業務與需求部／獵頭各自選定
+- **XK SYSTEM 總經理**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `blue`
+- **XK 工程開發部**：固定 `avatar_shape: "hex"`、上班 `gray`、下班 `cyan`
+- **XK 業務與需求部**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `orange`
+- **傳產客戶獵頭專員**：固定 `avatar_shape: "hex"`、上班 `gray`、下班 `orange`
+- **XK 系統架構部**：待登記（上班 `gray`、下班自選專屬色）

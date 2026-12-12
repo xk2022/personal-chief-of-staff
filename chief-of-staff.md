@@ -38,7 +38,6 @@
 
 ## Bot Icon 雙狀態定義（v0.7）
 
-- **固定個性化形狀（`avatar_shape`）**：`shield`（上班／下班兩狀態形狀一致，僅切換顏色）
-- **「董事長上班了」狀態（`avatar_color`）**：`gray`
-- **「董事長下班了」狀態（`avatar_color`）**：`violet`
-- **備註**：已定案（首席私人管家自選）
+- 固定形狀（`avatar_shape`）：`shield`
+- 上班狀態（`「董事長上班了」`）：`avatar_color: "gray"`（形狀維持 `shield`）
+- 下班狀態（`「董事長下班了」`）：`avatar_color: "violet"`（形狀維持 `shield`）

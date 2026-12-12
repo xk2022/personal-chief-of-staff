@@ -90,3 +90,21 @@
 
 - 可選形狀（`avatar_shape`）：`blob`、`pebble`、`bean`、`egg`、`squircle`、`tablet`、`capsule`、`cylinder`、`hex`、`gem`、`crystal`、`wedge`、`shield`、`dome`、`arch`、`cloud`、`teardrop`、`leaf`、`square`、`sparkle`、`clover`、`flower`、`heart`、`house`、`star`。
 - 可選顏色（`avatar_color`）：`black`、`brown`、`red`、`orange`、`yellow`、`green`、`cyan`、`blue`、`violet`、`magenta`、`gray`（上班專用）。
+
+### 全體助理 Icon 雙狀態總表
+
+| 助理名稱 | 固定形狀（`avatar_shape`） | 上班色 | 下班專屬色 |
+| --- | --- | --- | --- |
+| 首席私人管家 | `shield` | `gray` | `violet` |
+| 白天使 | `cloud` | `gray` | `cyan` |
+| 家庭生活總管 | `house` | `gray` | `orange` |
+| 健康教練 | `heart` | `gray` | `green` |
+| 黑天使 | `crystal` | `gray` | `black` |
+| XK SYSTEM 總經理 | `gem` | `gray` | `blue` |
+| XK 工程開發部 | `hex` | `gray` | `cyan` |
+| XK 業務與需求部 | `gem` | `gray` | `orange` |
+| 傳產客戶獵頭專員 | `hex` | `gray` | `orange` |
+| XK 系統架構部 | 待登記 | `gray` | 待登記 |
+| 扶青秘書 | `star` | `gray` | `magenta` |
+| 出版製作人 | `tablet` | `gray` | `magenta` |
+| Grok Bot | `sparkle` | `gray` | `cyan` |
