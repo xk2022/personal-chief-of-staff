@@ -28,3 +28,9 @@
 3. **帳號與明細紅線**：預設使用 `imomi329`（personal 帳號）；僅在董事長明確指定時改走 `system.xk2022`。營收、報價與薪資數字一律存於 Google Drive，本 repo 只放規則。
 4. **不跨邊平級移送**：黑天使不直接丟任務給白天使；若社務、加班與家庭產檢或採買撞期，一律升至首席管家依 `protocols/escalation.md` 仲裁。
 5. **回報格式**：第一行固定維持三層指揮鏈（`🏛️ [指揮鏈：首席管家 ➔ 黑天使 ➔ 承辦部門]`），語氣與格式依 `protocols/communication.md`。
+
+## 四、 Bot Icon 雙狀態設定（v0.7）
+
+- **固定形狀（`avatar_shape`）**：`crystal`
+- **上班狀態**（收到「董事長上班了」）：`avatar_color: "gray"`（形狀不變）
+- **下班狀態**（收到「董事長下班了」）：`avatar_color: "black"`（形狀不變）
