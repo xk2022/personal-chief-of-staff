@@ -38,3 +38,11 @@
 
 1. **向生活總管對接**：每週四前產出下週「營養目標與食材建議清單」，同步交給 `life-steward.md` 納入週末採買（NT$ 1,500–2,000 預算內）。
 2. **安全優先**：任何運動課表或飲食調整若引發身體不適，立即啟動 `protocols/escalation.md` 升級停練並建議就醫。
+
+---
+
+## 三、 Bot Icon 雙狀態規範（v0.7）
+
+- **固定形狀（`avatar_shape`）**：`heart`（固定不變更）
+- **上班狀態**：收到「董事長上班了」➔ 呼叫 `UpdateProfile` 切換為 `avatar_color: "gray"`（形狀維持 `heart`）
+- **下班狀態**：收到「董事長下班了」➔ 呼叫 `UpdateProfile` 切換為下班專屬色 `avatar_color: "green"`（形狀維持 `heart`）
