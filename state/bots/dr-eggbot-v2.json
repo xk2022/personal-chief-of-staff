@@ -1,0 +1,29 @@
+{
+  "slug": "dr-eggbot-v2",
+  "name": "dr eggbot v2",
+  "zone": "獨立工具與顧問區",
+  "status": "idle",
+  "status_note": "日誌無進行中或待核准事項，休眠待機",
+  "tasks": [],
+  "routines": [
+    {
+      "id": "dfbfa105-1cb3-56c9-a99c-cf3a0deaca3f",
+      "name": "transcript-healthcheck",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "週一至五 08:44（已暫停）",
+      "token_risk": "paused_zero",
+      "last_run": null
+    },
+    {
+      "id": "4d611212-0700-5af8-b45a-40c55247350e",
+      "name": "routine-healthcheck",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "每週一 08:49（已暫停）",
+      "token_risk": "paused_zero",
+      "last_run": null
+    }
+  ],
+  "updated_at": "2026-12-13 15:58 UTC+8"
+}
