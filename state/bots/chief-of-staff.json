@@ -8,7 +8,7 @@
   "routines": [
     {
       "id": "automation-1797043525820",
-      "name": "每日早晨信箱重點簡報",
+      "name": "平日早晨信箱重點簡報",
       "state": "enabled",
       "trigger_type": "recurring_cron",
       "schedule_label": "週一至五 08:00（CRON_TZ=Asia/Taipei 0 8 * * 1-5）",
