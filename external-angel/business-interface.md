@@ -40,4 +40,7 @@
 - **XK 工程開發部**：固定 `avatar_shape: "hex"`、上班 `gray`、下班 `cyan`
 - **XK 業務與需求部**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `orange`
 - **傳產客戶獵頭專員**：固定 `avatar_shape: "hex"`、上班 `gray`、下班 `orange`
-- **XK 系統架構部**：待登記（上班 `gray`、下班自選專屬色）
+- **XK 系統架構部**：固定 `avatar_shape: "arch"`、上班 `gray`、下班 `blue`
+- **XK 設計部**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `blue`
+- **XK 品保與資安部**：固定 `avatar_shape: "shield"`、上班 `gray`、下班 `cyan`
+- **XK 維運商務部**：固定 `avatar_shape: "gem"`、上班 `gray`、下班 `blue`

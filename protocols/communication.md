@@ -104,7 +104,11 @@
 | XK 工程開發部 | `hex` | `gray` | `cyan` |
 | XK 業務與需求部 | `gem` | `gray` | `orange` |
 | 傳產客戶獵頭專員 | `hex` | `gray` | `orange` |
-| XK 系統架構部 | 待登記 | `gray` | 待登記 |
+| XK 系統架構部 | `arch` | `gray` | `blue` |
+| XK 設計部 | `gem` | `gray` | `blue` |
+| XK 品保與資安部 | `shield` | `gray` | `cyan` |
+| XK 維運商務部 | `gem` | `gray` | `blue` |
 | 扶青秘書 | `star` | `gray` | `magenta` |
 | 出版製作人 | `tablet` | `gray` | `magenta` |
 | Grok Bot | `sparkle` | `gray` | `cyan` |
+| dr eggbot v2（唯讀健檢顧問） | `egg` | `gray` | `cyan` |
