@@ -32,6 +32,6 @@
 
 ## 跨庫轉譯與外部工具
 
-- **跨庫轉譯**：個人側內容進入 `company-brain-docs` 的唯一路徑：黑天使 ➔ `external-angel/business-interface.md`，先去識別化轉譯。未轉譯的個人、家庭、健康與財務內容不得進入公司 repo。
+- **跨庫轉譯**：黑天使 ➔ `external-angel/business-interface.md` 去識別化 ➔ `xplore-kaleidoscope/20_memory/00_INBOX/pending/` ➔ XK SYSTEM 總經理依 `TASK_INTAKE_GATE` 去重、立案與派工。`company-brain-docs` 是法典庫，不是收件匣。個人、家庭、健康與私人財務明細不得進入公司 repo。
 - **帳號基準**：公司帳號 `system.xk2022` 僅在董事長指定時使用；未指定則維持 personal 帳號 `imomi329`。
 - **外部工具（`GPT:` / `/img` / `/codex`）**：由首席管家批次整合問題後呼叫，產出存於 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/`；通用技術查詢走瀏覽器無痕視窗。
