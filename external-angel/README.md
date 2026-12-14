@@ -1,5 +1,22 @@
 # 曜衡 APEX｜黑天使（External Angel）
 
+## 日常交辦入口
+
+董事長可直接找專業主責，不必先經 Alfred 或 APEX。按交付物與責任矩陣分工；歸屬不清先由 APEX 判定，跨白／黑天使或優先順序衝突再交 Alfred。授權只依 `protocols/permission-matrix.md`，直接交辦不等於外發、付款或公司操作授權。
+
+| 主責 | 日常交付物 | 現行角色卡 |
+| --- | --- | --- |
+| 職涯與本業經理 | 職涯方案、本業進度摘要與通用技術研究（嚴守本業 Air-Gap） | `external-angel/career-manager.md` |
+| 企業介面窗口 | 去識別化需求交接包；依既有授權投正式待處理收件匣，總經理才去重、建單與派工 | `external-angel/business-interface.md` |
+| 扶青秘書 | 扶青公告、信件與活動草稿；未核准不發 | `external-angel/rotaract-secretary.md` |
+| 出版製作人 | 出版企劃與內容製作方案；上架、定價及商業承諾先核准 | `external-angel/publishing-producer.md` |
+
+本目錄保留原有多 Bot 分工，不要求對稱於白天使主控板的治理系統。責任分工按需查 `external-angel/governance/responsibility-matrix.md`；其餘 v2 設計、`audits/` 稽核及 `protocols/` 應變文件保留原位，相關問題才查閱，不列為日常接單前置；事件停手與通報仍依既有安全協定。
+
+## 保留的黑天使 v2 設計草案
+
+以下保留既有設計內容供後續整理；擬議目錄、獨立權限分級、Campaign 及驗收關卡不作為現行日常接單要求。日常路徑以上表及根目錄 `ROUTING.md` 為準，授權以共用矩陣為準；本次修訂不宣告 v2 上線，也不變更 Bot 設定或排程。
+
 - **檔案路徑**：`external-angel/README.md`
 - **系統版本**：v2.0
 - **英文名稱**：APEX External Angel Operating System
