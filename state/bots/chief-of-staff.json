@@ -3,44 +3,8 @@
   "name": "掌樞｜首席私人管家",
   "zone": "指揮中樞",
   "status": "pending_approval",
-  "status_note": "6 筆守則 PR 待董事長合併；12/14–12/15 省 token 模式（只做效能優化／Little Me／御品園）",
+  "status_note": "PR #16–#22 已於 2026-12-14 合併；剩樹林翻新預算表待董事長回覆；12/14–12/15 省 token 模式",
   "tasks": [
-    {
-      "title": "統一「企業介面窗口」命名（ROUTING）",
-      "status": "待核准",
-      "ref": "PR #16",
-      "updated_at": "2026-12-14 09:48 UTC+8"
-    },
-    {
-      "title": "ROUTING 雙角色命中載入規則",
-      "status": "待核准",
-      "ref": "PR #17",
-      "updated_at": "2026-12-14 09:50 UTC+8"
-    },
-    {
-      "title": "README 歷史決議收斂至 logs/decision-log.md",
-      "status": "待核准",
-      "ref": "PR #18",
-      "updated_at": "2026-12-14 09:51 UTC+8"
-    },
-    {
-      "title": "GPT 轉交路徑去寫死",
-      "status": "待核准",
-      "ref": "PR #19",
-      "updated_at": "2026-12-14 09:53 UTC+8"
-    },
-    {
-      "title": "守則第二批修正（採購額度註記、去識別化預設黑名單、ChatGPT Pro 到期追蹤）",
-      "status": "待核准",
-      "ref": "PR #20",
-      "updated_at": "2026-12-14 09:58 UTC+8"
-    },
-    {
-      "title": "chief-of-staff.md 新增自主治理章節＋掌樞定名",
-      "status": "待核准",
-      "ref": "PR #21",
-      "updated_at": "2026-12-14 10:25 UTC+8"
-    },
     {
       "title": "樹林老家翻新預算與時程表",
       "status": "待董事長回覆",
@@ -68,5 +32,5 @@
       "last_run": null
     }
   ],
-  "updated_at": "2026-12-14 10:35 UTC+8"
+  "updated_at": "2026-12-14 11:10 UTC+8"
 }
