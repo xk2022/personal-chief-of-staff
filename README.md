@@ -107,5 +107,5 @@
 
 1. **初始化**：任何代理人啟動時，必須強制載入 `protocols/` 內之四份啟動必讀協定（`identity.md`、`communication.md`、`privacy-and-security.md`、`escalation.md`）。
 2. **分流與執行**：接收指令 ➔ 依 `ROUTING.md` 確認交付物及主責 ➔ 核對共用權限矩陣與角色停手線 ➔ 載入必要角色卡執行。每筆回報主責、交付物、停手線；第一行保留可視化指揮鏈，不表示必須逐級轉交。
-3. **每日紀錄**：任務推進、跨部門交接或狀態異動時，依 `protocols/communication.md` 規定寫入每日工作紀錄。
+3. **工作紀錄回寫**：重要決策、卡住需要交接、成果交付或驗收時，由主責依 `protocols/communication.md` 更新獲准的原工單或索引；日常小步驟、草稿往返或狀態沒變，不另寫一份。
 4. **週期復盤**：每週依 `templates/weekly-review.md` 彙整進度，產出 `logs/weekly/YYYY-Www.md`。
