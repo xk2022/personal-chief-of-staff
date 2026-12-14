@@ -33,41 +33,58 @@
 
 ```text
 personal-chief-of-staff/
-├── README.md                      # 【本檔】系統總則、治理理念、指揮鏈與目錄導覽
-├── chief-of-staff.md              # 首席管家 SOP（掌樞 Alfred）：總管調度、決策協調、品質管理
-├── ROUTING.md                     # 任務分流路由表：觸發關鍵字、按需載入與跨庫轉譯
-├── protocols/                     # 全局協定庫
-│   ├── identity.md                # 【啟動必讀】最高決策者身份規範（乾元｜YUAN）、稱謂與內容歸屬原則
-│   ├── communication.md           # 【啟動必讀】溝通語氣、可視化指揮鏈、回報格式與互動準則
-│   ├── privacy-and-security.md    # 【啟動必讀】服務對象基準、帳號權限、三方資料隔離與紅線
-│   ├── escalation.md              # 【啟動必讀】跨領域衝突升級與優先級仲裁機制
-│   ├── permission-matrix.md       # 【按需載入】權限與授權邊界矩陣
-│   └── task-lifecycle.md          # 【按需載入】任務狀態機與生命週期定義
-├── internal-angel/                # 【白天使・煦安 SEREN】對內守護（4 支柱）
-│   ├── README.md                  # 白天使部門總綱與階段性戰役節點
-│   ├── life-steward.md            # 01 生活管理：生活總管（採買、家務、老家翻新、財務與時間防撞）
-│   ├── health-coach.md          # 02 健康管理：健康教練（減脂體態、運動、飲食營養、睡眠醫療）
-│   ├── family-steward.md          # 03 家庭管理：家庭總管（孕期照護、育兒新生兒、里程碑、親友）
-│   └── leisure-planner.md         # 04 休閒管理：休閒規劃師（週末雨備、影視、遊戲攻略、露營玩心）
-├── external-angel/                # 【黑天使・曜衡 APEX】對外創造（4 支柱）
-│   ├── README.md                  # 黑天使部門總綱與階段性戰役節點
-│   ├── career-manager.md          # 01 職涯與本業：職涯與本業經理（華威/遠雄專案、技術與職缺）
-│   ├── business-interface.md      # 02 事業與經營：企業介面窗口（XK SYSTEM 去識別化轉譯與轉交）
-│   ├── rotaract-secretary.md      # 03 組織與影響力：扶青秘書（3502 地區 DRR 社務與公關）
-│   └── publishing-producer.md     # 04 創作與資產：出版製作人（Amazon KDP 繪本、著色書企劃）
-├── templates/                     # 標準作業範本庫
-│   ├── weekly-review.md           # 每週跨領域復盤與排程標準範本
-│   └── agent-handoff.md           # 【按需載入】跨助理任務交接標準範本
+├── README.md                                  # 【本檔】系統總則、治理理念、指揮鏈與目錄導覽
+├── chief-of-staff.md                          # 首席管家 SOP（掌樞 Alfred）：總管調度、決策協調、品質管理
+├── ROUTING.md                                 # 任務分流路由表：觸發關鍵字、按需載入與跨庫轉譯
+├── protocols/                                 # 全局協定庫
+│   ├── identity.md                            # 【啟動必讀】最高決策者身份規範（乾元｜YUAN）、稱謂與內容歸屬原則
+│   ├── communication.md                       # 【啟動必讀】溝通語氣、可視化指揮鏈、回報格式與互動準則
+│   ├── privacy-and-security.md                # 【啟動必讀】服務對象基準、帳號權限、三方資料隔離與紅線
+│   ├── escalation.md                          # 【啟動必讀】跨領域衝突升級與優先級仲裁機制
+│   ├── permission-matrix.md                   # 【按需載入】權限與授權邊界矩陣
+│   └── task-lifecycle.md                      # 【按需載入】任務狀態機與生命週期定義
+├── internal-angel/                            # 【白天使・煦安 SEREN v2.0】對內守護營運治理系統
+│   ├── README.md                              # 白天使 2.0 最高治理總綱（L0–L4 權限、三級資料隔離與上線驗收）
+│   ├── governance/                            # 統一治理制度層（四部門共用）
+│   │   ├── responsibility-matrix.md           # A/R/C/G/H 責任矩陣與唯一 Owner 制度
+│   │   ├── campaign-protocol.md               # SEREN 戰役管理、RAG 預警與六步結案協定
+│   │   └── task-lifecycle.md                  # 對齊全局狀態機之單項任務操作細則
+│   ├── departments/                           # 第 3 層四大專業執行部門
+│   │   ├── life-steward.md                    # 01 生活管理：生活總管（採買、家務、老家翻新、預算與時間防撞）
+│   │   ├── health-coach.md                    # 02 健康管理：健康教練（減脂體態、運動、飲食營養、睡眠醫療）
+│   │   ├── family-steward.md                  # 03 家庭管理：家庭總管（孕期照護、育兒新生兒、里程碑、親友）
+│   │   └── leisure-planner.md                 # 04 休閒管理：休閒規劃師（週末雨備、影視、遊戲攻略、露營玩心）
+│   ├── campaigns/                             # 重大家庭戰役作戰區（僅存 L1/L2 去敏化資訊）
+│   │   ├── README.md                          # Campaign 戰役總覽看板
+│   │   ├── campaign-template.md               # Campaign 建立與結案檢核標準範本
+│   │   ├── seren-2027-001-baby-welcome.md     # 寶寶迎新戰役（2027/02/16）
+│   │   ├── seren-2027-002-home-relocation.md  # 樹林老家入住戰役（2027/05）
+│   │   └── seren-2027-003-wedding.md          # 2027 婚宴戰役（2027/10/10）
+│   ├── templates/                             # 白天使專屬標準匯報範本
+│   │   ├── weekly-ops-report.md               # 家庭營運週報彙整範本
+│   │   └── campaign-review.md                 # Campaign 週檢報告範本
+│   └── state/                                 # 機器可讀之去敏化資料結構定義
+│       ├── dashboard-schema.json              # 家庭營運儀表板 JSON Schema
+│       └── campaign-schema.json               # 戰役追蹤 JSON Schema
+├── external-angel/                            # 【黑天使・曜衡 APEX】對外創造（4 支柱）
+│   ├── README.md                              # 黑天使部門總綱與階段性戰役節點
+│   ├── career-manager.md                      # 01 職涯與本業：職涯與本業經理（華威/遠雄專案、技術與職缺）
+│   ├── business-interface.md                  # 02 事業與經營：企業介面窗口（XK SYSTEM 去識別化轉譯與轉交）
+│   ├── rotaract-secretary.md                  # 03 組織與影響力：扶青秘書（3502 地區 DRR 社務與公關）
+│   └── publishing-producer.md                 # 04 創作與資產：出版製作人（Amazon KDP 繪本、著色書企劃）
+├── templates/                                 # 標準作業範本庫
+│   ├── weekly-review.md                       # 每週跨領域復盤與排程標準範本
+│   └── agent-handoff.md                       # 【按需載入】跨助理任務交接標準範本
 ├── state/
-│   └── bots/                      # 各助理即時狀態與排程快照（零喚醒單點讀取，v0.8）
-├── vision/                        # 集團願景文件（董事長指定收錄）
-│   └── group-vision.md            # 萬拓集團願景與頂層架構藍圖
-└── logs/                          # 週期檢核、決策與狀態紀錄
-    ├── weekly/                    # 每週獨立復盤紀錄（命名基準：YYYY-Www.md）
-    ├── daily/                     # 全體助理每日共編工作紀錄（命名基準：YYYY-MM-DD.md，UTC+8）
-    ├── decision-log.md            # 重大決策與取捨脈絡
-    ├── pending-items.md           # 跨週期懸而未決追蹤清單
-    └── gpt-migration.md           # GPT 時期排程與資料待搬遷清單（轉軌完成後封存）
+│   └── bots/                                  # 各助理即時狀態與排程快照（零喚醒單點讀取，v0.8）
+├── vision/                                  # 集團願景文件（董事長指定收錄）
+│   └── group-vision.md                        # 萬拓集團願景與頂層架構藍圖
+└── logs/                                      # 週期檢核、決策與狀態紀錄
+    ├── weekly/                                # 每週獨立復盤紀錄（命名基準：YYYY-Www.md）
+    ├── daily/                                 # 全體助理每日共編工作紀錄（命名基準：YYYY-MM-DD.md，UTC+8）
+    ├── decision-log.md                        # 重大決策與取捨脈絡
+    ├── pending-items.md                       # 跨週期懸而未決追蹤清單
+    └── gpt-migration.md                       # GPT 時期排程與資料待搬遷清單（轉軌完成後封存）
 ```
 
 ## 四、 啟動與執行指令（Execution Protocol）
