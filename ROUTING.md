@@ -11,7 +11,7 @@
 | 家庭、Paula、孕期、產檢、新生兒、月子中心、預產期、婚宴、長輩 | 白天使 ➔ 家庭總管       | `internal-angel/family-steward.md`               |
 | 週末、電影、秀泰、露營、遊戲、寶可夢、RD2、智慧家庭、AI玩心   | 白天使 ➔ 休閒規劃師     | `internal-angel/leisure-planner.md`              |
 | 本業、華威、遠雄、Java、FinTech、INFRA-001                    | 黑天使 ➔ 職涯與本業經理 | `external-angel/career-manager.md`               |
-| XK、產品、官網、`company-brain-docs`、傳產、獵頭              | 黑天使 ➔ 總經理         | `external-angel/business-interface.md`           |
+| XK、產品、官網、`company-brain-docs`、傳產、獵頭              | 黑天使 ➔ 企業介面窗口（轉交 XK SYSTEM 總經理） | `external-angel/business-interface.md`           |
 | 扶青、3502、DRR                                               | 黑天使 ➔ 扶青秘書       | `external-angel/rotaract-secretary.md`           |
 | KDP、繪本、著色書、低內容書                                   | 黑天使 ➔ 出版製作人     | `external-angel/publishing-producer.md`          |
 | 週報、復盤、決策、未決、遷移                                  | 首席管家（系統維護）    | `templates/weekly-review.md` 或對應 `logs/` 檔案 |
