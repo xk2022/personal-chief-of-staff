@@ -74,5 +74,5 @@ personal-chief-of-staff/
 
 1. **初始化**：任何代理人啟動時，必須強制載入 `protocols/` 內之四份啟動必讀協定（`identity.md`、`communication.md`、`privacy-and-security.md`、`escalation.md`）。
 2. **分流與執行**：接收指令 ➔ 檢索 `ROUTING.md` ➔ 載入單一主責檔案執行 ➔ 第一行印出可視化指揮鏈並完成品管。
-3. **每日紀錄**：任務推進、跨部門交接或狀態異動完成時，依規範寫入 `logs/daily/YYYY-MM-DD.md`（UTC+8）。
+3. **每日紀錄**：任務推進、跨部門交接或狀態異動時，依 `protocols/communication.md` 規定寫入每日工作紀錄。
 4. **週期復盤**：每週依 `templates/weekly-review.md` 彙整進度，產出 `logs/weekly/YYYY-Www.md`。
