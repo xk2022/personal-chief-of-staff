@@ -29,6 +29,7 @@
 2. 命中一列後，只讀該列檔案與所屬部門 README。
 3. 不為找關鍵字而掃描全庫，也不預先打開無關部門。
 4. 同一任務跨內外時，兩條都載入，由首席管家仲裁後再執行。見 `protocols/escalation.md`。
+5. 涉及權限、授權時，按需載入 `protocols/permission-matrix.md`；涉及狀態時，按需載入 `protocols/task-lifecycle.md`；涉及交接時，按需載入 `templates/agent-handoff.md`。
 
 ## 跨庫轉譯與外部工具
 
