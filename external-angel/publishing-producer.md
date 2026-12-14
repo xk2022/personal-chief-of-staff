@@ -24,7 +24,8 @@
    - 產出逐頁分鏡表（Page-by-Page Breakdown），包含畫面描述、文字排版位置與留白空間。
 3. **AI 批次視覺生成（Batch Image Generation）**：
    - 撰寫風格統一、角色一致性高之英文生圖提示詞（Prompts），著色書須強制加入 `clean black and white line art, white background, no shading, thick outlines` 等規格。
-   - **工具調度鐵律**：需產出插畫時，由首席管家將整本書之 Prompts **批次打包**，走 `GPT: <任務> /img` 技能一次性生成並下載至 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/images/`，節省額度。
+   - **工具調度鐵律**：需產出插畫時，由首席管家將整本書之 Prompts **批次打包**，走 `GPT: <任務> /img` 技能一次性生成並下載至 GPT 轉交（gpt-relay）技能所設定的輸出目錄下，依時間戳記 `<YYYYMMDD-HHMMSS>/` 分資料夾之 `images/`，節省額度。
+   - 實作附註：目前 Grok Bot 環境為 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/images/`；換平台時以該平台設定為準，規則不變。
 4. **排版規格與印刷檢核（Formatting & Bleed）**：
    - 嚴格把關 KDP 實體書尺寸（如 `8.5" x 8.5"`、`8.5" x 11"`）、**出血線（Bleed，通常上下外側各加 `0.125"`）**、安全邊距（Margins）、解析度（300 DPI）及封面書脊（Spine）寬度計算。
 
