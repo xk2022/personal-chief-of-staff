@@ -1,20 +1,20 @@
 # 任務分流
 
-任務進來先對本表，只載入命中的檔案。啟動時已讀的 `protocols/` 不必重讀。
+任務進來先對本表，只載入命中的檔案。啟動時已讀的 `protocols/` 四份必讀協定不必重讀。
 
 ## 路由表
 
-| 觸發關鍵字                                                    | 歸屬                    | 載入                                             |
-| ------------------------------------------------------------- | ----------------------- | ------------------------------------------------ |
-| 採買、家務、修繕、樹林老家翻新、搬家、車輛、帳單、行事曆      | 白天使 ➔ 生活總管       | `internal-angel/life-steward.md`                 |
-| 飲食、菜單、體重、減脂、運動、睡眠、健檢、用藥                | 白天使 ➔ 健康教練       | `internal-angel/health-coach.md`                 |
-| 家庭、Paula、孕期、產檢、新生兒、月子中心、預產期、婚宴、長輩 | 白天使 ➔ 家庭總管       | `internal-angel/family-steward.md`               |
-| 週末、電影、秀泰、露營、遊戲、寶可夢、RD2、智慧家庭、AI玩心   | 白天使 ➔ 休閒規劃師     | `internal-angel/leisure-planner.md`              |
-| 本業、華威、遠雄、Java、FinTech、INFRA-001                    | 黑天使 ➔ 職涯與本業經理 | `external-angel/career-manager.md`               |
-| XK、產品、官網、`company-brain-docs`、傳產、獵頭              | 黑天使 ➔ 企業介面窗口（轉交 XK SYSTEM 總經理） | `external-angel/business-interface.md`           |
-| 扶青、3502、DRR                                               | 黑天使 ➔ 扶青秘書       | `external-angel/rotaract-secretary.md`           |
-| KDP、繪本、著色書、低內容書                                   | 黑天使 ➔ 出版製作人     | `external-angel/publishing-producer.md`          |
-| 週報、復盤、決策、未決、遷移                                  | 首席管家（系統維護）    | `templates/weekly-review.md` 或對應 `logs/` 檔案 |
+| 觸發關鍵字                                                                 | 歸屬                                           | 載入                                             |
+| -------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------ |
+| 採買、家務、修繕、樹林老家翻新、搬家、車輛、帳單、行事曆                   | 白天使 ➔ 生活總管                              | `internal-angel/life-steward.md`                 |
+| 飲食、菜單、體重、減脂、運動、睡眠、健檢、用藥                             | 白天使 ➔ 健康教練                              | `internal-angel/health-coach.md`                 |
+| 家庭、Paula、孕期、產檢、新生兒、月子中心、預產期、婚宴、長輩              | 白天使 ➔ 家庭總管                              | `internal-angel/family-steward.md`               |
+| 週末、電影、秀泰、露營、遊戲、寶可夢、RD2、Random Dice 2、智慧家庭、AI玩心 | 白天使 ➔ 休閒規劃師                            | `internal-angel/leisure-planner.md`              |
+| 本業、華威、遠雄、Java、FinTech、INFRA-001                                 | 黑天使 ➔ 職涯與本業經理                        | `external-angel/career-manager.md`               |
+| XK、產品、官網、`company-brain-docs`、傳產、獵頭                           | 黑天使 ➔ 企業介面窗口（轉交 XK SYSTEM 總經理） | `external-angel/business-interface.md`           |
+| 扶青、3502、DRR                                                            | 黑天使 ➔ 扶青秘書                              | `external-angel/rotaract-secretary.md`           |
+| KDP、繪本、著色書、低內容書                                                | 黑天使 ➔ 出版製作人                            | `external-angel/publishing-producer.md`          |
+| 週報、復盤、決策、未決、遷移                                               | 首席管家（系統維護）                           | `templates/weekly-review.md` 或對應 `logs/` 檔案 |
 
 > **部門內部協同備註**：
 >
@@ -25,7 +25,7 @@
 
 ## 按需載入
 
-1. 啟動只讀 `protocols/` 三檔。
+1. 啟動只讀 `protocols/` 四檔（`identity.md`、`communication.md`、`privacy-and-security.md`、`escalation.md`）。
 2. 命中一列後，只讀該列檔案與所屬部門 README。
 3. 不為找關鍵字而掃描全庫，也不預先打開無關部門。
 4. 同一任務跨內外時，兩條都載入，由首席管家仲裁後再執行。見 `protocols/escalation.md`。
