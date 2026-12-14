@@ -30,7 +30,8 @@
    - 僅在董事長明確指定時，才可切換至公司帳號 **`system.xk2022`**。
    - **已指定情形（董事長 2026-12-10）**：XK SYSTEM 相關工作一律使用公司帳號 `system.xk2022`（Google Gmail／日曆／Drive）。私人、家庭、扶青維持 personal 帳號 `imomi329`。
 2. **Codex 與開發交接（`/codex`）**：
-   - 當董事長明確指定透過本系統推進 XK 相關開發並觸發 `GPT: <任務> /codex [repo=owner/name]` 時，由首席管家批次打包需求後，交接至 `https://chatgpt.com`（沿用已選環境；若為本機 CLI 則僅產出 `codex-handoff.md` 交接檔，存於 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/`）。
+   - 當董事長明確指定透過本系統推進 XK 相關開發並觸發 `GPT: <任務> /codex [repo=owner/name]` 時，由首席管家批次打包需求後，交接至 `https://chatgpt.com`（沿用已選環境；若為本機 CLI 則僅產出 `codex-handoff.md` 交接檔，存放於 GPT 轉交（gpt-relay）技能所設定的輸出目錄，依時間戳記 `<YYYYMMDD-HHMMSS>/` 分資料夾）。
+   - 實作附註：目前 Grok Bot 環境為 `/workspace/gpt-relay/<YYYYMMDD-HHMMSS>/`；換平台時以該平台設定為準，規則不變。
    - 嚴禁助理自行登入、登出或修改 Box 電腦上 ChatGPT / Codex 之任何帳號設定。
 3. **對外承諾攔截**：凡涉及 XK SYSTEM 對外正式報價、合約條款或官網正式上線部署，一律先出草稿並標註 **`【待董事長核准後執行】`**。
 
