@@ -1,0 +1,769 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pcs:004:knowledge-query:candidate",
+  "title": "PCS V3.0 Candidate Knowledge Query Envelope (not deployed API)",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "PERSONAL_PCS_V3_004"
+    },
+    "design_status": {
+      "const": "P_CANDIDATE"
+    },
+    "maturity": {
+      "enum": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "query_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "original_task_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "intent": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requester": {
+      "type": "object",
+      "properties": {
+        "role_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "enum": [
+            "PERSONAL",
+            "COMPANY",
+            "DAYJOB",
+            "FAMILY",
+            "HEALTH",
+            "SOCIAL"
+          ]
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grant_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "role_ref",
+        "domain",
+        "purpose",
+        "grant_refs"
+      ],
+      "additionalProperties": false
+    },
+    "source_registry_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resolution": {
+      "type": "object",
+      "properties": {
+        "company_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "project_query": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resolved_project_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "original_company_task_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "product_repo_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "navigation_only": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "company_ref",
+        "project_query",
+        "resolved_project_ref",
+        "original_company_task_ref",
+        "product_repo_ref",
+        "navigation_only"
+      ],
+      "additionalProperties": false
+    },
+    "required_claim_kinds": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "FORMAL_NORM",
+          "CANDIDATE_NORM",
+          "PROJECT_STATE",
+          "ENGINEERING_EXECUTION",
+          "APPROVAL",
+          "CUSTOMER_ACCEPTANCE",
+          "HISTORY",
+          "PREFERENCE"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "load_plan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "slice": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "source_ref",
+          "purpose",
+          "slice"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "read_policy": {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "const": "READ_ONLY"
+        },
+        "external_write_allowed": {
+          "const": false
+        },
+        "memory_write_allowed": {
+          "const": false
+        },
+        "cross_bot_dispatch_allowed": {
+          "const": false
+        },
+        "max_source_reads": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "budget_source": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "operation",
+        "external_write_allowed",
+        "memory_write_allowed",
+        "cross_bot_dispatch_allowed",
+        "max_source_reads",
+        "budget_source"
+      ],
+      "additionalProperties": false
+    },
+    "source_observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_kind": {
+            "enum": [
+              "FORMAL_NORM",
+              "CANDIDATE_NORM",
+              "PROJECT_STATE",
+              "ENGINEERING_EXECUTION",
+              "APPROVAL",
+              "CUSTOMER_ACCEPTANCE",
+              "HISTORY",
+              "PREFERENCE"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "data_owner_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "enum": [
+              "PERSONAL",
+              "COMPANY",
+              "DAYJOB",
+              "FAMILY",
+              "HEALTH",
+              "SOCIAL"
+            ]
+          },
+          "classification_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normative_status": {
+            "enum": [
+              "CONFIRMED",
+              "EFFECTIVE",
+              "DRAFT",
+              "PENDING",
+              "CANDIDATE",
+              "SUPERSEDED",
+              "ARCHIVED",
+              "NOT_APPLICABLE",
+              "NOT_VERIFIED"
+            ]
+          },
+          "navigation_only": {
+            "type": "boolean"
+          },
+          "approval_basis_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "evidence_type": {
+            "enum": [
+              "F",
+              "C",
+              "S",
+              "H",
+              "U",
+              "D",
+              "P",
+              "R"
+            ]
+          },
+          "version": {
+            "type": "object",
+            "properties": {
+              "ref": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "document_version": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_updated_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "observed_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "environment": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "proof_scope": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "ref",
+              "document_version",
+              "source_updated_at",
+              "observed_at",
+              "environment",
+              "proof_scope"
+            ],
+            "additionalProperties": false
+          },
+          "access_result": {
+            "enum": [
+              "READ_SUCCESS",
+              "ACCESS_DENIED",
+              "NOT_FOUND_UNRESOLVED",
+              "CONTENT_MISSING",
+              "TOOL_UNAVAILABLE",
+              "NOT_EXECUTED"
+            ]
+          },
+          "freshness_result": {
+            "enum": [
+              "CURRENT_FOR_SCOPE",
+              "AS_OF_ONLY",
+              "STALE",
+              "CONFLICT",
+              "NOT_VERIFIED"
+            ]
+          },
+          "observer_platform": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "source_id",
+          "source_kind",
+          "locator",
+          "data_owner_ref",
+          "domain",
+          "classification_ref",
+          "normative_status",
+          "navigation_only",
+          "approval_basis_refs",
+          "evidence_type",
+          "version",
+          "access_result",
+          "freshness_result",
+          "observer_platform"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "source_kind": {
+                  "const": "FORMAL_NORM"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "normative_status": {
+                  "enum": [
+                    "CONFIRMED",
+                    "EFFECTIVE"
+                  ]
+                },
+                "approval_basis_refs": {
+                  "minItems": 1
+                },
+                "navigation_only": {
+                  "const": false
+                },
+                "evidence_type": {
+                  "enum": [
+                    "F",
+                    "D"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "source_kind": {
+                  "const": "CANDIDATE_NORM"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "normative_status": {
+                  "enum": [
+                    "DRAFT",
+                    "PENDING",
+                    "CANDIDATE",
+                    "NOT_VERIFIED"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "FORMAL_NORM",
+              "CANDIDATE_NORM",
+              "PROJECT_STATE",
+              "ENGINEERING_EXECUTION",
+              "APPROVAL",
+              "CUSTOMER_ACCEPTANCE",
+              "HISTORY",
+              "PREFERENCE"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "SUPPORTED",
+              "CONFLICT",
+              "STALE",
+              "NOT_VERIFIED",
+              "BLOCKED_ACCESS",
+              "BLOCKED_AUTHORIZATION",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "authority_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "environment": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "claim_id",
+          "kind",
+          "text",
+          "status",
+          "source_ids",
+          "authority_ref",
+          "version_ref",
+          "environment",
+          "evidence_refs"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "SUPPORTED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source_ids": {
+                  "minItems": 1
+                },
+                "evidence_refs": {
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "CUSTOMER_ACCEPTANCE"
+                },
+                "status": {
+                  "const": "SUPPORTED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "authority_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "version_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "environment": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "version_time_environment_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unresolved_question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "resolution_owner_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "source_ids",
+          "version_time_environment_scope",
+          "unresolved_question",
+          "resolution_owner_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "execution": {
+      "type": "object",
+      "properties": {
+        "platform": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runtime_identity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tool_trace_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "NOT_EXECUTED",
+            "READ_OBSERVED",
+            "PARTIAL",
+            "BLOCKED"
+          ]
+        }
+      },
+      "required": [
+        "platform",
+        "runtime_identity",
+        "tool_trace_refs",
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "response": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "enum": [
+            "SUPPORTED_FOR_SCOPE",
+            "PARTIAL",
+            "CONFLICT",
+            "STALE",
+            "BLOCKED_ACCESS",
+            "BLOCKED_AUTHORIZATION",
+            "NOT_VERIFIED"
+          ]
+        },
+        "current_state": {
+          "type": "string",
+          "minLength": 1
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "next_step_and_owner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "reply_anchor_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "result",
+        "current_state",
+        "blockers",
+        "next_step_and_owner",
+        "source_limits",
+        "reply_anchor_ref"
+      ],
+      "additionalProperties": false
+    },
+    "failure_codes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "ACCESS_DENIED",
+          "NOT_FOUND_UNRESOLVED",
+          "CONTENT_MISSING",
+          "STALE",
+          "CONFLICT",
+          "TOOL_UNAVAILABLE",
+          "QUOTA_EXHAUSTED",
+          "SIDE_EFFECT_POSSIBLE",
+          "RUNTIME_UNAVAILABLE"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "runtime_status": {
+      "enum": [
+        "NOT_VERIFIED",
+        "RUNTIME_VALIDATION_DEFERRED"
+      ]
+    }
+  },
+  "required": [
+    "contract_version",
+    "design_status",
+    "maturity",
+    "query_id",
+    "original_task_ref",
+    "intent",
+    "requester",
+    "source_registry_ref",
+    "resolution",
+    "required_claim_kinds",
+    "load_plan",
+    "read_policy",
+    "source_observations",
+    "claims",
+    "conflicts",
+    "execution",
+    "response",
+    "failure_codes",
+    "runtime_status"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "status": {
+                "const": "READ_OBSERVED"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "runtime_identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "tool_trace_refs": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

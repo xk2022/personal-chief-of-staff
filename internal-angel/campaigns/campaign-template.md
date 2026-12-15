@@ -1,348 +1,43 @@
-# 白天使 SEREN｜Campaign 戰役建立與管理範本
+# SEREN Campaign 建立與管理範本
 
-- **檔案路徑**：`internal-angel/campaigns/campaign-template.md`
-- **系統版本**：v1.0
-- **英文名稱**：SEREN Campaign Management Template
-- **治理 Owner**：煦安 SEREN
-- **上級指揮單位**：掌樞 Alfred（首席管家）
-- **最高決策者**：董事長（乾元｜YUAN）
-- **適用範圍**：白天使四大部門及跨部門 Campaign。
-- **文件性質**：Campaign 開立、執行追蹤、週期檢討及結案範本。
-- **權威依據**：`governance/campaign-protocol.md`、`governance/task-lifecycle.md` 及全系統 `protocols/` 權威文件。
+> **P 可重用模板候選；PCS-ARCH-005／READ_ONLY・PLAN_ONLY。** 同一路徑供審核；不是原執行證據、live 狀態或已安裝配置。原始歷史未改；本投影不表示公開歷史已清除。
+> 原始固定來源：[source](https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/internal-angel/campaigns/campaign-template.md)；SHA-256 `3d6d778cd5f45198a4df5609aa8e38b4e0af92696e45a5f8cfce4f61a1b02e16`。非必要私值只由 Owner 在 live 或受控前像核對，不要求重新公開。
 
-> **治理與隱私聲明**：本範本只提供戰役管理紀錄結構，不另行定義 Campaign 治理制度、任務生命週期、授權權限及升級規則。遇有衝突，一律以上位權威文件為準。填寫實際戰役時，**嚴禁將 L3 個人健康、病歷、財務收支及親友個資寫入 GitHub（L3 明細僅存授權 Google Drive）**。
+本模板只定義填寫形狀；不給新授權、不預填私值、不建立真任務或排程。
 
-## 一、 Campaign 建立資料卡
+## 基本資料卡
 
-### 1.1 基本資料
+- Campaign ID：`SEREN-YYYY-NNN`
+- title / objective / scope：必要成果與不在範圍事項
+- owner：唯一 Overall Owner
+- governance_owner：SEREN
+- priority / status / rag：依 Campaign 專屬協定
+- start_date / due_date / timezone：必要時於受控內容填寫
+- departments / related_campaigns：部門及既有 Campaign ID
 
-| 欄位                  | 填寫內容                                               |
-| :-------------------- | :----------------------------------------------------- |
-| **Campaign ID**       | `SEREN-YYYY-NNN`                                       |
-| **Campaign 名稱**     | （清楚描述戰役目標）                                   |
-| **Campaign Owner**    | （唯一整體主責角色 `A`）                               |
-| **Governance Owner**  | 煦安 SEREN                                             |
-| **Approver**          | （依全局授權制度指定，涉及成本／對外／不可逆為董事長） |
-| **建立日期**          | `YYYY-MM-DD`（UTC+8）                                  |
-| **預計開始日期**      | `YYYY-MM-DD`                                           |
-| **預計完成日期**      | `YYYY-MM-DD`                                           |
-| **Campaign Priority** | `P0`／`P1`／`P2`／`P3`                                 |
-| **Campaign RAG**      | `Green`／`Amber`／`Red`                                |
-| **Campaign 狀態**     | （依 `governance/campaign-protocol.md` 定義）          |
-| **關聯部門**          | 生活／健康／家庭／休閒                                 |
-| **相關文件**          | （文件路徑或去敏化連結）                               |
+## 成功條件與工作結構
 
-### 1.2 Campaign 命名原則
+| 類型 | 必要欄位 |
+| --- | --- |
+| success_criteria | id、description、status、驗收來源 |
+| milestones | id、title、due_date、status、Owner |
+| tasks | 既有 task_id、owner、milestone_id；不複製完整任務 |
+| dependencies | id、description、status、前置條件／影響／Owner |
+| pending_approvals | id、description、status、approver_role、approval_date |
+| risks | id、description、impact、likelihood、mitigation、status |
+| review | last_reviewed_at、next_review_at、reviewer |
+| closure | status、evidence_location、closed_at、未完交接 |
 
-- 統一採用 **`SEREN-YYYY-NNN`**（例如：`SEREN-2027-001`｜寶寶迎新戰役、`SEREN-2027-002`｜樹林老家入住戰役、`SEREN-2027-003`｜2027 婚宴戰役）。
-- `Campaign ID` 必須唯一，已建立 ID 不得重複使用，已取消或結案的 Campaign 保留原始紀錄；**不得將 Task ID（`<角色單字>-YYYYMMDD-NN`）與 Campaign ID 混用**。
+## 維護與結案
 
-## 二、 戰役目標與成功定義
+Owner 更新必要里程碑、依賴、RAG、阻塞及待核准；每週或重大變更時檢討。記錄成果、成功條件驗收、可重用資產和改善。六項條件及六步結案由 Campaign 協定唯一管理。各 Task 的授權、狀態及結案按共用契約；不把 Campaign 狀態當作 Task 已執行。
 
-### 2.1 背景與成立原因
+## 機器可讀紀錄與來源
 
-- **檢核問題**：為什麼需要成立這場 Campaign？要解決什麼問題或達成什麼家庭目標？為什麼需要跨部門協作或集中管理？不成立 Campaign 可能造成什麼影響？
-- **背景說明**：（在此填寫）
+使用 Campaign schema 的必填、enum、Task ref pattern。data_classification 依資料內容設定；公開模板不放帳號、健康、私人日期、地點、財務或關係人數值。
 
-### 2.2 核心目標（Objective）
-
-- **Objective**：（用明確、可驗收的方式描述戰役最終目的）
-
-### 2.3 成功定義（Success Criteria）
-
-|  編號  | 成功條件 | 驗收方式 | 證據位置 |
-| :----: | :------- | :------- | :------- |
-| **S1** |          |          |          |
-| **S2** |          |          |          |
-| **S3** |          |          |          |
-| **S4** |          |          |          |
-
-> **驗收原則**：成功條件必須可以檢查；不以完成任務數量代替整體成果；**不以 AI 自行判斷取代家庭成員的意願確認**；未達成功條件時，不得僅因期限已到就宣告戰役完成。
-
-### 2.4 範圍界定（Scope）
-
-- **In Scope｜本戰役涵蓋**：（明確列出納入範圍）
-- **Out of Scope｜本戰役不涵蓋**：（明確列出排除範圍，避免 Campaign 無限制擴張）
-
-## 三、 戰役里程碑（Milestones）
-
-|  編號  | 里程碑       | 預計完成日 | 完成條件 | 負責角色 | 狀態 |
-| :----: | :----------- | :--------: | :------- | :------- | :--- |
-| **M1** | 需求確認     |            |          |          |      |
-| **M2** | 規劃完成     |            |          |          |      |
-| **M3** | 核心工作完成 |            |          |          |      |
-| **M4** | 成果整合     |            |          |          |      |
-| **M5** | 最終驗收     |            |          |          |      |
-| **M6** | 正式結案     |            |          |          |      |
-
-> **里程碑規則**：里程碑是 Campaign 管理節點，不是新的 Task 生命週期狀態；具有實際交付成果的工作應建立正式 Task；里程碑完成必須有相應證據；日期變更必須保留原始期限、修改原因及必要核准紀錄。
-
-## 四、 Campaign 子任務清單（Task Register）
-
-本表是 Campaign 與全局 Task 之間的關聯索引。每項正式子任務必須依 `governance/task-lifecycle.md` 與 `protocols/task-lifecycle.md` 建立，使用全局核定的 Task ID 及生命週期狀態：
-
-| Task ID | 任務名稱 | Owner | 部門 | Priority | 全局 Status | Due Date | Milestone |
-| :------ | :------- | :---- | :--- | :------: | :---------- | :------: | :-------: |
-|         |          |       |      |          |             |          |           |
-
-### 4.1 子任務管理原則
-
-- 每項 Task 必須有且只有一位 Owner，且必須有明確交付成果；Task 狀態以全局 `protocols/task-lifecycle.md` 為準，**Campaign 不得自行修改或覆蓋子任務的實際狀態**。
-- 子任務完成不代表 Campaign 整體完成；Campaign 結案前，必須完成必要的子任務驗收及未完成事項交接；非 Campaign 任務不得為了填滿看板而強行納入。
-
-### 4.2 關鍵路徑（Critical Path）
-
-| 順序  | Task ID | 關鍵依賴 | 最晚完成日期 | 延誤影響 | 緩衝安排 |
-| :---: | :------ | :------- | :----------: | :------- | :------- |
-| **1** |         |          |              |          |          |
-| **2** |         |          |              |          |          |
-| **3** |         |          |              |          |          |
-
-- **關鍵路徑判斷**：（說明哪些任務直接影響戰役最終期限，以及其依賴關係。）
-
-## 五、 部門分工與資源協調
-
-### 5.1 部門責任
-
-| 部門         | 負責範圍 | Owner      | 預期交付成果 | 協作對象 |
-| :----------- | :------- | :--------- | :----------- | :------- |
-| **生活管理** |          | 生活總管   |              |          |
-| **健康管理** |          | 健康教練   |              |          |
-| **家庭管理** |          | 家庭總管   |              |          |
-| **休閒管理** |          | 休閒規劃師 |              |          |
-
-### 5.2 跨部門依賴
-
-|  編號  | 前置需求 | 提供部門 | 接收部門 | 需要日期 | 目前情況 |
-| :----: | :------- | :------- | :------- | :------: | :------- |
-| **D1** |          |          |          |          |          |
-| **D2** |          |          |          |          |          |
-| **D3** |          |          |          |          |          |
-
-### 5.3 資源及衝突
-
-| 項目         | 需求 | 可用資源 | 缺口 | 協調方式 |
-| :----------- | :--- | :------- | :--- | :------- |
-| **人力**     |      |          |      |          |
-| **時間**     |      |          |      |          |
-| **預算**     |      |          |      |          |
-| **外部支援** |      |          |      |          |
-
-> 資源配置涉及成本或不可逆決策時，必須先依全局授權制度取得核准。
-
-## 六、 授權與重大決策紀錄
-
-### 6.1 待決策事項
-
-|  編號  | 決策事項 | 決策原因 | 成本／風險 | 決策者 | 期限 | 決策結果 |
-| :----: | :------- | :------- | :--------- | :----- | :--: | :------: |
-| **A1** |          |          |            |        |      |   待決   |
-| **A2** |          |          |            |        |      |   待決   |
-
-> 涉及董事長決策或授權的建議，最上方必須標示：**`【待董事長核准後執行】`**。
-
-### 6.2 授權原則
-
-- Campaign Owner 不因擔任戰役主責而自動取得付款、簽約或對外承諾權；SEREN 不得自行擴張董事長授權。
-- 未取得必要授權前，不得先執行再補核准；**緊急安全事件應優先尋求適當專業協助，不等待內部行政流程**；具體權限依 `protocols/permission-matrix.md` 為準。
-
-## 七、 Campaign RAG 風險管理
-
-Campaign RAG 是戰役整體健康程度的管理指標，不是 Task 生命週期狀態：
-
-| 燈號         | 意義     | 判斷方向                             | 管理動作               |
-| :----------- | :------- | :----------------------------------- | :--------------------- |
-| **🟢 Green** | 正常     | 目標、期限及關鍵依賴均可合理達成     | 按既定節奏追蹤         |
-| **🟡 Amber** | 警戒     | 存在可能影響期限、資源或成果的風險   | 提出修正方案並加強追蹤 |
-| **🔴 Red**   | 嚴重風險 | 戰役目標、重大期限或關鍵路徑可能失守 | 立即升級並提出決策需求 |
-
-### 7.1 本次 RAG 評估
-
-- **目前燈號**：`Green`／`Amber`／`Red`
-- **評估日期**：`YYYY-MM-DD`
-- **評估者**：`SEREN`
-- **評估依據**：目標達成程度、里程碑進度、關鍵路徑、`Blocked` 任務、`Overdue` 任務、待核准事項、資源及外部依賴。
-- **主要風險**：（在此填寫）
-- **改善或緩解措施**：（在此填寫）
-- **是否需要升級**：`是`／`否`（升級對象：`掌樞 Alfred`／`董事長`）
-- **預計下次評估日期**：`YYYY-MM-DD`
-
-### 7.2 RAG 調整原則
-
-- RAG 必須有實際任務、里程碑及風險證據支持；不得為維持表面績效而將 `Red` 改為 `Green`。
-- Campaign 進入 `Red` 時，依 `protocols/escalation.md` 即時升級；RAG 改變應保留評估日期、調整原因及決策紀錄。
-
-## 八、 Campaign 例行檢討
-
-### 8.1 每週戰役檢討
-
-| 檢討項目                | 本週結果 | 需要處理的事項 |
-| :---------------------- | :------- | :------------- |
-| **已完成及已驗收 Task** |          |                |
-| **執行中 Task**         |          |                |
-| **`Blocked` Task**      |          |                |
-| **`Overdue` Task**      |          |                |
-| **下週關鍵里程碑**      |          |                |
-| **跨部門資源衝突**      |          |                |
-| **待董事長核准事項**    |          |                |
-| **RAG 燈號變化**        |          |                |
-
-### 8.2 重大變更紀錄
-
-凡涉及 Campaign 核心目標變更、重要里程碑日期變更、Campaign Owner 變更、關鍵路徑變更、重大成本或資源變更、影響家庭成員意願或生活安排的重大變更，以及 RAG 由 `Green` 轉 `Amber` 或 `Red`，皆須記錄於下表：
-
-| 日期 | 變更項目 | 原內容 | 新內容 | 變更原因 | 核准／確認者 |
-| :--: | :------- | :----- | :----- | :------- | :----------- |
-|      |          |        |        |          |              |
-
-## 九、 Campaign 六步結案檢核
-
-Campaign 結案必須完全依據 `governance/campaign-protocol.md` 所定義的六步程序，本節只提供紀錄及檢核欄位，不另行創設結案條件：
-
-| 步驟  | 結案檢核項目               |      完成情況       | 證據位置 |
-| :---: | :------------------------- | :-----------------: | :------- |
-| **1** | 子任務完成狀況確認         | `□ 完成` `□ 未完成` |          |
-| **2** | 交付成果整合               | `□ 完成` `□ 未完成` |          |
-| **3** | Campaign 成功條件驗收      | `□ 通過` `□ 未通過` |          |
-| **4** | 未完成事項及殘餘風險處理   | `□ 完成` `□ 未完成` |          |
-| **5** | 文件、證據及必要紀錄歸檔   | `□ 完成` `□ 未完成` |          |
-| **6** | 依治理權限完成正式結案確認 | `□ 完成` `□ 未完成` |          |
-
-### 9.1 未完成事項交接
-
-| 項目 | 原 Task ID | 後續處理方式 | 新 Task ID（如有） | 負責角色 | 預計完成日 |
-| :--- | :--------: | :----------- | :----------------: | :------- | :--------: |
-|      |            |              |                    |          |            |
-
-### 9.2 結案結果
-
-- **Campaign 最終結果**：`成功`／`部分達成`／`取消`
-- **最終驗收者**：`SEREN`／`董事長`
-- **驗收日期**：`YYYY-MM-DD`
-- **結案確認者**：`SEREN`
-- **正式結案日期**：`YYYY-MM-DD`
-- **歸檔位置**：（在此填寫）
-- **相關 Task ID 清單**：（在此填寫）
-
-> 未達原定成功條件時，必須如實記錄結果，不得僅因 Campaign 期限到期而宣告成功。
-
-## 十、 戰役成果與經驗回顧
-
-### 10.1 成果回顧
-
-- **原定目標**：
-- **實際成果**：
-- **已達成項目**：
-- **未達成項目**：
-- **對家庭生活產生的實際價值**：
-
-### 10.2 經驗與改善
-
-| 面向           | 本次經驗 | 下次改善方式 |
-| :------------- | :------- | :----------- |
-| **任務分工**   |          |              |
-| **時間管理**   |          |              |
-| **跨部門協作** |          |              |
-| **授權與決策** |          |              |
-| **風險預警**   |          |              |
-| **成果驗收**   |          |              |
-
-### 10.3 可重用資產
-
-- **可重用的檢查清單**：
-- **可重用的任務範本**：
-- **可重用的供應商或外部資源紀錄**：
-- **可改善的治理制度**：
-- **建議更新的文件**：
-
-## 十一、 Campaign 標準 YAML 紀錄範本
-
-以下為結構示例，不代表已建立實際 Campaign：
-
-```yaml
-campaign_id: SEREN-2027-001
-title: 寶寶迎新戰役
-
-objective: >
-  完成家庭迎新所需的規劃、準備及必要驗收。
-
-owner: family-steward
-governance_owner: seren
-
-priority: P1
-rag: Amber
-
-start_date: 2027-01-01
-due_date: 2027-02-16
-
-departments:
-  - family-steward
-  - life-steward
-  - health-coach
-
-success_criteria:
-  - 家庭迎新必要用品完成安全驗收
-  - 重要生活安排完成確認
-  - 居家安全環境與照護支援備援完成驗收
-
-milestones:
-  - id: M1
-    title: 需求確認
-    due_date: 2027-01-15
-
-tasks:
-  - task_id: 家-20270201-01
-    title: 新生兒用品安全規格確認
-    owner: family-steward
-    status: Received
-    milestone: M1
-    critical_path: true
-
-dependencies: []
-
-pending_approvals: []
-
-risks:
-  - id: R1
-    description: 前置資料尚待確認
-    impact: Medium
-    mitigation: 確認資料來源及完成期限
-
-review:
-  last_reviewed_at: 2027-02-01
-  next_review_at: 2027-02-08
-
-closure:
-  status: Not Started
-  evidence_location: null
-  closed_at: null
-
-created_at: 2027-02-01
-updated_at: 2027-02-01
-```
-
-> **YAML 填寫規則**：`campaign_id` 必須使用白天使核定的 `SEREN-YYYY-NNN` 格式；`tasks[].task_id` 必須使用全局 Task ID；`tasks[].status` 必須使用全局正式生命週期狀態名稱（`protocols/task-lifecycle.md`）；`rag` 是 Campaign 風險燈號，不得填入 Task Status 欄位；`closure.status` 是結案程序追蹤欄位，不是全局任務生命週期狀態；**嚴禁將未授權的個人敏感資料寫入 GitHub 或其他不適當儲存空間**。
-
-## 十二、 文件及紀錄管理
-
-### 12.1 建議目錄結構（對齊 `campaigns/README.md`）
-
-```text
-internal-angel/
-└── campaigns/
-    ├── README.md
-    ├── campaign-template.md
-    ├── seren-2027-001-baby-welcome.md
-    ├── seren-2027-002-home-relocation.md
-    └── seren-2027-003-wedding.md
-```
-
-_(實際資料應依全局資料分級及隱私規範決定儲存位置；檔名一律採小寫連字號且不得包含敏感個人資料。)_
-
-### 12.2 更新紀錄
-
-|  版本  |     日期     | 更新內容                                                         | 核准狀態 |
-| :----: | :----------: | :--------------------------------------------------------------- | :------: |
-| `v1.0` | `2026-12-14` | 建立 Campaign 標準範本，對齊全局任務生命週期及 Campaign Protocol | 正式生效 |
-
-> **文件結語**：Campaign 的價值，不在於建立多少任務、完成多少表格，而在於讓重要的家庭目標能夠被妥善規劃、合理分工、及時預警，並真正產生可驗收的成果。戰役是管理工具，不是家庭生活的主人——**家庭安全、成員意願與生活品質，永遠優先。**
+- [Campaign schema](../state/campaign-schema.json)
+- [Campaign 專屬規則](../governance/campaign-protocol.md)
+- [Task 狀態與結案](../../protocols/task-lifecycle.md#T02)
+- [具權者](../../protocols/permission-matrix.md#G01)
+- [資料分級](../../protocols/permission-matrix.md#G02)

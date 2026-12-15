@@ -1,0 +1,109 @@
+{
+  "contract_version": "PERSONAL_PCS_V3_004",
+  "design_status": "P_CANDIDATE",
+  "maturity": "B",
+  "query_id": "SYNTHETIC-QUERY-001",
+  "original_task_ref": null,
+  "intent": "確認合成示例專案的工程與驗收證明範圍",
+  "requester": {
+    "role_ref": "enterprise-interface-example",
+    "domain": "COMPANY",
+    "purpose": "approved_readonly_status_summary",
+    "grant_refs": [
+      "SYNTHETIC-READER-GRANT"
+    ]
+  },
+  "source_registry_ref": "protocols/models/knowledge-source-register.json",
+  "resolution": {
+    "company_ref": "company-example",
+    "project_query": "合成示例專案",
+    "resolved_project_ref": null,
+    "original_company_task_ref": null,
+    "product_repo_ref": null,
+    "navigation_only": true
+  },
+  "required_claim_kinds": [
+    "PROJECT_STATE",
+    "ENGINEERING_EXECUTION",
+    "APPROVAL",
+    "CUSTOMER_ACCEPTANCE"
+  ],
+  "load_plan": [
+    {
+      "source_ref": "SOURCE-SYNTHETIC-INDEX",
+      "purpose": "僅定位原工單",
+      "slice": "project alias and original links only"
+    }
+  ],
+  "read_policy": {
+    "operation": "READ_ONLY",
+    "external_write_allowed": false,
+    "memory_write_allowed": false,
+    "cross_bot_dispatch_allowed": false,
+    "max_source_reads": null,
+    "budget_source": "existing_request_budget_not_set_by_this_contract"
+  },
+  "source_observations": [
+    {
+      "source_id": "SOURCE-SYNTHETIC-INDEX",
+      "source_kind": "PROJECT_STATE",
+      "locator": "https://example.invalid/approved-existing-index",
+      "data_owner_ref": "SYNTHETIC-COMPANY-OWNER",
+      "domain": "COMPANY",
+      "classification_ref": "SYNTHETIC-NONSENSITIVE-FIXTURE",
+      "normative_status": "NOT_APPLICABLE",
+      "navigation_only": true,
+      "approval_basis_refs": [],
+      "evidence_type": "P",
+      "version": {
+        "ref": null,
+        "document_version": "synthetic-v1",
+        "source_updated_at": null,
+        "observed_at": null,
+        "environment": "SYNTHETIC_ONLY",
+        "proof_scope": [
+          "navigation"
+        ]
+      },
+      "access_result": "NOT_EXECUTED",
+      "freshness_result": "NOT_VERIFIED",
+      "observer_platform": "DESIGN_ONLY_NOT_GROK"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLAIM-SYNTHETIC-CUSTOMER",
+      "kind": "CUSTOMER_ACCEPTANCE",
+      "text": "示例未有客戶驗收證據",
+      "status": "NOT_VERIFIED",
+      "source_ids": [],
+      "authority_ref": null,
+      "version_ref": null,
+      "environment": null,
+      "evidence_refs": []
+    }
+  ],
+  "conflicts": [],
+  "execution": {
+    "platform": "DESIGN_ONLY",
+    "runtime_identity": null,
+    "tool_trace_refs": [],
+    "status": "NOT_EXECUTED"
+  },
+  "response": {
+    "result": "NOT_VERIFIED",
+    "current_state": "只有合成導航例；沒有查詢真實平台",
+    "blockers": [
+      "runtime and customer acceptance evidence unavailable"
+    ],
+    "next_step_and_owner": "依既有授權由原Owner提供最小原證；本例未派工",
+    "source_limits": [
+      "synthetic example; no actual project data or runtime assertion"
+    ],
+    "reply_anchor_ref": "SYNTHETIC-ORIGINAL-CONVERSATION"
+  },
+  "failure_codes": [
+    "RUNTIME_UNAVAILABLE"
+  ],
+  "runtime_status": "NOT_VERIFIED"
+}

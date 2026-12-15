@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "dashboard-schema.json",
   "title": "White Angel Family Operations Dashboard",
-  "description": "白天使家庭營運儀表板去敏化資料結構（對齊 weekly-ops-report.md 與 protocols/task-lifecycle.md）。",
+  "description": "家庭主控板衍生顯示結構。state/bots/*.json 是固定基準快照來源，不是 live、全局 Task Registry 或新中央登錄庫；不改既有 HomeAssistant／服務。",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -28,7 +28,10 @@
     "reporting_period": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["start_date", "end_date"],
+      "required": [
+        "start_date",
+        "end_date"
+      ],
       "properties": {
         "start_date": {
           "type": "string",
@@ -95,7 +98,7 @@
         },
         "source_reference": {
           "type": "string",
-          "description": "全局 Task Registry（state/bots/*.json）的去敏化來源識別。"
+          "description": "必要來源參照；來源可為受控真任務系統或固定基準快照。不得由投影推定 live 或已執行。"
         }
       }
     },
@@ -119,7 +122,12 @@
             "maxLength": 200
           },
           "status": {
-            "enum": ["Pending", "Approved", "Rejected", "Deferred"]
+            "enum": [
+              "Pending",
+              "Approved",
+              "Rejected",
+              "Deferred"
+            ]
           },
           "requires_chairman_approval": {
             "type": "boolean"
@@ -134,7 +142,11 @@
     "risk_summary": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["high", "medium", "low"],
+      "required": [
+        "high",
+        "medium",
+        "low"
+      ],
       "properties": {
         "high": {
           "type": "integer",
@@ -155,10 +167,19 @@
       "additionalProperties": false,
       "properties": {
         "workload_status": {
-          "enum": ["Normal", "Elevated", "Overloaded", "Unknown"]
+          "enum": [
+            "Normal",
+            "Elevated",
+            "Overloaded",
+            "Unknown"
+          ]
         },
         "rest_status": {
-          "enum": ["Adequate", "NeedsAttention", "Unknown"]
+          "enum": [
+            "Adequate",
+            "NeedsAttention",
+            "Unknown"
+          ]
         },
         "support_required": {
           "type": "boolean"
@@ -167,18 +188,30 @@
     },
     "data_classification": {
       "description": "GitHub 僅允許存放 L1 或 L2 去敏化資料，嚴禁 L3 敏感明細。",
-      "enum": ["L1", "L2"]
+      "enum": [
+        "L1",
+        "L2"
+      ]
     }
   },
   "$defs": {
     "rag": {
       "type": "string",
-      "enum": ["Green", "Amber", "Red", "Pending"]
+      "enum": [
+        "Green",
+        "Amber",
+        "Red",
+        "Pending"
+      ]
     },
     "department": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["department_id", "rag", "status"],
+      "required": [
+        "department_id",
+        "rag",
+        "status"
+      ],
       "properties": {
         "department_id": {
           "enum": [
@@ -192,7 +225,11 @@
           "$ref": "#/$defs/rag"
         },
         "status": {
-          "enum": ["Normal", "Attention", "Blocked"]
+          "enum": [
+            "Normal",
+            "Attention",
+            "Blocked"
+          ]
         },
         "open_task_count": {
           "type": "integer",
@@ -207,7 +244,11 @@
     "campaign_summary": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["campaign_id", "status", "rag"],
+      "required": [
+        "campaign_id",
+        "status",
+        "rag"
+      ],
       "properties": {
         "campaign_id": {
           "type": "string",
@@ -229,15 +270,22 @@
           "$ref": "#/$defs/rag"
         },
         "next_milestone_date": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date"
         },
         "progress_percent": {
-          "type": ["integer", "null"],
+          "type": [
+            "integer",
+            "null"
+          ],
           "minimum": 0,
           "maximum": 100
         }
       }
     }
-  }
+  },
+  "$comment": "PCS-ARCH-005 P candidate: schema shape retained; not live evidence or permission to install. Canonical Task semantics: protocols/task-lifecycle.md#T02; Campaign semantics: internal-angel/governance/campaign-protocol.md."
 }
