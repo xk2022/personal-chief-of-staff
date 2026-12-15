@@ -1,0 +1,133 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "role_id": "SEREN",
+  "role_contract_ref": "internal-angel/README.md",
+  "reference_base": "candidate-tree root",
+  "version": "PCS-V3-005-candidate-0.1",
+  "variant": "B_CONDITIONAL_DOCUMENT_LIST",
+  "external_auto_load": "NOT_VERIFIED",
+  "required_policy_documents_for_every_T0_T1": 0,
+  "selection_policy": "只取當筆觸發條件符合的片段；先判斷現有授權，不以讀文件代核准。B不是每次全讀清單。",
+  "documents": [
+    {
+      "load_id": "ROLE_DETAIL",
+      "path": "internal-angel/README.md",
+      "anchor": "ROLE-SEREN",
+      "when": "當職責／適用輸入／交付驗收邊界不明，或任務超出短Prompt可證範圍",
+      "reason": "保留角色15欄詳細責任，不靠Prompt臨場擴權",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "ACTION_AUTHORITY",
+      "path": "protocols/permission-matrix.md",
+      "anchor": "G01",
+      "when": "準備任何需要核准或有副作用的動作，或既有授權scope不明",
+      "reason": "查操作准駁；本次對話本身不擴原角色權",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "DATA_PURPOSE",
+      "path": "protocols/permission-matrix.md",
+      "anchor": "G02",
+      "when": "需要跨人、跨資料域、跨平台讀取或轉交",
+      "reason": "核Owner、目的、必要摘錄及隔離，不把可讀當可轉",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "SOURCE_LOOKUP",
+      "path": "protocols/knowledge-core.md",
+      "anchor": "K02",
+      "when": "需要查最新事實、正式規範或既有公司專案索引",
+      "reason": "按需定位最小來源，不預載全Repo或硬編專案",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "SOURCE_CONFLICT",
+      "path": "protocols/knowledge-core.md",
+      "anchor": "K03",
+      "when": "來源過期、版本／環境衝突、拒讀或缺證據",
+      "reason": "區分來源證明範圍及失敗限制",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "PERSISTENT_TASK",
+      "path": "protocols/task-lifecycle.md",
+      "anchor": "T01",
+      "when": "任務確需持久追蹤或分類不明",
+      "reason": "原紀錄最小化；不為T0/T1額外立單",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "STATE_CHANGE",
+      "path": "protocols/task-lifecycle.md",
+      "anchor": "T03",
+      "when": "確需變更正式任務狀態、驗收失敗或同ID再開，且已有有效修正權",
+      "reason": "查31合法轉換、scope/owner/authority/epoch及歷史保留；缺載入不動狀態",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "HANDOFF",
+      "path": "protocols/communication.md",
+      "anchor": "C02",
+      "when": "確需跨角色／跨平台交接或判定是否已派工承接",
+      "reason": "取得最小handoff及各自receipt條件，不互回客套",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "CONTINUATION",
+      "path": "protocols/communication.md",
+      "anchor": "C04",
+      "when": "額度耗盡、原Bot不可用、具名接手或恢復",
+      "reason": "原ID/checkpoint/owner revision/單一窗口，避免重做",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "ROUTINE_CHANGE",
+      "path": "protocols/routine-core.md",
+      "anchor": "R03",
+      "when": "需核對既有服務去重、停恢或遷移，且已有該操作原授權",
+      "reason": "保護在途與原排程，不新增同步喚醒",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "WORK_MODE_ENTRY",
+      "path": "protocols/work-mode.md",
+      "anchor": "W01",
+      "when": "收到上下班要求或被原具權流程指定為操作人",
+      "reason": "Alfred統一入口與私人／公司授權分離",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "WORK_MODE_PROFILE",
+      "path": "protocols/work-mode.md",
+      "anchor": "W02",
+      "when": "具權操作者準備實際切色前",
+      "reason": "核固定shape、原核准專色、scope及前像；未知不猜",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    },
+    {
+      "load_id": "WORK_MODE_RESULT",
+      "path": "protocols/work-mode.md",
+      "anchor": "W03",
+      "when": "具權操作者需處理部分失敗、重複命令或讀回",
+      "reason": "逐target最新意圖、UNKNOWN核對、失敗有界重試，不假全成功",
+      "load_unit": "ANCHORED_SECTION",
+      "required_for_every_task": false
+    }
+  ],
+  "facts_context": "當筆事實/原證據另按授權最小取得；其資料量未知，不納靜態政策字元估算。",
+  "without_external_load_ref": "runtime/grok/prompts/seren.fallback.md",
+  "runtime_validation": "RUNTIME_VALIDATION_DEFERRED"
+}

@@ -1,0 +1,479 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "design_status": "P_CANDIDATE",
+  "local_reference_base": "pcs-arch-005 artifact root",
+  "fixed_original": {
+    "commit": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+    "tree": "b89247206b8c23e87aefd57405dd43531865f42a",
+    "repository_history_modified": false,
+    "public_history_cleaned": false
+  },
+  "retention_policy": {
+    "safe_history": "Original body may be retained under H nonauthority envelope; candidate bytes differ and recorded as such.",
+    "private_history": "Same path and structural IDs/Owner/process retained as explicit P projection; source hash/ref and location/type only; no private values duplicated into evidence.",
+    "rollback": "Use authorized Owner live/controlled preimage for private values; do not republish secrets to rollback; projected dates/labels never executable source.",
+    "archive": "Four audits retained at original paths as historical/no new authority; not deletion and not current Runtime PASS."
+  },
+  "archive_count": 4,
+  "history_entries": [
+    {
+      "path": "external-angel/audits/apex-v2-consistency-audit.md",
+      "kind": "H_AUDIT",
+      "original_body_preserved": true,
+      "source_sha256": "364ab21e48833ed9ea79b06dc85760b7ba3fe9c71c3a83207af409cf21a606ad",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/audits/apex-v2-consistency-audit.md",
+      "current_authority": false
+    },
+    {
+      "path": "external-angel/audits/apex-v2-correction-plan.md",
+      "kind": "H_AUDIT",
+      "original_body_preserved": true,
+      "source_sha256": "d67ac8c8543ceda1e71753ec425d6dd585c024d6b84125995eb6bab342ecf40c",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/audits/apex-v2-correction-plan.md",
+      "current_authority": false
+    },
+    {
+      "path": "external-angel/audits/apex-v2-cross-review.md",
+      "kind": "H_AUDIT",
+      "original_body_preserved": true,
+      "source_sha256": "1390c69196d9130a4584cdef1843e488a9f82430892a4ca3a6303da974cb2f53",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/audits/apex-v2-cross-review.md",
+      "current_authority": false
+    },
+    {
+      "path": "external-angel/audits/apex-v2-gate1-acceptance.md",
+      "kind": "H_AUDIT",
+      "original_body_preserved": true,
+      "source_sha256": "c9bbe2368ef6fc87cb93b07b3a29a51f9d87d9ffc6ebb4e4497ea3e05157e0f3",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/audits/apex-v2-gate1-acceptance.md",
+      "current_authority": false
+    },
+    {
+      "path": "logs/briefing-runs.md",
+      "kind": "H_LOG",
+      "source_sha256": "2a75adadfd73becfdbbaec31f523db7767f8e52e56f490d7202f54a409fc1bce",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/briefing-runs.md",
+      "current_authority": false,
+      "original_body_preserved": true
+    },
+    {
+      "path": "logs/daily/2026-12-11.md",
+      "kind": "P_HISTORY",
+      "source_sha256": "12a3e8b3ce99a81189f0b18e3f33f260d3d245c9a8087dc1f82e1af3c9472b0a",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/daily/2026-12-11.md",
+      "current_authority": false,
+      "original_body_preserved": false
+    },
+    {
+      "path": "logs/daily/2026-12-12.md",
+      "kind": "H_LOG",
+      "source_sha256": "8838ec8e1001ed16ef55b971ebb6fe639a694fd0189332941b9cecdfd2635900",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/daily/2026-12-12.md",
+      "current_authority": false,
+      "original_body_preserved": true
+    },
+    {
+      "path": "logs/daily/2026-12-13.md",
+      "kind": "H_LOG",
+      "source_sha256": "b0dcb902eec7fb16c8b74a9b926a4d673b3e77cb947e073dec367f13d7da0675",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/daily/2026-12-13.md",
+      "current_authority": false,
+      "original_body_preserved": true
+    },
+    {
+      "path": "logs/daily/2026-12-14.md",
+      "kind": "H_LOG",
+      "source_sha256": "cc0910673fa644fbe4ceb0416aecfc4081b8b8f2b90059599bb828e737c0db34",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/daily/2026-12-14.md",
+      "current_authority": false,
+      "original_body_preserved": true
+    },
+    {
+      "path": "logs/decision-log.md",
+      "kind": "P_HISTORY",
+      "source_sha256": "d4bb563a2db3105eb6b1f57e39b08ccfd8052fbeb745d891b1fb3d369f663d1c",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/decision-log.md",
+      "current_authority": false,
+      "original_body_preserved": false
+    },
+    {
+      "path": "logs/gpt-migration.md",
+      "kind": "H_LOG",
+      "source_sha256": "a13cf49215ce23c776d2850a78c170f2bc61e4c2dc436d28c6c9dbafb322f578",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/gpt-migration.md",
+      "current_authority": false,
+      "original_body_preserved": true
+    },
+    {
+      "path": "logs/pending-items.md",
+      "kind": "H_LOG",
+      "source_sha256": "f7cb70604b40922f3d0da8e9ffbf4f930f82eea332bdf30c16c0b40121e1695c",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/pending-items.md",
+      "current_authority": false,
+      "original_body_preserved": true
+    }
+  ],
+  "state_snapshots": [
+    {
+      "path": "state/bots/chief-of-staff.json",
+      "source_sha256": "ef21ef2db565669186513dd9c182c09f63dee8ea535aa2722f006fc9900cb0f2",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/chief-of-staff.json",
+      "owner_slug": "chief-of-staff",
+      "task_count": 1,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "automation-1797043525820",
+          "state": "enabled",
+          "trigger_type": "recurring_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/chief-of-staff.json",
+            "source_sha256": "ef21ef2db565669186513dd9c182c09f63dee8ea535aa2722f006fc9900cb0f2",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        },
+        {
+          "id": "3d",
+          "state": "enabled",
+          "trigger_type": "webhook",
+          "source_pointer": "/routines/1",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/chief-of-staff.json",
+            "source_sha256": "ef21ef2db565669186513dd9c182c09f63dee8ea535aa2722f006fc9900cb0f2",
+            "pointer": "/routines/1/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/dr-eggbot-v2.json",
+      "source_sha256": "47f8d8cc13dc7b6e4c91ec31cab002b673a9505c70f74264b0fa86e7c918ec0d",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/dr-eggbot-v2.json",
+      "owner_slug": "dr-eggbot-v2",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "dfbfa105-1cb3-56c9-a99c-cf3a0deaca3f",
+          "state": "paused",
+          "trigger_type": "recurring_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/dr-eggbot-v2.json",
+            "source_sha256": "47f8d8cc13dc7b6e4c91ec31cab002b673a9505c70f74264b0fa86e7c918ec0d",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        },
+        {
+          "id": "4d611212-0700-5af8-b45a-40c55247350e",
+          "state": "paused",
+          "trigger_type": "recurring_cron",
+          "source_pointer": "/routines/1",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/dr-eggbot-v2.json",
+            "source_sha256": "47f8d8cc13dc7b6e4c91ec31cab002b673a9505c70f74264b0fa86e7c918ec0d",
+            "pointer": "/routines/1/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/external-angel.json",
+      "source_sha256": "ae7166e40c8726d3a3b5039b12e2533f0f4b2ef616d23f324326198e2248909d",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/external-angel.json",
+      "owner_slug": "external-angel",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "automation-1796804386659",
+          "state": "enabled",
+          "trigger_type": "recurring_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/external-angel.json",
+            "source_sha256": "ae7166e40c8726d3a3b5039b12e2533f0f4b2ef616d23f324326198e2248909d",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/grok-bot.json",
+      "source_sha256": "bb26197fd398b1f3ddbaa69fdfeda2e5563d735c2f8cb1f6f9e15f149a307922",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/grok-bot.json",
+      "owner_slug": "grok-bot",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "codex",
+          "state": "enabled",
+          "trigger_type": "one_off_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": false,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/grok-bot.json",
+            "source_sha256": "bb26197fd398b1f3ddbaa69fdfeda2e5563d735c2f8cb1f6f9e15f149a307922",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/headhunter.json",
+      "source_sha256": "740f6b13256a0c478fe59a40b9a25a3916ddd7d635852faa11e5d6c7814d1d6c",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/headhunter.json",
+      "owner_slug": "headhunter",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/health-coach.json",
+      "source_sha256": "88212a8675341fade07bfc8ea012ff23d0cb645337d183524f25fe5083872d08",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/health-coach.json",
+      "owner_slug": "health-coach",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "automation-1796962739261",
+          "state": "enabled",
+          "trigger_type": "recurring_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/health-coach.json",
+            "source_sha256": "88212a8675341fade07bfc8ea012ff23d0cb645337d183524f25fe5083872d08",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/internal-angel.json",
+      "source_sha256": "c84609d58c38c5af44bb954bf28fb7d38569dc3ef1c93e474ed3f4b62095faec",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/internal-angel.json",
+      "owner_slug": "internal-angel",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "automation-1796805368953",
+          "state": "enabled",
+          "trigger_type": "one_off_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": false,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/internal-angel.json",
+            "source_sha256": "c84609d58c38c5af44bb954bf28fb7d38569dc3ef1c93e474ed3f4b62095faec",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        },
+        {
+          "id": "automation-1796805373478",
+          "state": "enabled",
+          "trigger_type": "one_off_cron",
+          "source_pointer": "/routines/1",
+          "schedule_label_preserved": false,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/internal-angel.json",
+            "source_sha256": "c84609d58c38c5af44bb954bf28fb7d38569dc3ef1c93e474ed3f4b62095faec",
+            "pointer": "/routines/1/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/life-steward.json",
+      "source_sha256": "c8350ac4858d9a75c2b12e62f0fb8f1671c3e0eded84a26f271b375c1d9cc586",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/life-steward.json",
+      "owner_slug": "life-steward",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "12-11-13-10",
+          "state": "paused",
+          "trigger_type": "one_off_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": false,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/life-steward.json",
+            "source_sha256": "c8350ac4858d9a75c2b12e62f0fb8f1671c3e0eded84a26f271b375c1d9cc586",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/publishing-producer.json",
+      "source_sha256": "cba4a5e39483e5a0b05536c2e65260d99bfa08d016cb0462b0958caa277ec03a",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/publishing-producer.json",
+      "owner_slug": "publishing-producer",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/rotaract-secretary.json",
+      "source_sha256": "a259c3a72b84061bb85c165f1f09f66fc046dc39538c7115745047eb3f7b2494",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/rotaract-secretary.json",
+      "owner_slug": "rotaract-secretary",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/xk-architect.json",
+      "source_sha256": "a5b628db78e2cf89c633f04bf536722e82475d29e6d5098aa6ef751dcb9d1a0e",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-architect.json",
+      "owner_slug": "xk-architect",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/xk-design.json",
+      "source_sha256": "55a35e3fee510fac30e121e437d34f07f54ee7b2a51596255fe00348bce0ea02",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-design.json",
+      "owner_slug": "xk-design",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/xk-dev.json",
+      "source_sha256": "2bbd2ab07c7f88cf63b9bacc0ffea5478ea81f22b32b8ac09831164eec0f200c",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-dev.json",
+      "owner_slug": "xk-dev",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "little-me-render-dockerfile-codex-cloud-pr",
+          "state": "paused",
+          "trigger_type": "recurring_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": true,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-dev.json",
+            "source_sha256": "2bbd2ab07c7f88cf63b9bacc0ffea5478ea81f22b32b8ac09831164eec0f200c",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/xk-gm.json",
+      "source_sha256": "b3ff7391684ea488a8f079cdbcecb0a045cc6330521db5196e8f70652a1080bc",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-gm.json",
+      "owner_slug": "xk-gm",
+      "task_count": 5,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": [
+        {
+          "id": "automation-1796794678843",
+          "state": "enabled",
+          "trigger_type": "one_off_cron",
+          "source_pointer": "/routines/0",
+          "schedule_label_preserved": false,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-gm.json",
+            "source_sha256": "b3ff7391684ea488a8f079cdbcecb0a045cc6330521db5196e8f70652a1080bc",
+            "pointer": "/routines/0/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        },
+        {
+          "id": "cloudflare-uat",
+          "state": "enabled",
+          "trigger_type": "one_off_cron",
+          "source_pointer": "/routines/1",
+          "schedule_label_preserved": false,
+          "schedule_restore_source": {
+            "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-gm.json",
+            "source_sha256": "b3ff7391684ea488a8f079cdbcecb0a045cc6330521db5196e8f70652a1080bc",
+            "pointer": "/routines/1/schedule_label",
+            "required_actor": "existing authorized Owner; verify live or controlled preimage; never install from P label"
+          }
+        }
+      ]
+    },
+    {
+      "path": "state/bots/xk-ops.json",
+      "source_sha256": "7fdc4f0698a6edda30362a924071b709b67383163306362b14da17909d62be83",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-ops.json",
+      "owner_slug": "xk-ops",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/xk-qa-security.json",
+      "source_sha256": "417c84fd88459ce97177a1fb8009eb20acb742e69b62b5a2b98ef9957c3eadd6",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-qa-security.json",
+      "owner_slug": "xk-qa-security",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    },
+    {
+      "path": "state/bots/xk-sales.json",
+      "source_sha256": "e7a52023a19c4b56c6e4519a57ac5082df27145853ba34d1cf60a4dce50ceb4d",
+      "source_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/xk-sales.json",
+      "owner_slug": "xk-sales",
+      "task_count": 0,
+      "task_ref_retention": "EXACT_BYTES_OF_REF_VALUES_PRESERVED",
+      "routines": []
+    }
+  ],
+  "retained_services": [
+    "Campaign",
+    "household dashboard",
+    "HomeAssistant",
+    "real tasks",
+    "13 baseline routines",
+    "17 baseline state paths",
+    "history"
+  ],
+  "unresolved": {
+    "runtime_validation": "DEFERRED",
+    "health_08_09": "UNVERIFIED; S baseline 08 preserved",
+    "external_readers_handlers_deploy": "UNLOCATED; no stop decision",
+    "bot_mapping": "17S is not live count; routine 3d is not Bot"
+  },
+  "new_required_validation_suggestions": [
+    "After independent runtime authorization, Owner verifies one-off private schedule labels from controlled preimage/live against immutable source/hash/JSON pointer; never reconstruct from P labels.",
+    "Compare existing reader compatibility with unchanged state top-level keys, six task refs, and 13 ID/state/trigger tuples before any migration.",
+    "Verify external dashboard/HomeAssistant/webhook readers and handlers/deploy location without disabling services.",
+    "Resolve health 08/09 with authorized live evidence; this local check is not runtime PASS.",
+    "Check the full final portable package links and classifications after other authors complete integration; retain 004 baseline 46/19/4/4 and record actual 005 deltas."
+  ],
+  "source_repository_modified": false,
+  "external_calls": 0,
+  "runtime_operations": 0,
+  "campaign_projection_limitations": [
+    "Original baseline already has schema-instance mismatches (rag null; success_criteria scalar strings; risks without required status). Projection retains baseline structure and is non-executable; no schema-instance PASS is claimed.",
+    "L2 data_classification annotation is added to each Campaign projection; exact Campaign top-level keyset preservation is not claimed.",
+    "Dates are null or explicit P markers; never import P values as runtime/scheduler configuration."
+  ]
+}

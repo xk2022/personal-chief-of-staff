@@ -1,0 +1,56 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "record_type": "REPOSITORY_PUBLICATION_SCOPE_NOT_RUNTIME_IMPLEMENTATION",
+  "prepared_at": "2026-12-15T02:41:54.467136+00:00",
+  "authorization": {
+    "source": "Current user instruction in the originating conversation",
+    "instruction": "全數推送與合併",
+    "authorized_scope": "Publish the entire reviewed PCS-ARCH-005 delivery into an isolated reviews archive through branch, PR and merge",
+    "platform_implementation_authorized": false
+  },
+  "repository": "xk2022/personal-chief-of-staff",
+  "publication_prefix": "reviews/PCS-ARCH-005/",
+  "architecture_baseline": {
+    "commit": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+    "tree": "b89247206b8c23e87aefd57405dd43531865f42a"
+  },
+  "publication_base": {
+    "commit": "90b320bad37d84ba5ac760e675138f8acb13631d",
+    "tree": "4d9cd13b1727b25d2b9805dfa420cce1369c5f1f",
+    "change_since_design": "PR #25 added only reviews/PCS-ARCH-001; original 73 source blobs unchanged",
+    "existing_paths_modified_or_deleted": 0
+  },
+  "archive": {
+    "original_delivery_items": 175,
+    "original_manifest_sha256": "b467226f5857ac046393786f5fd5b3cad7ebe9db50a752ada0858f6182da7f82",
+    "zip": "pcs-arch-005.zip",
+    "zip_sha256": "a91b74213f12e3a0135da95b15ce0dd6a64aa61e4a2c820e1e8e33ca3d05cec9",
+    "zip_bytes": 832377,
+    "all_original_delivery_bytes_preserved": true,
+    "new_publication_items": [
+      "START-HERE.md",
+      "publication.json",
+      "pcs-arch-005.zip",
+      "pcs-arch-005.zip.sha256"
+    ],
+    "total_added_files": 179
+  },
+  "candidate_patch_applied_to_root": false,
+  "existing_governance_modified": false,
+  "prior_task_archives_modified": false,
+  "bot_modified": false,
+  "prompt_installed": false,
+  "memory_modified": false,
+  "schedule_modified": false,
+  "permission_modified": false,
+  "profile_modified": false,
+  "deployment": false,
+  "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+  "grok_runtime_tests": 0,
+  "company_or_product_repositories_modified": false,
+  "repository_visibility_changed": false,
+  "original_archive_zero_change_is_historical": true,
+  "final_publication_evidence": "GitHub PR and merge commit; original immutable manifest is not rewritten with later actions",
+  "scope_review": "Non-author Codex Agent read-only publication review: no new blocker; same Cloud, not independent human or Grok validation",
+  "additional_cost": "NT$0"
+}

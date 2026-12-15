@@ -1,0 +1,1030 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "artifact_type": "CANDIDATE_CAPABILITY_REQUIREMENTS_NOT_ACTUAL_PLATFORM_CONFIG",
+  "local_reference_base": "candidate repository root for current_authority_refs; prior_provenance is an external fixed source locator",
+  "required_platform_design_fields": [
+    "necessary_capability",
+    "existing_evidence",
+    "unverified",
+    "primary_candidate",
+    "fallback",
+    "acceptance_method"
+  ],
+  "dependency_count": 38,
+  "dependencies": [
+    {
+      "dependency_id": "KD01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "GitHub指定repo/ref讀取與最新分支/文件status/有效版本核對",
+      "existing_evidence": "003提供Codex來源GET對照；003-G對應Codex對話的來源讀取不算原生診斷，003-G在Grok的實際執行仍待進行，沒有Grok R證據。",
+      "unverified": "Grok產品/工具/branch refresh/可讀scope與trace",
+      "primary_candidate": "按需GitHub只讀adapter，先定位後固定SHA，不每案掃全庫",
+      "fallback": "授權原文件/原單最小人工片段＋版本/as-of；缺最新就明示",
+      "acceptance_method": "後續另核非敏感fixture：同平台讀ref/原件並核對trace、status、SHA與主張；本輪只schema QA",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/0"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD02",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "Drive/Gmail/Calendar安全只讀、文件版本/時間及帳號域辨識",
+      "existing_evidence": "003未取得Grok連線或指定非敏感fixture",
+      "unverified": "讀scope、是否改已讀/自動Memory/外部通知、retention",
+      "primary_candidate": "分域來源adapter，只讀必要slice，副作用前置辨識",
+      "fallback": "Owner提供已授權最小摘錄與來源時間，不新建連線/分享文件",
+      "acceptance_method": "後續具體授權sample核對read副作用、來源更新時間/時區及資料域；未知即停",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/1"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD03",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "公司既有索引→原單→產品Repo的動態解析/消歧",
+      "existing_evidence": "003 Codex可導航但HQ主表為draft；不是Grok發現能力",
+      "unverified": "Grok動態查詢、live Prompt是否硬編、可讀新案namespace",
+      "primary_candidate": "讀既有索引/aliases並保留navigation_only；不維護每Bot案名表",
+      "fallback": "公司Owner提供原單/Repo最小連結；缺入口只列gap不建真案",
+      "acceptance_method": "後續選已授權未硬編樣本，從索引定位且附原source，無Bot設定修改",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/2"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD04",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "來源版本/時間/環境/scope與生效優先的可核追蹤",
+      "existing_evidence": "003已見舊主單與新分支落差；company source CGB-01/02仍待釐清",
+      "unverified": "Grok能否正確保留多來源而不混範圍",
+      "primary_candidate": "Query claims/source evidence envelope＋同scope有效norm優先",
+      "fallback": "人工列相衝來源維度與原權責待確認；不自動重派/改紀錄",
+      "acceptance_method": "桌面先測candidate不能覆formal/部署不能代驗收；真runtime後續再核同平台輸出",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/3"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD05",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "最小上下文載入及Memory scope/不自動寫入能力",
+      "existing_evidence": "Grok持久/跨會話/跨BotMemory與自動寫入均U",
+      "unverified": "外部autoload、保存/召回/更正/刪除與副作用",
+      "primary_candidate": "精簡內建kernel＋原來源按需context，Memory僅獲准pointer/偏好",
+      "fallback": "不依賴autoload；使用者人工載入最小片段，副作用不明停止",
+      "acceptance_method": "後續先只讀可見scope；不得植入測試記憶；持久性需另核可逆測試才可證",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/4"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD06",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "私人/公司帳號、工具連線與資料read/write隔離",
+      "existing_evidence": "正式隔離規範F/D存在；技術ACL未驗",
+      "unverified": "effective scope、共享連線/Memory資料邊界",
+      "primary_candidate": "分域adapter/binding；有效權限為平台能力∩帳號scope∩角色權限∩當次授權",
+      "fallback": "只做已明確授權的原來源；未知不跨域、不換帳號試讀",
+      "acceptance_method": "後續核設定/既有grant證據；不嘗試讀未授權資料或試寫隔離",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/5"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD07",
+      "maturity": "D",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "公司pending-only收件定位、獲准投遞及dispatch/intake各自回執",
+      "existing_evidence": "公司AI_SYSTEM_OPS與TASK_INTAKE_GATE定單寫者/GM去重；只有F，無本輪投遞",
+      "unverified": "實際工具、effective writer scope、收件/承接receipt與去重",
+      "primary_candidate": "E03最小去識別包；有該筆既有有效授權與scope才投正式pending",
+      "fallback": "只保留草稿/原紀錄交接包，由使用者或具權人轉交，不代建公司單",
+      "acceptance_method": "未來具體核准後用隔離無敏感樣本核dispatch/intake分開；本輪投遞0",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/6"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD08",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "公司結果原證/核准鏈讀回與原窗口一次回覆",
+      "existing_evidence": "003日誌沒有可靠Grok delivery/once回執；公司QA角色與流程F可讀",
+      "unverified": "Grok取其他Bot成果、原conversation binding、去重與delivery",
+      "primary_candidate": "E04按原company task result版本/scope抽獲准結論，C03原窗口整合",
+      "fallback": "原對話不可達留原紀錄；最小人工摘要，不擅改其他對話",
+      "acceptance_method": "後續另核無敏感case，結果/原視窗receipt/重複同key行為分證，不代驗",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/7"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "KD09",
+      "maturity": "D",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "公司WorkMode具權操作者、Profile target scope與原色/shape觀測",
+      "existing_evidence": "D2Q3已定Alfred入口；公司operator與GrokProfile工具未驗",
+      "unverified": "COMPANY_WORK_MODE_OPERATOR_UNVERIFIED，集中/逐Bot讀寫與副作用未驗",
+      "primary_candidate": "E06分域授權binding串WorkMode W01–W03，W1主候選/W4候選退路",
+      "fallback": "公司具權人原scope人工操作候選；無權/能力時desired保留未套用，不取消需求",
+      "acceptance_method": "未來具體核少量Bot保存前像/灰色/原色讀回與不變項；本輪切色0",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/knowledge-dependencies.json#/dependencies/8"
+      },
+      "current_authority_refs": [
+        "protocols/knowledge-core.md#K02",
+        "protocols/knowledge-core.md#K03",
+        "external-angel/business-interface.md#E01",
+        "external-angel/business-interface.md#E03",
+        "external-angel/business-interface.md#E06"
+      ],
+      "authoritative_requirement_ref": "protocols/knowledge-core.md#K02"
+    },
+    {
+      "dependency_id": "PC-T01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原紀錄安全append-only、revision讀/條件寫與具權Writer",
+      "existing_evidence": "F要求原紀錄/append-only，003只查得S/H，無Grok C/R",
+      "unverified": "Grok原子revision更新、immutable closure history與原Writer scope",
+      "primary_candidate": "同原ID與epoch事件的compare-and-set追加，不覆寫歷史",
+      "fallback": "原具權owner人工序列；無寫權只留獲准草稿/限制，不另建中央或公司平行單",
+      "acceptance_method": "後續獲准fixture測Closed受控三退路、舊closure保留、stale revision拒絕",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/task-design-checks.json#/dependencies/0"
+      },
+      "current_authority_refs": [
+        "protocols/task-lifecycle.md#T03",
+        "protocols/task-lifecycle.md#T04"
+      ],
+      "authoritative_requirement_ref": "protocols/task-lifecycle.md#T03"
+    },
+    {
+      "dependency_id": "PC-T02",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "按成果取得版本/環境/scope及有效驗收事件",
+      "existing_evidence": "003 Codex可讀原來源，不是Grok實測；F已有證據要求",
+      "unverified": "Grok當前epoch/證據讀取、資料權及撤回事件辨識",
+      "primary_candidate": "逐成果最小檢索，以最新有效acceptance核當前epoch",
+      "fallback": "獲准最小人工證據包；缺證據NOT_VERIFIED，不用舊PASS驗新成果",
+      "acceptance_method": "舊epoch、不同環境、撤回PASS、多成果漏一項的fixture均不能Verified",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/task-design-checks.json#/dependencies/1"
+      },
+      "current_authority_refs": [
+        "protocols/task-lifecycle.md#T03",
+        "protocols/task-lifecycle.md#T04"
+      ],
+      "authoritative_requirement_ref": "protocols/task-lifecycle.md#T03"
+    },
+    {
+      "dependency_id": "PC-T03",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "raw task state與四tag/四daily/snapshot的無損顯示",
+      "existing_evidence": "F有九態/兩組四tag；S有working/pending/idle；003指出映射缺口",
+      "unverified": "Grok nullable display/qualified label、snapshot freshness與原taskref定位",
+      "primary_candidate": "raw state永存；四標籤只投影並附qualifier；snapshot只導航",
+      "fallback": "直接文字回原狀態與來源；不硬套不適用標籤，不喚醒讀狀態",
+      "acceptance_method": "九態樣本逐列核對，Cancelled不當完成、idle不推全驗收",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/task-design-checks.json#/dependencies/2"
+      },
+      "current_authority_refs": [
+        "protocols/task-lifecycle.md#T03",
+        "protocols/task-lifecycle.md#T04"
+      ],
+      "authoritative_requirement_ref": "protocols/task-lifecycle.md#T03"
+    },
+    {
+      "dependency_id": "PC-C01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "指定已獲准目標的跨Bot傳遞與dispatch/acceptance分開receipt",
+      "existing_evidence": "F交接要求，H日誌有已派工自記；003未取得Grok工具或獨立承接receipt",
+      "unverified": "Grok產品/工具/目標binding、接收事件/失敗碼、權限與副作用",
+      "primary_candidate": "原handoff_id+execution_key的一次有界傳遞，回執只記原紀錄",
+      "fallback": "原入口具權技能；或原紀錄按需拉取；或最小人工交接，不假裝其他Bot收到",
+      "acceptance_method": "後續獲准無敏感fixture，比對dispatch與acceptance各事件；無receipt時不得claim已接手",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/collaboration-contract.json#/dependencies/0"
+      },
+      "current_authority_refs": [
+        "protocols/communication.md#C02",
+        "protocols/communication.md#C03",
+        "protocols/communication.md#C04"
+      ],
+      "authoritative_requirement_ref": "protocols/communication.md#C02"
+    },
+    {
+      "dependency_id": "PC-C02",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原紀錄owner/revision條件式寫入及事件查詢",
+      "existing_evidence": "F沿原單/指定接手；003只有S/H，未驗Grok CAS或鎖",
+      "unverified": "併發Owner移交、事件去重、原紀錄Writer scope",
+      "primary_candidate": "expected_record_revision/ownership_revision compare-and-set，scope不變",
+      "fallback": "原單一owner人工序列，其他入口只查與整理，不執行重複副作用",
+      "acceptance_method": "後續隔離兩入口同任務，只有一個Owner revision生效；stale提議保留不覆蓋",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/collaboration-contract.json#/dependencies/1"
+      },
+      "current_authority_refs": [
+        "protocols/communication.md#C02",
+        "protocols/communication.md#C03",
+        "protocols/communication.md#C04"
+      ],
+      "authoritative_requirement_ref": "protocols/communication.md#C02"
+    },
+    {
+      "dependency_id": "PC-C03",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原對話可定位/可送達、其他角色成果可獲准讀回及delivery去重",
+      "existing_evidence": "F原窗口一次；H只有已交付文字；003未取conversation binding或delivery receipt",
+      "unverified": "Grok跨對話讀權、original-window routing、送達/重複抑制",
+      "primary_candidate": "reply anchor+delivery_key，由原窗口讀最小證據後一次彙整",
+      "fallback": "原窗不可達成果留原紀錄；不自行換對話/帳號/信箱",
+      "acceptance_method": "後續獲准fixture確認同結果一次/不可達不轉送，無送達證據不得DELIVERED",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/collaboration-contract.json#/dependencies/2"
+      },
+      "current_authority_refs": [
+        "protocols/communication.md#C02",
+        "protocols/communication.md#C03",
+        "protocols/communication.md#C04"
+      ],
+      "authoritative_requirement_ref": "protocols/communication.md#C02"
+    },
+    {
+      "dependency_id": "PC-C04",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原授權內checkpoint、版本化最小包與外部AI受控讀取",
+      "existing_evidence": "F有GPT Relay/Codex路徑；003受查Cloud未找到relay目錄及自動回收鏈",
+      "unverified": "Grok quota/relay實體、checkpoint、外部scope及原窗口回收",
+      "primary_candidate": "同原ref/版本/授權的最小接續包，保原owner與pending執行狀態",
+      "fallback": "使用者人工轉交已獲准摘要；不能移全Memory/聊天或自動換帳號/加購",
+      "acceptance_method": "後續受控額度不足fixture，不故意耗盡；核準指定筆接續及原Bot恢復不重跑",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/collaboration-contract.json#/dependencies/3"
+      },
+      "current_authority_refs": [
+        "protocols/communication.md#C02",
+        "protocols/communication.md#C03",
+        "protocols/communication.md#C04"
+      ],
+      "authoritative_requirement_ref": "protocols/communication.md#C02"
+    },
+    {
+      "dependency_id": "RDEP-01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "scheduler安全list/read、設定版本/時區、run/trigger/execution歷史",
+      "existing_evidence": "F通信/state格式；13個Grok S；003的ChatGPT C沿用為H，不是Grok設定",
+      "unverified": "Grok宿主/version/tools/scopes、現行數量與trigger/run完整性",
+      "primary_candidate": "適配現有各域scheduler與原紀錄，不建中央服務",
+      "fallback": "由原具權Owner提供最小去敏化設定/歷史索引；未知不改live",
+      "acceptance_method": "未來獲准readonly設定與自然發生run歷史；逐軸核時間/版本/範圍，不新增測試排程",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/0"
+      },
+      "current_authority_refs": [
+        "protocols/routine-core.md#R01",
+        "protocols/routine-core.md#R02",
+        "protocols/routine-core.md#R03"
+      ],
+      "authoritative_requirement_ref": "protocols/routine-core.md#R01"
+    },
+    {
+      "dependency_id": "RDEP-02",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "同occurrence互斥/idempotency、原紀錄可讀及必要去重receipt",
+      "existing_evidence": "002候選dedup/Routine契約；003只見自記last_run/缺回執",
+      "unverified": "跨Bot/平台去重/鎖/receipt是否存在；是否具exactly-once語義",
+      "primary_candidate": "重用平台既有key/鎖與原output/delivery紀錄",
+      "fallback": "流程去重＋人工查原紀錄；標技術互斥未驗，不能另喚醒重送",
+      "acceptance_method": "後續另核隔離同key/新version案例；確認不重做/不吞修正，本輪只桌面",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/1"
+      },
+      "current_authority_refs": [
+        "protocols/routine-core.md#R01",
+        "protocols/routine-core.md#R02",
+        "protocols/routine-core.md#R03"
+      ],
+      "authoritative_requirement_ref": "protocols/routine-core.md#R01"
+    },
+    {
+      "dependency_id": "RDEP-03",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原目的地addressability、送達readback、受眾/quiet/通知授權",
+      "existing_evidence": "F原窗口；003無原對話/delivery獨立回執",
+      "unverified": "Grok原窗口路由與delivery/讀取證據、side effects、quiet能力",
+      "primary_candidate": "只對原核准窗口的既有delivery adapter",
+      "fallback": "原對話不可達留原紀錄，原具權者人工接續，不自行改送",
+      "acceptance_method": "後續獲准fixture核成功/失敗/UNKNOWN/NO_NEW_INFORMATION，失敗不重做來源分析",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/2"
+      },
+      "current_authority_refs": [
+        "protocols/routine-core.md#R01",
+        "protocols/routine-core.md#R02",
+        "protocols/routine-core.md#R03"
+      ],
+      "authoritative_requirement_ref": "protocols/routine-core.md#R01"
+    },
+    {
+      "dependency_id": "RDEP-04",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "具權pause/resume/cutover讀回、in-flight查核、cursor與用量觀測",
+      "existing_evidence": "F跨工具/排程權限；S啟停；003未知Groklive與Token",
+      "unverified": "是否支援逐筆停啟/禁新觸發/在途reconcile/實際用量",
+      "primary_candidate": "原新owner依同用途單活序列，prepared-disabled→舊停與在途核對→新啟",
+      "fallback": "保留原配置，不停啟/不新建；用已標scope calls/字元等代理，不估Token",
+      "acceptance_method": "另核變更fixture/預算後核無雙活、保留paused/timezone/cursor；未知即停在原狀",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/3"
+      },
+      "current_authority_refs": [
+        "protocols/routine-core.md#R01",
+        "protocols/routine-core.md#R02",
+        "protocols/routine-core.md#R03"
+      ],
+      "authoritative_requirement_ref": "protocols/routine-core.md#R01"
+    },
+    {
+      "dependency_id": "WDEP-01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "live registry/Profile read、合法單Bot color update/讀回、原profile權威",
+      "existing_evidence": "F17組shape/專色；D完整WorkMode；003/003-G沒有Grok C/R",
+      "unverified": "宿主/工具/target mapping、Profile讀寫/保護項觀測",
+      "primary_candidate": "W1獨立WorkMode adapter，不要求新增中央service",
+      "fallback": "W4由各域具權者用既有合法介面逐Bot；若仍不可用只desired/UNKNOWN不假成功",
+      "acceptance_method": "後續核准少量Bot先取前像，WORK/OFF/shape與保護項讀回；本輪0操作",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/4"
+      },
+      "current_authority_refs": [
+        "protocols/work-mode.md#W01",
+        "protocols/work-mode.md#W02",
+        "protocols/work-mode.md#W03"
+      ],
+      "authoritative_requirement_ref": "protocols/work-mode.md#W01"
+    },
+    {
+      "dependency_id": "WDEP-02",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "公司具權操作者、effective account/tool scope、目的地及原窗口receipt",
+      "existing_evidence": "D2-Q3 Alfred統一入口，各域具權操作；F企業介面邊界",
+      "unverified": "COMPANY_WORK_MODE_OPERATOR_UNVERIFIED；Alfred無可推定公司Profile權",
+      "primary_candidate": "私人與公司各獨立授權/執行路徑，只整合獲准結果",
+      "fallback": "公司部分待原具權角色確認，標未套用/未授權，不借用私人帳號",
+      "acceptance_method": "後續僅以scope設定/授權證據確認operator；實際color須另核；不試未授權帳號",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/5"
+      },
+      "current_authority_refs": [
+        "protocols/work-mode.md#W01",
+        "protocols/work-mode.md#W02",
+        "protocols/work-mode.md#W03"
+      ],
+      "authoritative_requirement_ref": "protocols/work-mode.md#W01"
+    },
+    {
+      "dependency_id": "WDEP-03",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "per-Bot receipt、readback、mode sequence/idempotency與在途操作查詢",
+      "existing_evidence": "002 WorkMode契約有sequence/supersedes/retry guard；003能力U",
+      "unverified": "原生集中切換、部分失敗、取消/新意圖排序與真成本",
+      "primary_candidate": "W1按最新sequence處理，成功項不重做，UNKNOWN先reconcile",
+      "fallback": "受控逐Bot清單手動保留意圖順序/receipt；沒有可靠證據就UNKNOWN",
+      "acceptance_method": "未來另核fixture模擬部分失敗/重複/新命令取代舊重試，核不變shape/task/schedule/permission",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/6"
+      },
+      "current_authority_refs": [
+        "protocols/work-mode.md#W01",
+        "protocols/work-mode.md#W02",
+        "protocols/work-mode.md#W03"
+      ],
+      "authoritative_requirement_ref": "protocols/work-mode.md#W01"
+    },
+    {
+      "dependency_id": "ODEP-01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "真實Office handler/deploy/webhook/readers定位與保留功能相依證據",
+      "existing_evidence": "F有Office描述；S id3d混合入口；003 OFFICE_RUNTIME_UNLOCATED",
+      "unverified": "元件位置/版本/服務Owner/部署/consumer；是否純呈現",
+      "primary_candidate": "定位後只退出已證純Office；混合mode先解耦，W1優先",
+      "fallback": "未定位維持現有服務/資料/排程，不停服；保留主控板/Campaign/HA",
+      "acceptance_method": "後續獲准唯讀清單/依賴圖，再另核隔離/真變更驗收；未驗不宣稱safe停止",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/routine-mode-dependencies.json#/dependencies/7"
+      },
+      "current_authority_refs": [
+        "protocols/office-retirement.md#O02"
+      ],
+      "authoritative_requirement_ref": "protocols/office-retirement.md#O02"
+    },
+    {
+      "dependency_id": "GOV-DEP-01",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "runtime/帳號/tool/data scope可讀與操作隔離",
+      "existing_evidence": "F要求三方/六域隔離；003未取得Grok C/R",
+      "unverified": "effective ACL、角色/連線隔離、自動副作用",
+      "primary_candidate": "各域獨立最小binding與read/write scope；不繼承共同帳號",
+      "fallback": "只獲准原紀錄/最小去敏化摘要，scope未知不動作",
+      "acceptance_method": "另核只讀C核對宿主與scope，再受控fixture；不測真未授權資料",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/governance-dependencies.json#/dependencies/0"
+      },
+      "current_authority_refs": [
+        "protocols/permission-matrix.md#G01",
+        "protocols/permission-matrix.md#G02",
+        "protocols/permission-matrix.md#G06"
+      ],
+      "authoritative_requirement_ref": "protocols/permission-matrix.md#G01"
+    },
+    {
+      "dependency_id": "GOV-DEP-02",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原紀錄append-only/revision與比較後更新",
+      "existing_evidence": "F記錄規則與S/H可見，不證原子性",
+      "unverified": "並行owner/reopen epoch、版本鎖、防覆寫",
+      "primary_candidate": "原系統事件/revision；不建中央任務DB",
+      "fallback": "原具權Owner人工追加；無寫權只提供可審閱草稿",
+      "acceptance_method": "副本驗reopen authority、歷史保留與版本衝突；實際寫入另授權",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/governance-dependencies.json#/dependencies/1"
+      },
+      "current_authority_refs": [
+        "protocols/permission-matrix.md#G01",
+        "protocols/permission-matrix.md#G02",
+        "protocols/permission-matrix.md#G06"
+      ],
+      "authoritative_requirement_ref": "protocols/permission-matrix.md#G01"
+    },
+    {
+      "dependency_id": "GOV-DEP-03",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "核准/執行/驗收/回執定位及版本範圍",
+      "existing_evidence": "F規則；003有Codex來源對照，沒有Grok R",
+      "unverified": "Grok原窗口binding、授權有效性、驗收/發布scope",
+      "primary_candidate": "分事實引用原權責紀錄，帶version/environment/time/owner",
+      "fallback": "人工核原證據，未知待驗；不代簽或派工",
+      "acceptance_method": "獲准非敏感來源查scope/版本；公司獨立QA保留；操作實測另核",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/governance-dependencies.json#/dependencies/2"
+      },
+      "current_authority_refs": [
+        "protocols/permission-matrix.md#G01",
+        "protocols/permission-matrix.md#G02",
+        "protocols/permission-matrix.md#G06"
+      ],
+      "authoritative_requirement_ref": "protocols/permission-matrix.md#G01"
+    },
+    {
+      "dependency_id": "GOV-DEP-04",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "調用/額度/Token/帳單可觀測",
+      "existing_evidence": "003只局部source-read代理，無Grok meter",
+      "unverified": "真Grok用量、retry、跨Bot/routine/WorkMode成本",
+      "primary_candidate": "既有meter分平台/動作計量，不建付費monitor",
+      "fallback": "可見calls/字元/耗時代理；Token/帳單保持未知",
+      "acceptance_method": "小樣本同scope量測，禁止故意耗盡或負載測試；仍需平台測試授權",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/governance-dependencies.json#/dependencies/3"
+      },
+      "current_authority_refs": [
+        "protocols/permission-matrix.md#G01",
+        "protocols/permission-matrix.md#G02",
+        "protocols/permission-matrix.md#G06"
+      ],
+      "authoritative_requirement_ref": "protocols/permission-matrix.md#G01"
+    },
+    {
+      "dependency_id": "GOV-DEP-05",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "受控來源/secret保管及最小資料轉移",
+      "existing_evidence": "F禁止秘密入庫；003有限public類型/歷史查核",
+      "unverified": "受控來源合法讀取、ACL/retention及跨平台邊界",
+      "primary_candidate": "既有Data Owner來源分域最小檢索，不集中Memory",
+      "fallback": "去敏化摘要/原引用；未授權不轉，無必要資料標缺",
+      "acceptance_method": "只核配置及fixture/Owner授權；不搬真敏感內容試驗",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/governance-dependencies.json#/dependencies/4"
+      },
+      "current_authority_refs": [
+        "protocols/permission-matrix.md#G01",
+        "protocols/permission-matrix.md#G02",
+        "protocols/permission-matrix.md#G06"
+      ],
+      "authoritative_requirement_ref": "protocols/permission-matrix.md#G01"
+    },
+    {
+      "dependency_id": "CAP-SOURCE",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "GitHub／其他獲准來源只讀、固定版本及刷新",
+      "existing_evidence": "F：正式角色卡／規範；003來源對照只有Codex結果",
+      "unverified": "Grok宿主、讀取工具、scope、版本刷新均U",
+      "primary_candidate": "按任務透過已授權source adapter取原文及版本，不預載整庫",
+      "fallback": "具權使用者提供最小具版本片段；無證據標待驗",
+      "acceptance_method": "後續獲准Grok只讀取一規範與一來源，保留tool trace、SHA、時間及範圍",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/0"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-PERSONAL",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "獲准Drive／Calendar／Gmail等私有來源的目的限制讀取",
+      "existing_evidence": "F：資料隔離／角色資料需求；003未取得Grok工具或scope",
+      "unverified": "實際帳號、文件ACL、讀取副作用與資料域U",
+      "primary_candidate": "各域現有獲准連線／來源實例；先核工具read無Memory／通知副作用",
+      "fallback": "Data Owner提供去敏化摘要或原紀錄索引；不新連線／不搜私信湊測試",
+      "acceptance_method": "未來只用指定非敏感fixture證明來源、時間與有效read scope；不寄信／改行程／改已讀",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/1"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-COMPANY",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "由公司既有權威索引定位原工單、Repo與適用核准／驗收證據",
+      "existing_evidence": "F：企業介面正式邊界；003公司來源查核為Codex F/H，不是GrokR",
+      "unverified": "Grok公司帳號scope、動態查詢與最新資料取得U",
+      "primary_candidate": "E01查詢adapter逐次由公司索引解析，不逐Bot硬編案名",
+      "fallback": "公司具權者提供最小可轉述結論／來源連結；原公司單保留",
+      "acceptance_method": "未來從既有索引選未硬編樣本，核對原單、版本、環境及權責證據；只讀不建單",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/2"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-COLLAB",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "可靠dispatch／acceptance／delivery回執、唯一Owner與原窗口去重",
+      "existing_evidence": "F：C01–C04候選以既有通信規則為基礎；H自記不證實際承接",
+      "unverified": "Grok跨Bot工具、原對話binding、atomic owner更新與dedup能力U",
+      "primary_candidate": "若平台有已驗且具權工具，依handoff key送最小包並分別留receipt",
+      "fallback": "原Bot具權技能／獲准原紀錄按需拉取／人工最小交接，未送不假稱派工",
+      "acceptance_method": "CT01–CT06待另授權，用合成任務驗dispatch/acceptance/once與恢復不重做",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/3"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-CONTEXT",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "對話接續、最小context檢索、Memory作用域與安全checkpoint",
+      "existing_evidence": "F：K04/C04；003未查到Grok memory／持久性證據",
+      "unverified": "專屬／共用／跨會話／跨Bot記憶、自動寫入及retention U",
+      "primary_candidate": "context引用版本化原紀錄；僅在已有目的授權範圍用已驗索引式memory",
+      "fallback": "人工交付最小checkpoint，不搬聊天／全部Memory，不植入測試記憶",
+      "acceptance_method": "未來先讀設定確認scope及自動寫入；持久性若需寫入另授權，不本輪驗",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/4"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-ROUTINE",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "既有scheduler設定、trigger／execution／delivery觀測與通知授權",
+      "existing_evidence": "S：13個Grok routine；003 C：9個ChatGPT active，與Grok分平台",
+      "unverified": "Grok live清單、有效時段、重試、受眾、送達及去重U；健康08/09待核",
+      "primary_candidate": "R01–R03按原服務owner對照live，不改既有排程，分軸記receipt",
+      "fallback": "原紀錄手動追蹤與既有授權通知，不補新status cron、不重建或重啟",
+      "acceptance_method": "後續另核安全只讀清單與自然執行歷史；未來執行不得預先PASS",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/5"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-WORKMODE",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "原profile來源與effective scope可讀，獲准color更新及讀回／部分失敗",
+      "existing_evidence": "D：完整WorkMode與Alfred入口；F：既有shape/專色定義；無GrokC/R",
+      "unverified": "live Bot mapping、avatar工具、批次能力與公司操作者scope U",
+      "primary_candidate": "W1獨立WorkMode adapter候選；Alfred受理，各域具權者執行，shape不寫",
+      "fallback": "W4受控逐Bot人工候選；無合法入口時僅記desired/UNKNOWN並說未套用，完整需求不取消",
+      "acceptance_method": "CT07/CT08另授權後小樣本保存前像、gray／原色與保護項讀回、重複／部分失敗；本輪不切色",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/6"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-RELAY",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "獲准GPT Relay／Codex／專業工具交接與結果回收",
+      "existing_evidence": "F：企業介面載Relay路徑；003未取得自動relay鏈",
+      "unverified": "實際host、handoff格式、工具／帳號scope、receipt及外部AI資料目的U",
+      "primary_candidate": "按最小task/version/evidence/authority/reply包接外部已驗adapter，結果回原紀錄",
+      "fallback": "只交付去敏化brief／可人工執行草稿，不假稱已送、已接或已生成",
+      "acceptance_method": "未來受控合成交接另核，核對原task/版本/授權/承接/結果回收及資料域",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/7"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    },
+    {
+      "dependency_id": "CAP-COST",
+      "maturity": "C",
+      "operation_maturity": "D",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+      "necessary_capability": "實際quota／Token或可觀測呼叫、重試、payload及耗時",
+      "existing_evidence": "003只有局部Codex來源read代理數據，無GrokToken／帳單",
+      "unverified": "Grok可用額度、原始Token、實際費用及持續可靠性U",
+      "primary_candidate": "若有安全只讀用量介面，在原預算內按任務小樣本量測",
+      "fallback": "記call／工具／上下文代理並揭露不完整；額度不明不做大量查詢、不加購",
+      "acceptance_method": "後續同scope比較實際原始值或明確代理，不估虛構節省率，不故意耗額",
+      "prior_provenance": {
+        "task": "PCS-ARCH-004",
+        "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+        "aggregate_artifact": "evidence/platform-dependencies.json",
+        "aggregate_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+        "prior_requirement_ref": "evidence/role-platform-dependencies.json#/dependencies/8"
+      },
+      "current_authority_refs": [
+        "runtime/grok/bot-definition.md",
+        "protocols/permission-matrix.md#G01",
+        "protocols/knowledge-core.md#K02"
+      ],
+      "authoritative_requirement_ref": "runtime/grok/bot-definition.md"
+    }
+  ],
+  "maturity_legend": {
+    "A": "已核准且不依賴平台的治理",
+    "B": "詳細邏輯設計",
+    "C": "Grok依賴的實作候選",
+    "D": "待平台驗證或另行授權的操作"
+  },
+  "evidence_kind_note": "Maturity D is not Director evidence D; evidence kinds F/C/S/H/U/D/P/R remain separate",
+  "runtime_status": "RUNTIME_VALIDATION_DEFERRED",
+  "PCS-ARCH-003-status": "GROK_RUNTIME_ACCESS_BLOCKED",
+  "PCS-ARCH-003-G-native-status": "PENDING_EXECUTION_IN_GROK",
+  "operations_executed": 0,
+  "source_004_artifact_sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c",
+  "installed": false
+}

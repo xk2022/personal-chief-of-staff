@@ -1,0 +1,29 @@
+{
+  "slug": "internal-angel",
+  "name": "煦安｜白天使",
+  "zone": "白天使・對內守護區",
+  "status": "idle",
+  "status_note": "P 固定基準摘要：保原 status／tasks／routine；原私人或非必要敘述由 Owner 於受控來源核對，非 live。",
+  "tasks": [],
+  "routines": [
+    {
+      "id": "automation-1796805368953",
+      "name": "親友贈送清單確認提醒",
+      "state": "enabled",
+      "trigger_type": "one_off_cron",
+      "schedule_label": "P 去敏化單次排程；精確日期由 Owner 從 live／受控前像核對。不可用此值安裝或重建 scheduler。",
+      "token_risk": "one_off",
+      "last_run": null
+    },
+    {
+      "id": "automation-1796805373478",
+      "name": "待產包最終確認提醒",
+      "state": "enabled",
+      "trigger_type": "one_off_cron",
+      "schedule_label": "P 去敏化單次排程；精確日期由 Owner 從 live／受控前像核對。不可用此值安裝或重建 scheduler。",
+      "token_risk": "one_off",
+      "last_run": null
+    }
+  ],
+  "updated_at": "2026-12-14 11:25 UTC+8"
+}

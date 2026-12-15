@@ -1,0 +1,103 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "review_status": "DOCUMENT_REVIEW_COMPLETED",
+  "finding_namespace": "PCS5-DOC-QA",
+  "findings": [],
+  "external_gaps": [
+    {
+      "id": "GROK_RUNTIME_DEFERRED",
+      "status": "RUNTIME_VALIDATION_DEFERRED",
+      "description": "D4暫緩；003仍GROK_RUNTIME_ACCESS_BLOCKED，003-G/native與受控測試未執行。Codex/Schema/scratch文件檢核不證Grok能力。"
+    },
+    {
+      "id": "COMPANY_WORK_MODE_OPERATOR_UNVERIFIED",
+      "status": "NOT_VERIFIED",
+      "description": "公司具權操作者/實體binding/tool scope待核；Alfred統一入口不授公司Profile權。"
+    },
+    {
+      "id": "F08",
+      "status": "NOT_VERIFIED",
+      "original_text": null,
+      "severity": "NOT_ASSIGNED",
+      "owner": "NOT_ASSIGNED",
+      "description": "原001/16報告/F08原件未取得，不猜內容、Owner或嚴重度，與本輪文件finding及PCS2SEC01分開。"
+    },
+    {
+      "id": "PCS2-SEC-01",
+      "status": "OPEN_DATA_OWNER_REVIEW",
+      "description": "公開個人化資料分類/保留/具體處置仍待Data Owner與另授權；本輪不copy值、不改visibility/history。"
+    },
+    {
+      "id": "OFFICE_EXTERNAL_DEPENDENCY_UNVERIFIED",
+      "status": "NOT_VERIFIED",
+      "description": "外部handler/deployment/readers未定位，純UI退出不是safe停服或已移除證據。"
+    },
+    {
+      "id": "ROUTINE_HEALTH_TIME_AND_LIVE_BINDING",
+      "status": "NOT_VERIFIED",
+      "description": "17S/13routine/前輪9ChatGPTC只基準，08/09仍待核，不新增sync cron或變更live。"
+    },
+    {
+      "id": "COMPANY_NORM_APPLICABILITY",
+      "status": "NOT_VERIFIED",
+      "description": "前輪記錄公司0070版本及財務適用性差異保留原Owner釐清，不導入私人KPI或新Gate。"
+    },
+    {
+      "id": "AUTOLOAD_BINDINGS_AND_TECHNICAL_ISOLATION",
+      "status": "NOT_VERIFIED",
+      "description": "外部autoload、Memory副作用、跨Bot/context/原對話去重送達、真scope/ACL、scheduler/Profile能力未驗；候選A/B/C與安裝計畫不授平台權限。"
+    }
+  ],
+  "review_notes": [
+    "無新增需作者修正的文件finding；空findings只表示本次41面向文件覆核未找到未閉合文件缺陷，並非無外部gap/無秘密/RuntimePASS。",
+    "pre_review_corrections_verified記錄root或他方先報、reviewer直接讀回的修正，不冒稱本reviewer最初發現。",
+    "同Cloud/共享工作區非作者Agent；未參與005正文作者，非獨立人員/帳號/Grok驗收環境；只寫QA三檔。",
+    "preseal已實核；QA修改後最終ZIP需root重封及CRC/全hash驗，未宣稱未產生finalSHA已驗。",
+    "外部U/F08/PCS2-SEC-01不能以文件修正或本機schema/scratch通過而關閉。"
+  ],
+  "reviewed_at": "2026-12-15T01:22:46.824360+00:00",
+  "new_document_findings": 0,
+  "open_document_findings": 0,
+  "pre_review_corrections_verified": [
+    {
+      "correction_id": "PRE01",
+      "reported_by": "root; before formal review",
+      "status": "CLOSED_VERIFIED",
+      "issue": "Company baseline observation wording could be read as a 005 live recheck.",
+      "verified_resolution": "company_branch_check says per-document004 times, fixed-version carry-forward; company_live_rechecked_in_005=false.",
+      "evidence": "../candidate-tree/protocols/models/company-governance-baseline.json"
+    },
+    {
+      "correction_id": "PRE02",
+      "reported_by": "legacy non-author/root; before formal review",
+      "status": "CLOSED_VERIFIED",
+      "issue": "Cross-system original-window semantic reference needed C03 rather than C02.",
+      "verified_resolution": "原窗口一次 now points communication#C03.",
+      "evidence": "../candidate-tree/external-angel/governance/cross-system-protocol.md"
+    },
+    {
+      "correction_id": "PRE03",
+      "reported_by": "legacy non-author/root; before formal review",
+      "status": "CLOSED_VERIFIED",
+      "issue": "Handoff template needed separate handoff/receipt C02 and original-window C03 references.",
+      "verified_resolution": "兩獨立文字與anchor對應C02/C03正文，兩者均可解析。",
+      "evidence": "../candidate-tree/templates/agent-handoff.md"
+    },
+    {
+      "correction_id": "PRE04",
+      "reported_by": "root; during review",
+      "status": "CLOSED_VERIFIED",
+      "issue": "Unqualified package secret-absence wording was stronger than bounded scan evidence.",
+      "verified_resolution": "README now describes exclusions/policy and explicitly does not assure secret-free.",
+      "evidence": "../README.md"
+    },
+    {
+      "correction_id": "PRE05",
+      "reported_by": "root; during review",
+      "status": "CLOSED_VERIFIED",
+      "issue": "Installer checkpoint could remain apparently pending after root patch validation.",
+      "verified_resolution": "Original checkpoint preserved separately; current PASS_AFTER_ROOT_PATCH_EVIDENCE_COMPLETED names root followup evidence and does not claim installer rerun/runtime.",
+      "evidence": "../evidence/install-prerequisites.json"
+    }
+  ]
+}
