@@ -1,0 +1,431 @@
+{
+  "task": "PCS-ARCH-001",
+  "mode": "READ_ONLY_PLAN_ONLY",
+  "repository": "xk2022/personal-chief-of-staff",
+  "source_commit": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+  "source_tree": "b89247206b8c23e87aefd57405dd43531865f42a",
+  "checked_utc": "2026-12-14T15:35:06.668392+00:00",
+  "finding_status_enum": [
+    "CONFIRMED",
+    "PARTIALLY_CONFIRMED",
+    "NOT_CONFIRMED",
+    "NOT_VERIFIED",
+    "RESOLVED"
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "title": "任務生命週期與每日紀錄狀態映射不完整",
+      "revalidation_status": "CONFIRMED",
+      "priority": "P2",
+      "verified_scope": "DOCUMENTATION_ONLY",
+      "assessment": "全局九態與四個執行標籤已有明確映射；每日表格卻另限四個中文詞，未定義其與Received/Executed/Verified/Closed/Cancelled等的完整投影。PR24已要求區分交付與驗收，故不判定現行所有狀態無效，只確認daily投影歧義。",
+      "evidence": [
+        {
+          "path": "protocols/task-lifecycle.md",
+          "line_start": 9,
+          "line_end": 22,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/task-lifecycle.md#L9",
+          "content_sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+          "claim": "nine lifecycle states"
+        },
+        {
+          "path": "protocols/task-lifecycle.md",
+          "line_start": 71,
+          "line_end": 86,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/task-lifecycle.md#L71",
+          "content_sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+          "claim": "execution labels and source rules"
+        },
+        {
+          "path": "protocols/communication.md",
+          "line_start": 79,
+          "line_end": 91,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/communication.md#L79",
+          "content_sha256": "03a405e8ae55f35d07a0862a1a7b4f883133b08b1e6b00bb1b1081f53ed45b1e",
+          "claim": "milestone writeback and four daily labels"
+        }
+      ],
+      "plan_only_recommendation": "保持九態為權威；日誌只作索引投影，未來用明確task lifecycle欄或最小對照，不另建狀態機。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "MEDIUM",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "F02",
+      "title": "Verified抽查失敗後狀態轉換可能衝突",
+      "revalidation_status": "CONFIRMED",
+      "priority": "P1",
+      "verified_scope": "DOCUMENT_RULE_CONFLICT",
+      "assessment": "轉換表只允許Verified→Closed；每週抽查已Verified任務若不符又被規定視同驗收失敗，第一次退In Progress、第二次Blocked。兩套現行條文未給Verified的合法退回edge。Closed終態另有SEREN新任務/保留歷史規則，不能拿來填補Verified缺口。",
+      "evidence": [
+        {
+          "path": "protocols/task-lifecycle.md",
+          "line_start": 33,
+          "line_end": 48,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/task-lifecycle.md#L33",
+          "content_sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+          "claim": "Verified only Closed versus failed sampling rules"
+        },
+        {
+          "path": "internal-angel/governance/task-lifecycle.md",
+          "line_start": 166,
+          "line_end": 202,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/internal-angel/governance/task-lifecycle.md#L166",
+          "content_sha256": "67afab8055286ad66f419a8b8a5d21bf7403257bc7341637f92512be324124fa",
+          "claim": "subordinate repeats same rules"
+        },
+        {
+          "path": "internal-angel/governance/task-lifecycle.md",
+          "line_start": 224,
+          "line_end": 230,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/internal-angel/governance/task-lifecycle.md#L224",
+          "content_sha256": "67afab8055286ad66f419a8b8a5d21bf7403257bc7341637f92512be324124fa",
+          "claim": "Closed is terminal; linked new task handling"
+        }
+      ],
+      "plan_only_recommendation": "待核定Verified抽查失敗的明確事件/轉換及歷史留存；在核定前標記衝突，不自行轉態或重開Closed。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "MEDIUM",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "F06",
+      "title": "INFRA-001可能錯歸職涯本業",
+      "revalidation_status": "PARTIALLY_CONFIRMED",
+      "priority": "P2",
+      "verified_scope": "STATIC_ROUTING_AMBIGUITY_NOT_RUNTIME_MISROUTE",
+      "assessment": "路由表與職涯角色卡確實列INFRA-001；但上級主責規則要求按交付物/責任矩陣，關鍵字只是候選。PCS沒有在這兩處限定INFRA-001所屬repo/責任域，不能僅憑同名宣稱實際公司任務被錯派。",
+      "evidence": [
+        {
+          "path": "ROUTING.md",
+          "line_start": 7,
+          "line_end": 11,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/ROUTING.md#L7",
+          "content_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+          "claim": "deliverable-first and keyword not authority"
+        },
+        {
+          "path": "ROUTING.md",
+          "line_start": 21,
+          "line_end": 22,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/ROUTING.md#L21",
+          "content_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+          "claim": "ambiguous INFRA keyword and separate company route"
+        },
+        {
+          "path": "external-angel/career-manager.md",
+          "line_start": 13,
+          "line_end": 13,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/career-manager.md#L13",
+          "content_sha256": "28d4d532b391668727fbf7776c4918a45367cb48ae8bfe04a62870046c11ba4c",
+          "claim": "weekly INFRA-001 clause"
+        },
+        {
+          "path": "ROUTING.md",
+          "line_start": 79,
+          "line_end": 83,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/ROUTING.md#L79",
+          "content_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+          "claim": "company GM intake boundary"
+        }
+      ],
+      "plan_only_recommendation": "未來把線索限定source repo/domain；若是公司工程治理需求，按企業介面交公司GM。沒有實際任務來源前不更動角色。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "LOW",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "F07",
+      "title": "首席管家品質責任與全局驗收可能不一致",
+      "revalidation_status": "PARTIALLY_CONFIRMED",
+      "priority": "P2",
+      "verified_scope": "ROLE_CARD_WORDING_GAP_WITH_EXPLICIT_GLOBAL_PRECEDENCE",
+      "assessment": "首席角色卡寫未定量化標準前只查格式；全局生命週期另要求實質Expected Output核對與Alfred每週抽查。單一權威及覆核依據已明確，不是自驗被禁止；角色卡用語仍可能使抽查被誤限於格式。",
+      "evidence": [
+        {
+          "path": "chief-of-staff.md",
+          "line_start": 18,
+          "line_end": 21,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/chief-of-staff.md#L18",
+          "content_sha256": "dee56ea932d4d1faadde0edc7ea42cae39d3cb83a30051520a9675b5763673b1",
+          "claim": "format-only wording"
+        },
+        {
+          "path": "chief-of-staff.md",
+          "line_start": 30,
+          "line_end": 34,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/chief-of-staff.md#L30",
+          "content_sha256": "dee56ea932d4d1faadde0edc7ea42cae39d3cb83a30051520a9675b5763673b1",
+          "claim": "rules-first and evidence basis"
+        },
+        {
+          "path": "protocols/task-lifecycle.md",
+          "line_start": 3,
+          "line_end": 3,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/task-lifecycle.md#L3",
+          "content_sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+          "claim": "single authority"
+        },
+        {
+          "path": "protocols/task-lifecycle.md",
+          "line_start": 40,
+          "line_end": 48,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/task-lifecycle.md#L40",
+          "content_sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+          "claim": "self verification and weekly sample"
+        }
+      ],
+      "plan_only_recommendation": "未來最小補一句：不自訂分數不限制全局已核定的成果/證據抽查；不另設新的量化Gate。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "LOW",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "F09",
+      "title": "Grok專屬設定與跨平台核心過度耦合",
+      "revalidation_status": "NOT_CONFIRMED",
+      "priority": "P2",
+      "verified_scope": "NO_PROVEN_FUNCTIONAL_COUPLING",
+      "assessment": "核心仍保留Grok/relay路徑與命令等實作附註，但明文規定角色先於工具、換平台依其設定且不另立權限。未證實替換平台會破壞核心或實際載入硬依賴；可提出adapter分離設計，不把設計偏好當已驗證缺陷。",
+      "evidence": [
+        {
+          "path": "chief-of-staff.md",
+          "line_start": 30,
+          "line_end": 33,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/chief-of-staff.md#L30",
+          "content_sha256": "dee56ea932d4d1faadde0edc7ea42cae39d3cb83a30051520a9675b5763673b1",
+          "claim": "tool-neutral authority and migration checks"
+        },
+        {
+          "path": "ROUTING.md",
+          "line_start": 81,
+          "line_end": 86,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/ROUTING.md#L81",
+          "content_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+          "claim": "platform implementation footnote"
+        },
+        {
+          "path": "protocols/communication.md",
+          "line_start": 35,
+          "line_end": 37,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/communication.md#L35",
+          "content_sha256": "03a405e8ae55f35d07a0862a1a7b4f883133b08b1e6b00bb1b1081f53ed45b1e",
+          "claim": "relay implementation footnote"
+        }
+      ],
+      "plan_only_recommendation": "跨平台方案可將命令/輸出目錄放adapter參考，核心保留相同授權語意；本輪不搬檔或改平台。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "INFO",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "F14",
+      "title": "日常簡單任務過多治理",
+      "revalidation_status": "RESOLVED",
+      "priority": "P2",
+      "verified_scope": "FORMER_BLANKET_GATE_RULE_AT_DOCUMENT_LEVEL_ONLY",
+      "assessment": "PR23/24現行入口已允直接找主責、可視指揮鏈不等於逐級接單；不把APEX v2 Gate當日常前置，日常小步驟不重複回寫。同時全局有正式任務的ID/證據要求。原全量日常Gate問題已在文件層排除，實際Token/回應耗時與形式任務分界尚未量測。",
+      "evidence": [
+        {
+          "path": "README.md",
+          "line_start": 3,
+          "line_end": 5,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/README.md#L3",
+          "content_sha256": "8726260c258c1068d07b51c093523fde7433f2d7215483f57eef03311d22e349",
+          "claim": "execution-first principle"
+        },
+        {
+          "path": "ROUTING.md",
+          "line_start": 3,
+          "line_end": 11,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/ROUTING.md#L3",
+          "content_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+          "claim": "direct ownership not sequential handoff"
+        },
+        {
+          "path": "ROUTING.md",
+          "line_start": 64,
+          "line_end": 68,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/ROUTING.md#L64",
+          "content_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+          "claim": "read on demand; no daily v2 gate"
+        },
+        {
+          "path": "protocols/communication.md",
+          "line_start": 79,
+          "line_end": 81,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/communication.md#L79",
+          "content_sha256": "03a405e8ae55f35d07a0862a1a7b4f883133b08b1e6b00bb1b1081f53ed45b1e",
+          "claim": "no redundant step logs"
+        }
+      ],
+      "plan_only_recommendation": "保留輕量入口；僅量測必要上下文/回寫與正式任務判準，未證實前不再新增治理表單或Gate。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "INFO",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "F15",
+      "title": "歷史草案與正式規範AI混淆",
+      "revalidation_status": "NOT_CONFIRMED",
+      "priority": "P2",
+      "verified_scope": "EXPLICIT_DRAFT_BOUNDARIES_PRESENT_NO_CURRENT_MIXING_EVIDENCE",
+      "assessment": "現行main入口、路由與APEX v2入口已明確標出保留草案、非日常Gate，audit本身有Draft/Pending。歷史decision-log與舊PR送審文字不是現行正式規則，保留它們不構成缺陷。本輪無AI實際把草案當Active的證據；PR合併/核准追溯限制另列GOV-N02，不重複算作F15。",
+      "evidence": [
+        {
+          "path": "README.md",
+          "line_start": 27,
+          "line_end": 31,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/README.md#L27",
+          "content_sha256": "8726260c258c1068d07b51c093523fde7433f2d7215483f57eef03311d22e349",
+          "claim": "current direction over history"
+        },
+        {
+          "path": "README.md",
+          "line_start": 104,
+          "line_end": 104,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/README.md#L104",
+          "content_sha256": "8726260c258c1068d07b51c093523fde7433f2d7215483f57eef03311d22e349",
+          "claim": "drafts not active daily gates"
+        },
+        {
+          "path": "external-angel/README.md",
+          "line_start": 16,
+          "line_end": 18,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/README.md#L16",
+          "content_sha256": "5baae92a46a86a26fab1654f1f788601979c823d9e1efcc83c47f700a10b2f08",
+          "claim": "draft boundary"
+        },
+        {
+          "path": "external-angel/audits/apex-v2-cross-review.md",
+          "line_start": 6,
+          "line_end": 14,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/audits/apex-v2-cross-review.md#L6",
+          "content_sha256": "1390c69196d9130a4584cdef1843e488a9f82430892a4ca3a6303da974cb2f53",
+          "claim": "draft/pending metadata"
+        }
+      ],
+      "plan_only_recommendation": "維持既有Draft與權威邊界；若未來改檢索，測試歷史/候選/現行分流。不覆寫歷史，不自行新增正式Gate或批次改Active。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "INFO",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "GOV-N01",
+      "title": "交接範本Task ID範例仍標待定義",
+      "revalidation_status": "CONFIRMED",
+      "priority": "P2",
+      "verified_scope": "STALE_TEMPLATE_TEXT",
+      "assessment": "全局已核定中文單字縮寫及適用表，交接範本範例仍說角色縮寫尚未定義。這是同一固定main的範本未同步，格式定義連結仍正確；不代表要重新配號。",
+      "evidence": [
+        {
+          "path": "templates/agent-handoff.md",
+          "line_start": 9,
+          "line_end": 23,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/templates/agent-handoff.md#L9",
+          "content_sha256": "6d0fb8989a4e4f224f23c8ddccb6236493eb9abc97c759bb4dee240c3442d9c2",
+          "claim": "old pending Task ID example"
+        },
+        {
+          "path": "protocols/task-lifecycle.md",
+          "line_start": 88,
+          "line_end": 108,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/task-lifecycle.md#L88",
+          "content_sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+          "claim": "defined role-prefix format and scope"
+        }
+      ],
+      "plan_only_recommendation": "未來只同步合成範例為已定格式，保留舊歷史；本輪不編號、不建單。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "LOW",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    },
+    {
+      "id": "GOV-N02",
+      "title": "治理生效與核准追溯證據分層不足",
+      "revalidation_status": "NOT_VERIFIED",
+      "priority": "P2",
+      "verified_scope": "PUBLICATION_PROVENANCE_LIMIT",
+      "assessment": "PR21/22/23/24合併平台事實可證；其comments/reviews皆空，PR23/24 body仍舊草稿敘述。PR22後若干治理commit在main第一父系且無關聯PR，未見於抽樣決策紀錄的獨立核准證據。這不證明未授權，因可能有當下指示；也不新增公司式精確SHA核准留言要求。",
+      "evidence": [
+        {
+          "path": "protocols/permission-matrix.md",
+          "line_start": 3,
+          "line_end": 3,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/permission-matrix.md#L3",
+          "content_sha256": "44dd2bd884b1d5255f7902334aed3e2557879714b8190873127445cd3f683e0a",
+          "claim": "PR and chairman merge effective rule"
+        },
+        {
+          "path": "protocols/permission-matrix.md",
+          "line_start": 35,
+          "line_end": 35,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/protocols/permission-matrix.md#L35",
+          "content_sha256": "44dd2bd884b1d5255f7902334aed3e2557879714b8190873127445cd3f683e0a",
+          "claim": "same boundary plus local-only override"
+        },
+        {
+          "path": "logs/decision-log.md",
+          "line_start": 5,
+          "line_end": 16,
+          "version": "fixed-main 61a9c99f279882eee8c10d3a359fbd47a526294d",
+          "url": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/logs/decision-log.md#L5",
+          "content_sha256": "d4bb563a2db3105eb6b1f57e39b08ccfd8052fbeb745d891b1fb3d369f663d1c",
+          "claim": "append-only decision provenance"
+        }
+      ],
+      "plan_only_recommendation": "未來最小登記適用指示/合併/效力來源，現階段分別標MERGED_CONFIRMED與APPROVAL_NOT_IN_VISIBLE_RECORD；不追認或新開PR。",
+      "runtime": "NOT_VERIFIED",
+      "implemented": false,
+      "severity": "LOW",
+      "severity_scope": "Document/architecture risk, not a measured security vulnerability or runtime incident"
+    }
+  ],
+  "scope_limits": [
+    "selected current governance files and PR metadata GET only",
+    "decision-log and architecture-related current daily only; private campaign details not reviewed",
+    "no Bot/platform runtime, message, schedule, CI, shared connection tests",
+    "no repo or remote writes, no actual task transitions",
+    "local evidence/reports only"
+  ],
+  "source_authority": "Current user READ_ONLY/PLAN_ONLY > applicable confirmed policy with scope/effectivity evidence > role/subordinate rules > templates/indexes > historical/draft references",
+  "new_cash_ntd": 0
+}

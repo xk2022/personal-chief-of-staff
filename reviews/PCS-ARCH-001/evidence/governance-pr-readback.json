@@ -1,0 +1,128 @@
+{
+  "task": "PCS-ARCH-001",
+  "mode": "READ_ONLY_PLAN_ONLY",
+  "repository": "xk2022/personal-chief-of-staff",
+  "head": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+  "tree": "b89247206b8c23e87aefd57405dd43531865f42a",
+  "prs": [
+    {
+      "number": 21,
+      "url": "https://github.com/xk2022/personal-chief-of-staff/pull/21",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-14T03:06:56Z",
+      "head_sha": "c084881ebf18befa887e612ffbe3ac994d58e0b8",
+      "reported_base_sha": "dcc95f75c3af3a919cb71d97d1a5d13c0e2651b4",
+      "merge_sha": "9a6b5743309a7e9ea6c6810939ef7893a1f6ec97",
+      "merge_tree": "aa12d816c71e96f08c677dc3b28fb920aa7cdc8d",
+      "actual_parents": [
+        "97cc6cbf346fea1ee880ae6ab3ee320e7fc832f6",
+        "c084881ebf18befa887e612ffbe3ac994d58e0b8"
+      ],
+      "merged_by": "xk2022",
+      "comment_count": 0,
+      "review_count": 0,
+      "approval_evidence": "Merge platform fact confirmed; no separate approval comment/review visible; do not infer runtime verification from merge",
+      "body_status_stale": false
+    },
+    {
+      "number": 22,
+      "url": "https://github.com/xk2022/personal-chief-of-staff/pull/22",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-14T03:07:25Z",
+      "head_sha": "368e03d5901b214f03778c41e5ad60ef26b995d5",
+      "reported_base_sha": "9a6b5743309a7e9ea6c6810939ef7893a1f6ec97",
+      "merge_sha": "4124569bb37ee625f7276e1904e9d8660fcc42f9",
+      "merge_tree": "6badc0e6d7fb8e49fe40832cddf295083470aa1d",
+      "actual_parents": [
+        "9a6b5743309a7e9ea6c6810939ef7893a1f6ec97",
+        "368e03d5901b214f03778c41e5ad60ef26b995d5"
+      ],
+      "merged_by": "xk2022",
+      "comment_count": 0,
+      "review_count": 0,
+      "approval_evidence": "Merge platform fact confirmed; no separate approval comment/review visible; do not infer runtime verification from merge",
+      "body_status_stale": false
+    },
+    {
+      "number": 23,
+      "url": "https://github.com/xk2022/personal-chief-of-staff/pull/23",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-14T10:42:49Z",
+      "head_sha": "98a66ed2e9b40d0f3649caa94b5937fd90b5f427",
+      "reported_base_sha": "8d94be49bdc9ca8ce0db09d1992bad5a278619bd",
+      "merge_sha": "fb026a467596cf5d642887d6bd199b234a60b1a2",
+      "merge_tree": "5c91dfe7485223412bd157f69bc26dafaabcf1ed",
+      "actual_parents": [
+        "8d94be49bdc9ca8ce0db09d1992bad5a278619bd",
+        "98a66ed2e9b40d0f3649caa94b5937fd90b5f427"
+      ],
+      "merged_by": "xk2022",
+      "comment_count": 0,
+      "review_count": 0,
+      "approval_evidence": "Merge platform fact confirmed; no separate approval comment/review visible; do not infer runtime verification from merge",
+      "body_status_stale": true
+    },
+    {
+      "number": 24,
+      "url": "https://github.com/xk2022/personal-chief-of-staff/pull/24",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-14T11:36:22Z",
+      "head_sha": "6e98b79b4f26869477a8230bfa8d0fbe269e7812",
+      "reported_base_sha": "fb026a467596cf5d642887d6bd199b234a60b1a2",
+      "merge_sha": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+      "merge_tree": "b89247206b8c23e87aefd57405dd43531865f42a",
+      "actual_parents": [
+        "fb026a467596cf5d642887d6bd199b234a60b1a2",
+        "6e98b79b4f26869477a8230bfa8d0fbe269e7812"
+      ],
+      "merged_by": "xk2022",
+      "comment_count": 0,
+      "review_count": 0,
+      "approval_evidence": "Merge platform fact confirmed; no separate approval comment/review visible; do not infer runtime verification from merge",
+      "body_status_stale": true
+    }
+  ],
+  "post_pr24_commits_at_snapshot": 0,
+  "limits": [
+    "GitHub GET and selected governance snapshot only",
+    "No platform runtime/dispatch/schedule/message tests",
+    "No source repository edits or remote writes"
+  ],
+  "governance_commits_without_associated_pull_in_visible_get": [
+    {
+      "sha": "3d0d4a268fbd079b2ba7a10c85590cc20a413073",
+      "url": "https://github.com/xk2022/personal-chief-of-staff/commit/3d0d4a268fbd079b2ba7a10c85590cc20a413073",
+      "associated_prs": [],
+      "approval": "NOT_VERIFIED_NOT_ASSUMED_UNAUTHORIZED"
+    },
+    {
+      "sha": "a52ffd1a87f839f35f25bc3240bc1ed88e7ac22f",
+      "url": "https://github.com/xk2022/personal-chief-of-staff/commit/a52ffd1a87f839f35f25bc3240bc1ed88e7ac22f",
+      "associated_prs": [],
+      "approval": "NOT_VERIFIED_NOT_ASSUMED_UNAUTHORIZED"
+    },
+    {
+      "sha": "02a1992f47978edbcf519f7754bebfe91fe68fc6",
+      "url": "https://github.com/xk2022/personal-chief-of-staff/commit/02a1992f47978edbcf519f7754bebfe91fe68fc6",
+      "associated_prs": [],
+      "approval": "NOT_VERIFIED_NOT_ASSUMED_UNAUTHORIZED"
+    },
+    {
+      "sha": "b9afbb8b8265b94777bb7224cc1df34bec1a84ec",
+      "url": "https://github.com/xk2022/personal-chief-of-staff/commit/b9afbb8b8265b94777bb7224cc1df34bec1a84ec",
+      "associated_prs": [],
+      "approval": "NOT_VERIFIED_NOT_ASSUMED_UNAUTHORIZED"
+    },
+    {
+      "sha": "8d94be49bdc9ca8ce0db09d1992bad5a278619bd",
+      "url": "https://github.com/xk2022/personal-chief-of-staff/commit/8d94be49bdc9ca8ce0db09d1992bad5a278619bd",
+      "associated_prs": [],
+      "approval": "NOT_VERIFIED_NOT_ASSUMED_UNAUTHORIZED"
+    }
+  ],
+  "commits_after_pr22_to_fixed_main": 13
+}

@@ -1,0 +1,82 @@
+{
+  "commit": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+  "tree": "b89247206b8c23e87aefd57405dd43531865f42a",
+  "files": [
+    {
+      "path": "README.md",
+      "blob": "d2e8a1e1c67e923aa7d792682f7d2739293f2394"
+    },
+    {
+      "path": "ROUTING.md",
+      "blob": "b9319148aba8d8b11a2c5208f4cdf2cf61b16914"
+    },
+    {
+      "path": "chief-of-staff.md",
+      "blob": "03c3dd623a095cff65176201bf97b5cc7ebd99c4"
+    },
+    {
+      "path": "external-angel/README.md",
+      "blob": "b3e6ebf2f0f9918c07180fcb739b21ed415ac7a1"
+    },
+    {
+      "path": "external-angel/audits/apex-v2-consistency-audit.md",
+      "blob": "399591a9e4ecc31299383888fd59ade1670d1217"
+    },
+    {
+      "path": "external-angel/audits/apex-v2-correction-plan.md",
+      "blob": "34d3e41ef20dfb2e2f4be65f0cebe62e9b2f454f"
+    },
+    {
+      "path": "external-angel/audits/apex-v2-cross-review.md",
+      "blob": "4ac607b208353affca03f3e7f1e59e5d7e6fef85"
+    },
+    {
+      "path": "external-angel/audits/apex-v2-gate1-acceptance.md",
+      "blob": "f796978dc07cf98f6eaf8d9248abba80766721df"
+    },
+    {
+      "path": "external-angel/career-manager.md",
+      "blob": "b590bca971b3478d5cafbfc73c8059236f63bb3c"
+    },
+    {
+      "path": "internal-angel/governance/task-lifecycle.md",
+      "blob": "2b2b2c00229adca195382fd84872060bb31602f2"
+    },
+    {
+      "path": "logs/decision-log.md",
+      "blob": "1518a6303d4e36c3789c394512abb6d6db0bd7b3"
+    },
+    {
+      "path": "protocols/communication.md",
+      "blob": "a042e7fe61354b5984ce56f090ce537ea8eb7e09"
+    },
+    {
+      "path": "protocols/escalation.md",
+      "blob": "c42ea4dce8387e7441d6d8294f753e31b9be739d"
+    },
+    {
+      "path": "protocols/identity.md",
+      "blob": "5bde47e14ce88f491a3af3d1d8ec055a70646b9c"
+    },
+    {
+      "path": "protocols/incident-response.md",
+      "blob": "977476213104a5c3260b12bbc3a98e13c093997e"
+    },
+    {
+      "path": "protocols/permission-matrix.md",
+      "blob": "5cec101e146f830b0eebd41e49a2e66c7bc70b22"
+    },
+    {
+      "path": "protocols/privacy-and-security.md",
+      "blob": "e607c160d0a0b8cffed21bef7b260f4a6ce1fbb1"
+    },
+    {
+      "path": "protocols/task-lifecycle.md",
+      "blob": "a99b2304dff7d2b7b7f2901f45fffecdb603ea8b"
+    },
+    {
+      "path": "templates/agent-handoff.md",
+      "blob": "18418cbe3a01af5d26d382a3aa898b561093ee18"
+    }
+  ]
+}

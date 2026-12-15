@@ -1,0 +1,27 @@
+{
+  "kind": "FINAL_LOCAL_REPORT_STATIC_INTEGRITY_REVIEW_NOT_RUNTIME_TEST",
+  "fixed_source_files": 19,
+  "source_blob_or_line_errors": [],
+  "line_refs_checked": 30,
+  "artifacts": [
+    {
+      "path": "reports/04-governance-conflict-matrix.md",
+      "sha256": "3380144b7f440f7f4ab04c85bd7bc80d02cc8fec9504180098f5f667c371ba22",
+      "sensitive_pattern_hits": 0
+    },
+    {
+      "path": "reports/05-task-lifecycle-review.md",
+      "sha256": "c368609bb12e33b7989a90d0184a865683c1472293a54a5583b4c93e156a505b",
+      "sensitive_pattern_hits": 0
+    },
+    {
+      "path": "evidence/governance-findings.json",
+      "sha256": "b56e40deccd4ba0ab94b2dcae833777759fa92d1c104e262c2a6a2d1c1e43d40",
+      "sensitive_pattern_hits": 0
+    }
+  ],
+  "source_repo_writes": false,
+  "remote_writes": false,
+  "runtime_tests": "NOT_RUN",
+  "limits": "Pattern review is not a full DLP guarantee; no private campaign values were loaded for review."
+}
