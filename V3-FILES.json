@@ -2036,9 +2036,9 @@
     {
       "path": "V3-READONLY-TEST.md",
       "category": "DELIVERY_METADATA",
-      "sha256": "a5c7ba11c1aa229d301a1311d79df8a7688396cfeac6fb92ab7a62e882d71d08",
-      "git_blob": "0e37db14b14ac3dae90a028547783a4d7ade86d0",
-      "bytes": 2723
+      "sha256": "2c8b4c4a50265588e75e22020547e7b279bb927ad4e0812421a1fc5b0f62b532",
+      "git_blob": "184c0f6a785e5ecfde2fdfb923be555dfd43679b",
+      "bytes": 3051
     }
   ],
   "manifest_self_hash": "Excluded; exact Git commit protects this manifest",
@@ -2113,5 +2113,12 @@
   "implementation_authorization": "NO",
   "Grok_Bot_Prompt_Memory_Schedule_Permission_Profile_changes": false,
   "merge_authorized": false,
-  "additional_cost": "NT$0"
+  "additional_cost": "NT$0",
+  "optional_task_overview_test": {
+    "path": "V3-TASK-OVERVIEW.md",
+    "git_blob": "c27eb43917f255e345e10fa120ecc06676932f83",
+    "sha256": "510c3ba52301c1839180b270ce08d9ea03989393e7586a02f73a3a975278dccd",
+    "bytes": 3433,
+    "scope": "USER_REQUESTED_OPT_IN_ONLY_NOT_IN_ORIGINAL_005A_DEFAULT_PATHS"
+  }
 }
