@@ -53,7 +53,12 @@
       "const": "seren"
     },
     "priority": {
-      "enum": ["P0", "P1", "P2", "P3"]
+      "enum": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ]
     },
     "status": {
       "enum": [
@@ -68,14 +73,25 @@
       ]
     },
     "rag": {
-      "enum": ["Green", "Amber", "Red", "Pending"]
+      "enum": [
+        "Green",
+        "Amber",
+        "Red",
+        "Pending"
+      ]
     },
     "start_date": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "format": "date"
     },
     "due_date": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "format": "date"
     },
     "timezone": {
@@ -144,11 +160,17 @@
       "additionalProperties": false,
       "properties": {
         "last_reviewed_at": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date-time"
         },
         "next_review_at": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date"
         },
         "reviewer": {
@@ -169,11 +191,17 @@
           ]
         },
         "evidence_location": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "description": "只允許填寫去敏化的授權文件索引，不得填入 L3 敏感資料內容。"
         },
         "closed_at": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date-time"
         }
       }
@@ -188,14 +216,21 @@
     },
     "data_classification": {
       "description": "GitHub 僅允許存放 L1 或 L2 去敏化資料，嚴禁 L3 敏感明細。",
-      "enum": ["L1", "L2"]
+      "enum": [
+        "L1",
+        "L2"
+      ]
     }
   },
   "$defs": {
     "success_criterion": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "description", "status"],
+      "required": [
+        "id",
+        "description",
+        "status"
+      ],
       "properties": {
         "id": {
           "type": "string"
@@ -205,14 +240,24 @@
           "maxLength": 500
         },
         "status": {
-          "enum": ["Pending", "In Progress", "Verified", "Blocked"]
+          "enum": [
+            "Pending",
+            "In Progress",
+            "Verified",
+            "Blocked"
+          ]
         }
       }
     },
     "milestone": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "title", "due_date", "status"],
+      "required": [
+        "id",
+        "title",
+        "due_date",
+        "status"
+      ],
       "properties": {
         "id": {
           "type": "string",
@@ -223,18 +268,29 @@
           "maxLength": 200
         },
         "due_date": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date"
         },
         "status": {
-          "enum": ["Pending", "In Progress", "Completed", "Blocked"]
+          "enum": [
+            "Pending",
+            "In Progress",
+            "Completed",
+            "Blocked"
+          ]
         }
       }
     },
     "task_reference": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["task_id", "owner"],
+      "required": [
+        "task_id",
+        "owner"
+      ],
       "properties": {
         "task_id": {
           "type": "string",
@@ -249,14 +305,21 @@
           ]
         },
         "milestone_id": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     },
     "dependency": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "description", "status"],
+      "required": [
+        "id",
+        "description",
+        "status"
+      ],
       "properties": {
         "id": {
           "type": "string"
@@ -266,14 +329,23 @@
           "maxLength": 500
         },
         "status": {
-          "enum": ["Pending", "In Progress", "Completed", "Blocked"]
+          "enum": [
+            "Pending",
+            "In Progress",
+            "Completed",
+            "Blocked"
+          ]
         }
       }
     },
     "approval": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "description", "status"],
+      "required": [
+        "id",
+        "description",
+        "status"
+      ],
       "properties": {
         "id": {
           "type": "string"
@@ -283,13 +355,21 @@
           "maxLength": 500
         },
         "status": {
-          "enum": ["Pending", "Approved", "Rejected", "Deferred"]
+          "enum": [
+            "Pending",
+            "Approved",
+            "Rejected",
+            "Deferred"
+          ]
         },
         "approver_role": {
           "type": "string"
         },
         "approval_date": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date"
         }
       }
@@ -297,7 +377,12 @@
     "risk": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "description", "impact", "status"],
+      "required": [
+        "id",
+        "description",
+        "impact",
+        "status"
+      ],
       "properties": {
         "id": {
           "type": "string"
@@ -307,19 +392,34 @@
           "maxLength": 500
         },
         "impact": {
-          "enum": ["High", "Medium", "Low"]
+          "enum": [
+            "High",
+            "Medium",
+            "Low"
+          ]
         },
         "likelihood": {
-          "enum": ["High", "Medium", "Low", "Unknown"]
+          "enum": [
+            "High",
+            "Medium",
+            "Low",
+            "Unknown"
+          ]
         },
         "mitigation": {
           "type": "string",
           "maxLength": 1000
         },
         "status": {
-          "enum": ["Open", "Mitigating", "Resolved", "Accepted"]
+          "enum": [
+            "Open",
+            "Mitigating",
+            "Resolved",
+            "Accepted"
+          ]
         }
       }
     }
-  }
+  },
+  "$comment": "PCS-ARCH-005 P candidate: schema shape retained; not live evidence or permission to install. Canonical Task semantics: protocols/task-lifecycle.md#T02; Campaign semantics: internal-angel/governance/campaign-protocol.md."
 }

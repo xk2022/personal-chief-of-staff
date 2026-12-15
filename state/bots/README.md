@@ -1,43 +1,42 @@
-# state/bots：全體助理狀態與排程（v0.8）
+# state/bots｜既有助理狀態與排程基準
 
-一人一檔 `state/bots/<bot-slug>.json`。各助理只維護自己的檔案；規則見 `protocols/communication.md` v0.8。
+> **S 固定基準快照・P 相容文件候選；PCS-ARCH-005／READ_ONLY・PLAN_ONLY。** 同一路徑供審核；不是原執行證據、live 狀態或已安裝配置。原始歷史未改；本投影不表示公開歷史已清除。
+> 原始固定來源：[source](https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/README.md)；SHA-256 `8b7154bf2f69aa6528770ceafc9102bc32de23fcc9a0c08645756184ba1fbb3f`。非必要私值只由 Owner 在 live 或受控前像核對，不要求重新公開。
 
-## Slug 對照表（17 位）
+保留 17 個原 slug／JSON 路徑與原 top-level 欄位：`slug`、`name`、`zone`、`status`、`status_note`、`tasks`、`routines`、`updated_at`。這是固定來源的 17S，不能稱 17 live；11 logical 角色不代表 11 獨立 Bot，四個未映射項目不自動建立。公司 Bot 由公司具權者管理，不由私人候選覆寫。
 
-| slug | 助理 | 分區 |
-| ---- | ---- | ---- |
-| `chief-of-staff` | 首席私人管家 | 指揮中樞 |
-| `internal-angel` | 白天使 | 白天使・對內守護區 |
-| `life-steward` | 家庭生活總管 | 白天使・對內守護區 |
-| `health-coach` | 健康教練 | 白天使・對內守護區 |
-| `external-angel` | 黑天使 | 黑天使・對外創造區 |
-| `rotaract-secretary` | 扶青秘書 | 黑天使・對外創造區 |
-| `publishing-producer` | 出版製作人 | 黑天使・對外創造區 |
-| `xk-gm` | XK SYSTEM 總經理 | XK SYSTEM 研發與商務區 |
-| `xk-architect` | XK 系統架構部 | XK SYSTEM 研發與商務區 |
-| `xk-design` | XK 設計部 | XK SYSTEM 研發與商務區 |
-| `xk-dev` | XK 工程開發部 | XK SYSTEM 研發與商務區 |
-| `xk-qa-security` | XK 品保與資安部 | XK SYSTEM 研發與商務區 |
-| `xk-sales` | XK 業務與需求部 | XK SYSTEM 研發與商務區 |
-| `xk-ops` | XK 維運商務部 | XK SYSTEM 研發與商務區 |
-| `headhunter` | 傳產客戶獵頭專員 | XK SYSTEM 研發與商務區 |
-| `grok-bot` | Grok Bot | 獨立工具與顧問區 |
-| `dr-eggbot-v2` | dr eggbot v2 | 獨立工具與顧問區 |
+## 快照相容性
 
-## JSON schema 範例
+- status 保留 working／pending_approval／idle 既有含義與來源值，不當成新 Task 狀態。
+- tasks 保留原 6 筆及全部 ref 值；只摘要非必要私人 title／status_note。
+- routines 保留 13 個原 ID、state、trigger_type：基準 9 enabled／4 paused。`3d` 是 routine ID，不是 Bot。
+- 保留必要公開週期標記。健康 08 是 S 基準；與 09 差異待核。未取 live，不稱目前時間或排程已驗。
+- 私人單次 schedule_label 的精確日期不重刊；P label 不可用來安裝／重建 scheduler。復原需既有授權 Owner 對 live 或受控前像核對 source/hash/pointer，不要求把私值重新公開。
+- 外部 readers、handlers、webhook、deploy 仍 UNLOCATED；不得因此停用主控板、HomeAssistant、真任務或例行服務。
 
-```json
-{
-  "slug": "xk-gm",
-  "name": "XK SYSTEM 總經理",
-  "zone": "XK SYSTEM 研發與商務區",
-  "status": "pending_approval",
-  "status_note": "一句摘要",
-  "tasks": [{ "title": "", "status": "進行中|待核准|待董事長裁示|已完成", "ref": "PR 或路徑", "updated_at": "YYYY-MM-DD HH:MM UTC+8" }],
-  "routines": [{ "id": "", "name": "", "state": "enabled|paused", "trigger_type": "recurring_cron|one_off_cron|webhook", "schedule_label": "", "token_risk": "active_recurring|one_off|idle_zero|paused_zero", "last_run": null }],
-  "updated_at": "YYYY-MM-DD HH:MM UTC+8"
-}
-```
+## 原 slug 清單
 
-- "status"：只能是 "working"（進行任務中）、"pending_approval"（待董事長審核）或 "idle"（休眠待機），依真實紀錄判定，不捏造。
-- 不寫住址、電話、郵件、健康數值、孕程細節、預算或財務數字，不寫任何憑證。
+- [chief-of-staff](../../V3-EXCLUSIONS.md#X12)
+- [dr-eggbot-v2](../../V3-EXCLUSIONS.md#X13)
+- [external-angel](../../V3-EXCLUSIONS.md#X14)
+- [grok-bot](../../V3-EXCLUSIONS.md#X15)
+- [headhunter](../../V3-EXCLUSIONS.md#X16)
+- [health-coach](../../V3-EXCLUSIONS.md#X17)
+- [internal-angel](../../V3-EXCLUSIONS.md#X18)
+- [life-steward](../../V3-EXCLUSIONS.md#X19)
+- [publishing-producer](../../V3-EXCLUSIONS.md#X20)
+- [rotaract-secretary](../../V3-EXCLUSIONS.md#X21)
+- [xk-architect](../../V3-EXCLUSIONS.md#X22)
+- [xk-design](../../V3-EXCLUSIONS.md#X23)
+- [xk-dev](../../V3-EXCLUSIONS.md#X24)
+- [xk-gm](../../V3-EXCLUSIONS.md#X25)
+- [xk-ops](../../V3-EXCLUSIONS.md#X26)
+- [xk-qa-security](../../V3-EXCLUSIONS.md#X27)
+- [xk-sales](../../V3-EXCLUSIONS.md#X28)
+
+## 唯一規則來源
+
+- [R01 routine保護](../../protocols/routine-core.md#R01)
+- [R02 執行／送達](../../protocols/routine-core.md#R02)
+- [T02 Task狀態](../../protocols/task-lifecycle.md#T02)
+- [Bot候選契約](../../runtime/grok/bot-definition.md)

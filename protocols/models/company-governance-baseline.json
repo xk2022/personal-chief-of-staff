@@ -1,0 +1,224 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "classification": "P_SOURCE_REVIEW_METADATA",
+  "company_main": "3aaa89181347a59e90df83c40074af53b1327930",
+  "company_tree": "d687fac9b3dd083fdce524ab958453b0819f9028",
+  "company_branch_check": "PCS-ARCH-004 rechecked at the per-document observation times below; carried forward as fixed-version evidence, not a PCS-ARCH-005 live recheck.",
+  "hq_fixed_reference": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+  "hq_reference_scope": "Fixed formal source comparison; not a new live project/runtime check",
+  "new_runtime_tests": 0,
+  "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+  "documents": [
+    {
+      "path": "README.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "00567ff0f31ce7811e378841f4d292e7040e5e41",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/README.md",
+      "observed_at": "2026-12-14T23:55:07.450Z",
+      "line_count": 110,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "06_SYSTEM_AND_GOV/AI_SYSTEM_OPS.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "987313e137ec267f9dbfc6a228da53a2b4494f1a",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/06_SYSTEM_AND_GOV/AI_SYSTEM_OPS.md",
+      "observed_at": "2026-12-14T23:55:07.453Z",
+      "line_count": 38,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "01_EXECUTIVE/TASK_INTAKE_GATE.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "8595baef96b2256630b10a884e0f40c5ab397909",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/01_EXECUTIVE/TASK_INTAKE_GATE.md",
+      "observed_at": "2026-12-14T23:55:07.418Z",
+      "line_count": 50,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "01_EXECUTIVE/GM_ROUTING_MANUAL.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "28e8c53991257a2deb92b18a8393561265844fa7",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/01_EXECUTIVE/GM_ROUTING_MANUAL.md",
+      "observed_at": "2026-12-14T23:55:07.653Z",
+      "line_count": 111,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "05_DELIVERY_AND_QUALITY/PROJECT_AND_TASK_FLOW.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "b8a83b945e2d5412b04df85fa4a770d4b052da31",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/PROJECT_AND_TASK_FLOW.md",
+      "observed_at": "2026-12-14T23:55:07.433Z",
+      "line_count": 43,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "00_CHARTER/DOCUMENT_GOVERNANCE.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "53d43779b73e5871338ee9c62581330ce29dfb60",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/00_CHARTER/DOCUMENT_GOVERNANCE.md",
+      "observed_at": "2026-12-14T23:55:27.277Z",
+      "line_count": 50,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "00_CHARTER/AUTHORITY_AND_APPROVAL.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "2998692b71725c1c56dbe44da3f73c0cb8cd3d6e",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/00_CHARTER/AUTHORITY_AND_APPROVAL.md",
+      "observed_at": "2026-12-14T23:55:27.254Z",
+      "line_count": 37,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "02_ORGANIZATION/ORG_AND_RACI.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "c4ba2732ec49f0e676e7f0b4785d294ce8ff881f",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/ORG_AND_RACI.md",
+      "observed_at": "2026-12-14T23:55:27.267Z",
+      "line_count": 79,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "02_ORGANIZATION/EMPLOYEE_SKILL_MATRIX.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "5488140b89dbbd2624b1ee0fb33183e7b1524c0e",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/EMPLOYEE_SKILL_MATRIX.md",
+      "observed_at": "2026-12-14T23:55:27.304Z",
+      "line_count": 28,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "repository": "xk2022/company-brain-docs",
+      "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+      "blob_sha": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+      "source_url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "observed_at": "2026-12-14T23:55:27.423Z",
+      "line_count": 31,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CURRENT_COMPANY_REFERENCED_CHARTER_OR_ROLE_DOCUMENT_NO_YAML",
+      "runtime_proof": false
+    },
+    {
+      "path": "00_governance/repository-authority-split.md",
+      "repository": "xk2022/xplore-kaleidoscope",
+      "commit": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+      "blob_sha": "e2fbf30811452059418c9fa5b4eb7137dbe1f143",
+      "source_url": "https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/00_governance/repository-authority-split.md",
+      "observed_at": "2026-12-14T23:55:27.279Z",
+      "line_count": 53,
+      "read_method": "Codex GitHub fixed-ref GET",
+      "evidence_type": "F",
+      "normative_status": "CONFIRMED_V1_0",
+      "runtime_proof": false
+    }
+  ],
+  "effective_status_rules": [
+    "Company DOCUMENT_GOVERNANCE ranks HQ confirmed sources above same-scope company documents and all drafts.",
+    "Company charter/role files use legacy IDs and lack YAML; the governance document explicitly defers normalization. Absence of YAML is not permission to relabel all current roles draft.",
+    "Main presence or merged PR alone does not turn an explicitly draft/pending candidate into effective governance.",
+    "Use actual company ORG/RACI and skill matrix names; private specs reference them and do not replace them."
+  ],
+  "company_roles": [
+    "GM",
+    "SALES_AGENT",
+    "DESIGN_AGENT",
+    "ARCHITECT_AGENT",
+    "DEVELOPER_AGENT",
+    "QA_AGENT",
+    "SECURITY_AGENT",
+    "OPS_AGENT"
+  ],
+  "preserved_responsibilities": {
+    "GM": "Company intake/dedup/ID/dispatch and commercial final review; not a subordinate of Alfred",
+    "DEVELOPER_AGENT": "Engineering delivery/self-test and the only company role authorized for Codex handoff, subject to company conditions",
+    "QA_AGENT": "Independent functional review; not developer self-acceptance",
+    "SECURITY_AGENT": "Independent security review; high-risk exceptions stay with authorized human",
+    "OPS_AGENT": "Company operations/handover within company rules; no implied company Profile authority"
+  },
+  "conflicts": [
+    {
+      "id": "CGB-01",
+      "status": "SOURCE_VERSION_UNRESOLVED",
+      "sources": [
+        "README.md:12",
+        "00_CHARTER/DOCUMENT_GOVERNANCE.md:5",
+        "00_governance/repository-authority-split.md:5-6"
+      ],
+      "observation": "Company references XK-DOC-0070 v1.1; the inspected fixed HQ path declares confirmed v1.0.",
+      "design_effect": "Retain each version and scope. Confirmed v1.0 is the inspected authority; do not invent v1.1 contents or silently resolve the mismatch.",
+      "resolution_owner": "Existing company document owner/GM and human authority; no new company change is authorized."
+    },
+    {
+      "id": "CGB-02",
+      "status": "SAME_REPO_SCOPE_CONFLICT_NOT_ADOPTED",
+      "sources": [
+        "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md:21",
+        "00_CHARTER/AUTHORITY_AND_APPROVAL.md:34",
+        "README.md:31"
+      ],
+      "observation": "QUALITY_GATES presents a profitability threshold within GATE3; authority/entry text describes related metrics as parallel observation pending confirmation.",
+      "design_effect": "Do not import company financial metrics as a private KPI or automatic Gate. Company original authority resolves actual applicability; independent QA responsibilities remain.",
+      "resolution_owner": "Existing company governance owner/GM/human authority"
+    }
+  ],
+  "unverified": [
+    "All Grok live host/tools/ACL and company WorkMode operator remain NOT_VERIFIED.",
+    "Original PCS-ARCH-001 reports and F08 original remain unavailable; no full re-audit performed.",
+    "Company candidate governance not specifically approved remains candidate."
+  ],
+  "remote_writes": 0,
+  "side_effects": "No Bot wake, dispatch, account/scope change or platform operation.",
+  "candidate_version": "PCS-V3-005-candidate-0.1",
+  "active_rule_owner": "external-angel/business-interface.md",
+  "local_reference_base": "candidate-tree root; canonical document refs are root-relative, HTTPS and fixed-source repo paths retain source meaning",
+  "prior_provenance": {
+    "task": "PCS-ARCH-004",
+    "sha256": "bdb7a9b8f3db7b175ecc1a18dd465e1de795eeb5a7bf96ce1730fa056a4db1c3",
+    "runtime_revalidated_in_005": false,
+    "artifact_uri": "pcs-arch-004:evidence/company-governance-baseline.json",
+    "reference_semantics": "External immutable provenance identified by task/artifact URI and SHA256; not a local candidate dependency."
+  },
+  "source_observation_task": "PCS-ARCH-004",
+  "company_live_rechecked_in_005": false
+}

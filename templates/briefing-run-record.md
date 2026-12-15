@@ -1,11 +1,17 @@
-# 簡報執行紀錄格式
+# 簡報執行與送達紀錄模板
 
-適用所有定時簡報（例如平日早晨信箱重點簡報）。每次觸發後於 `logs/briefing-runs.md` 檔尾 append 一列，不留存信件或簡報內容。
+> **P 必要結構模板候選；PCS-ARCH-005／READ_ONLY・PLAN_ONLY。** 同一路徑供審核；不是原執行證據、live 狀態或已安裝配置。原始歷史未改；本投影不表示公開歷史已清除。
+> 原始固定來源：[source](https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/templates/briefing-run-record.md)；SHA-256 `baff89db86a152d3e77de6359b590542f016bccd3f491aeacd8b69bb8b30cdeb`。非必要私值只由 Owner 在 live 或受控前像核對，不要求重新公開。
 
-| 觸發時間（UTC+8） | 執行角色 | 送達管道 | 結果狀態 |
-| --- | --- | --- | --- |
-| YYYY-MM-DD HH:MM | 角色名稱 | 送達位置 | 已交付／無新訊／未驗 |
+- Routine ID／Owner／基準與來源
+- 觸發與授權依據
+- 執行：時間、結果、證據／未知
+- 送達：目的窗口、證據／失敗／未知
+- 錯誤、重試、阻塞與下一步
 
-- **已交付**：有執行紀錄且已送達。
-- **無新訊**：有執行紀錄，但沒有需提報的新資訊，依設定未送出。
-- **未驗**：查不到執行紀錄，不得推定成功或失敗。
+執行與送達分欄；沒有證據不填成功。此模板不建立新 routine、呼叫服務或啟動排程。
+
+## 唯一規則來源
+
+- [執行／送達定義](../protocols/routine-core.md#R02)
+- [Task 狀態](../protocols/task-lifecycle.md#T02)
