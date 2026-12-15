@@ -1,0 +1,40 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "checked_at": "2026-12-15T01:23:50.325168+00:00",
+  "validation_scope": "LOCAL_DOCUMENT_DELIVERY_ONLY",
+  "source_file_sha256_matches": 73,
+  "source_git_blobs_equal_fixed_remote_tree": 73,
+  "local_head_unchanged": "6e98b79b4f26869477a8230bfa8d0fbe269e7812",
+  "local_status": "clean",
+  "target_repository_write_count": 0,
+  "prior_assets": [
+    {
+      "task": "PCS-ARCH-002",
+      "archive_sha256": "044dd04d7384914fd38bcb9499fd1b9f256fe13e1b37d6c029cafe3de769e725",
+      "archive_and_local_manifest_hashes_match": 88
+    },
+    {
+      "task": "PCS-ARCH-003",
+      "archive_sha256": "b6dbb08b879ca38a4f7c97db5762b9d0753842884bc41b3d7acf6b3784848c97",
+      "archive_and_local_manifest_hashes_match": 43
+    },
+    {
+      "task": "PCS-ARCH-004",
+      "archive_sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+      "archive_and_local_manifest_hashes_match": 103
+    }
+  ],
+  "candidate_file_sha256_matches": 139,
+  "materialization_hashes_current": true,
+  "mapping_hashes_current": true,
+  "patch_sha256_matches": true,
+  "root_document_checks_passed": 12,
+  "non_author_qa_passed": 41,
+  "qa_scope": "Non-author Agent on shared Cloud; not independent human/account/Grok environment",
+  "grok_runtime_tests": 0,
+  "external_controlled_tests": 0,
+  "implementation_authorization": "NO",
+  "additional_cost": "NT$0",
+  "final_package_method": "After writing manifest, reopen ZIP, CRC-test and independently hash every entry plus live deliverable. No archive/checksum self-hash is embedded. Manifest excludes its own hash; manifest is protected by external ZIP SHA-256.",
+  "packaged_markdown_local_links_and_fragments_valid": 502
+}

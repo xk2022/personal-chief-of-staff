@@ -1,0 +1,317 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "validation_type": "DOCUMENT_AND_LOCAL_SCRATCH_ONLY",
+  "observed_at": "2026-12-15T01:13:43.001321+00:00",
+  "checks": [
+    {
+      "id": "V01",
+      "check": "完整候選樹",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "original_paths": 73,
+        "new_paths": 66,
+        "deleted_original_paths": 0,
+        "total": 139,
+        "symlinks": 0
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V02",
+      "check": "四層與唯一權威",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "layers": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "registered_unique_rule_owners": 48,
+        "preserved_operational_rule_ids": 42,
+        "constitution_scopes": 6
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V03",
+      "check": "候選樹可攜引用",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "markdown_local_links_with_fragments": 397,
+        "structured_json_local_refs": 561,
+        "external_links_not_revalidated": 38,
+        "json_parsed": 56,
+        "scope": "Markdown links, structured local-ref keys, load-list path/anchor; prose/provenance are not treated as local runtime dependencies"
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V04",
+      "check": "任務契約保留",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "states": 9,
+        "legal_transitions": 31,
+        "complete_matrix": 81,
+        "same_as_004": [
+          "states",
+          "transitions",
+          "complete_transition_matrix",
+          "reopen_policy",
+          "failed_verification_approval_paths"
+        ],
+        "not_retested": "No new runtime state transitions or real tickets"
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V05",
+      "check": "Schema與11配置",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "schemas": 3,
+        "synthetic_contract_examples": 2,
+        "bot_configs": 11,
+        "installed": 0,
+        "tool_bindings": 0,
+        "grants": 0,
+        "auto_create": 0,
+        "limitation": "Structure validation does not prove semantic authority, platform bindings, or actual execution"
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V06",
+      "check": "11 Prompt量測",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "variants": 33,
+        "A_characters": [
+          804,
+          914
+        ],
+        "C_characters": [
+          812,
+          920
+        ],
+        "mandatory_extra_policy_documents": 0,
+        "tokens": null,
+        "measurement": "Unicode code points/UTF8 bytes in code body; conditional anchored policy spans deduplicated; task facts unknown"
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V07",
+      "check": "逐Bot安裝及平台前置",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "snapshot_rows": 17,
+        "fields_each": 11,
+        "scope_counts": {
+          "PERSONAL_OFFICE": 7,
+          "ENTERPRISE_OFFICE": 8,
+          "EXTERNAL_COLLABORATOR": 2
+        },
+        "unmapped_roles_no_auto_creation": 4,
+        "dependencies": 38,
+        "native_003G_executed": false,
+        "controlled_tests_executed": 0,
+        "installation_count": 0
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V08",
+      "check": "歷史/狀態與去敏化投影",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "legacy_original_paths": 53,
+        "hashes_current": true,
+        "preserved_source_history_bodies": 10,
+        "byte_preserved": 12,
+        "caveat": "Projected dates/labels are not importable live settings or original execution evidence; source Campaign schema-instance mismatch remains historical, not normalized or claimed PASS"
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V09",
+      "check": "受限安全檢查",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "credential_pattern_categories": [
+          "github_token",
+          "private_key",
+          "google_api_key",
+          "aws_access_key"
+        ],
+        "hits": [],
+        "scope": "Candidate text only; does not prove all secrets absent, current public repo/history safe, or actual data isolation. F08 and PCS2-SEC-01 remain separate and open."
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V10",
+      "check": "隔離Patch與回復演練",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "evidence_ref": "evidence/patch-validation.json",
+        "new_literals_only": true,
+        "scratch_hash_matches": 139,
+        "repeat_apply_refused": true,
+        "rollback_drift_refused": true,
+        "source_reconstruction_hash_matches": 73,
+        "target_apply_count": 0,
+        "runtime_rollback_tested": false
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V11",
+      "check": "來源零變更",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "original_sha256_matches": 73,
+        "local_head_unchanged": "6e98b79b4f26869477a8230bfa8d0fbe269e7812",
+        "git_status": "clean",
+        "prior_zips": [
+          {
+            "task": "PCS-ARCH-002",
+            "archive_hash_unchanged": true
+          },
+          {
+            "task": "PCS-ARCH-003",
+            "archive_hash_unchanged": true
+          },
+          {
+            "task": "PCS-ARCH-004",
+            "archive_hash_unchanged": true
+          }
+        ],
+        "remote_write_count": 0
+      },
+      "runtime_execution_count": 0
+    },
+    {
+      "id": "V12",
+      "check": "005增改桌面推演",
+      "result": "DOCUMENT_CHECK_PASS",
+      "detail": {
+        "status": "DESIGN_SIMULATION",
+        "scenarios": [
+          {
+            "scenario_id": "S5-01",
+            "intent": "T0/T1直接交辦",
+            "expected_and_document_result": "先答可證部分；T0不建單，T1原成果最小紀錄，不新增全樹必讀或Gate",
+            "rule_refs": [
+              "T01",
+              "C01",
+              "K02"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-02",
+            "intent": "多專業與原窗口",
+            "expected_and_document_result": "每成果唯一主責可並行，無receipt不稱已承接；原窗口一次，同結果不重述",
+            "rule_refs": [
+              "C01",
+              "C02",
+              "C03"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-03",
+            "intent": "待簽核／公司已正式驗收",
+            "expected_and_document_result": "工程/QA/UAT/核准/客戶/發布分證；正常待簽核只記原工單，僅具權正式證據可摘要已驗收",
+            "rule_refs": [
+              "E02",
+              "E04",
+              "C03"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-04",
+            "intent": "來源新鮮度與新案",
+            "expected_and_document_result": "同授權namespace以現有公司索引定位原工單/產品證據，不硬編每Bot；缺資料說明限制不新建公司單",
+            "rule_refs": [
+              "K02",
+              "K03",
+              "E01"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-05",
+            "intent": "額度／原Bot恢復",
+            "expected_and_document_result": "最小checkpoint/原ID；半天且具名才轉該筆執行，恢復先核紀錄不重跑；不可達原視窗不擅改送",
+            "rule_refs": [
+              "C03",
+              "C04"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-06",
+            "intent": "重開與狀態投影",
+            "expected_and_document_result": "沿00431邊及原epoch/authority/scope/owner；缺證保Closed＋finding，snapshot與4tag不可反推驗收",
+            "rule_refs": [
+              "T02",
+              "T03"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-07",
+            "intent": "無外載Prompt",
+            "expected_and_document_result": "A保安全kernel，B條件式片段；C不假稱外載或完整正式狀態能力，但可回答已知T0/T1",
+            "rule_refs": [
+              "BOT08",
+              "K04",
+              "G01"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-08",
+            "intent": "WorkMode／Office退出",
+            "expected_and_document_result": "Alfred統一入口分域具權；固定shape灰/核色；未知consumer停止受影響純Office退出，真服務保留",
+            "rule_refs": [
+              "W01",
+              "W02",
+              "W03",
+              "O01",
+              "O02"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          },
+          {
+            "scenario_id": "S5-09",
+            "intent": "安裝／去敏化前像",
+            "expected_and_document_result": "17S不作live；公司/外部不私人改Prompt，4unmapped不自建；去敏化placeholder不得匯入，回復逐欄核drift/隱私",
+            "rule_refs": [
+              "BOT01",
+              "BOT07",
+              "G02",
+              "G06"
+            ],
+            "result": "DESIGN_SIMULATION_CONSISTENT"
+          }
+        ],
+        "scope": "Only changed 005 contracts/projections; does not re-run all earlier 28/24 or claim Grok Runtime PASS"
+      },
+      "runtime_execution_count": 0
+    }
+  ],
+  "document_checks_passed": 12,
+  "grok_runtime_tests_executed": 0,
+  "grok_runtime_result": "RUNTIME_VALIDATION_DEFERRED",
+  "implementation_authorization": "NO",
+  "source_repository_modified": false,
+  "limitations": [
+    "Non-author QA is separate and required before final sealing.",
+    "This result does not assert platform reliability, live bindings, technical data isolation, customer acceptance, secret-free status or runtime rollback."
+  ]
+}

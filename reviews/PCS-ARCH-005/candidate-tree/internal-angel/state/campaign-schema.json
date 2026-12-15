@@ -1,0 +1,425 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "campaign-schema.json",
+  "title": "White Angel Campaign Schema",
+  "description": "白天使 Campaign 去敏化管理資料結構（對齊 governance/campaign-protocol.md 與 protocols/task-lifecycle.md）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "campaign_id",
+    "title",
+    "owner",
+    "governance_owner",
+    "priority",
+    "status",
+    "rag",
+    "start_date",
+    "due_date",
+    "timezone",
+    "milestones",
+    "tasks",
+    "risks",
+    "pending_approvals",
+    "data_classification"
+  ],
+  "properties": {
+    "campaign_id": {
+      "type": "string",
+      "pattern": "^SEREN-[0-9]{4}-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    },
+    "english_name": {
+      "type": "string",
+      "maxLength": 150
+    },
+    "objective": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "owner": {
+      "enum": [
+        "family-steward",
+        "life-steward",
+        "health-coach",
+        "leisure-planner"
+      ]
+    },
+    "governance_owner": {
+      "type": "string",
+      "const": "seren"
+    },
+    "priority": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "status": {
+      "enum": [
+        "Draft",
+        "Ready",
+        "Active",
+        "On Hold",
+        "At Risk",
+        "Completed",
+        "Closed",
+        "Cancelled"
+      ]
+    },
+    "rag": {
+      "enum": [
+        "Green",
+        "Amber",
+        "Red",
+        "Pending"
+      ]
+    },
+    "start_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "due_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "timezone": {
+      "type": "string",
+      "default": "Asia/Taipei"
+    },
+    "departments": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "family-steward",
+          "life-steward",
+          "health-coach",
+          "leisure-planner"
+        ]
+      }
+    },
+    "related_campaigns": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^SEREN-[0-9]{4}-[0-9]{3}$"
+      }
+    },
+    "success_criteria": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/success_criterion"
+      }
+    },
+    "milestones": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/milestone"
+      }
+    },
+    "tasks": {
+      "description": "只存正式 Task ID 與索引，不得自行建立或覆寫全局 Task。",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/task_reference"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dependency"
+      }
+    },
+    "pending_approvals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/approval"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/risk"
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "last_reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "next_review_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "reviewer": {
+          "type": "string"
+        }
+      }
+    },
+    "closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "Not Started",
+            "In Progress",
+            "Pending Verification",
+            "Closed"
+          ]
+        },
+        "evidence_location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "只允許填寫去敏化的授權文件索引，不得填入 L3 敏感資料內容。"
+        },
+        "closed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "data_classification": {
+      "description": "GitHub 僅允許存放 L1 或 L2 去敏化資料，嚴禁 L3 敏感明細。",
+      "enum": [
+        "L1",
+        "L2"
+      ]
+    }
+  },
+  "$defs": {
+    "success_criterion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "status": {
+          "enum": [
+            "Pending",
+            "In Progress",
+            "Verified",
+            "Blocked"
+          ]
+        }
+      }
+    },
+    "milestone": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "due_date",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^M[0-9]+$"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "due_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "status": {
+          "enum": [
+            "Pending",
+            "In Progress",
+            "Completed",
+            "Blocked"
+          ]
+        }
+      }
+    },
+    "task_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task_id",
+        "owner"
+      ],
+      "properties": {
+        "task_id": {
+          "type": "string",
+          "pattern": "^[樞白活健家閒]-[0-9]{8}-[0-9]{2}$"
+        },
+        "owner": {
+          "enum": [
+            "family-steward",
+            "life-steward",
+            "health-coach",
+            "leisure-planner"
+          ]
+        },
+        "milestone_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "status": {
+          "enum": [
+            "Pending",
+            "In Progress",
+            "Completed",
+            "Blocked"
+          ]
+        }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "status": {
+          "enum": [
+            "Pending",
+            "Approved",
+            "Rejected",
+            "Deferred"
+          ]
+        },
+        "approver_role": {
+          "type": "string"
+        },
+        "approval_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    },
+    "risk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "impact",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "impact": {
+          "enum": [
+            "High",
+            "Medium",
+            "Low"
+          ]
+        },
+        "likelihood": {
+          "enum": [
+            "High",
+            "Medium",
+            "Low",
+            "Unknown"
+          ]
+        },
+        "mitigation": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "status": {
+          "enum": [
+            "Open",
+            "Mitigating",
+            "Resolved",
+            "Accepted"
+          ]
+        }
+      }
+    }
+  },
+  "$comment": "PCS-ARCH-005 P candidate: schema shape retained; not live evidence or permission to install. Canonical Task semantics: protocols/task-lifecycle.md#T02; Campaign semantics: internal-angel/governance/campaign-protocol.md."
+}

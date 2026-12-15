@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dashboard-schema.json",
+  "title": "White Angel Family Operations Dashboard",
+  "description": "家庭主控板衍生顯示結構。state/bots/*.json 是固定基準快照來源，不是 live、全局 Task Registry 或新中央登錄庫；不改既有 HomeAssistant／服務。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "updated_at",
+    "overall_rag",
+    "departments",
+    "campaigns",
+    "task_summary",
+    "pending_decisions",
+    "risk_summary",
+    "data_classification"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reporting_period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_date",
+        "end_date"
+      ],
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "overall_rag": {
+      "$ref": "#/$defs/rag"
+    },
+    "departments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/department"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "campaigns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/campaign_summary"
+      }
+    },
+    "task_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "received_or_routed",
+        "in_progress",
+        "pending_approval",
+        "blocked",
+        "executed_or_verified",
+        "overdue"
+      ],
+      "properties": {
+        "received_or_routed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "in_progress": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pending_approval": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blocked": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "executed_or_verified": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "overdue": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_reference": {
+          "type": "string",
+          "description": "必要來源參照；來源可為受控真任務系統或固定基準快照。不得由投影推定 live 或已執行。"
+        }
+      }
+    },
+    "pending_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "decision_id",
+          "summary",
+          "status",
+          "requires_chairman_approval"
+        ],
+        "properties": {
+          "decision_id": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "status": {
+            "enum": [
+              "Pending",
+              "Approved",
+              "Rejected",
+              "Deferred"
+            ]
+          },
+          "requires_chairman_approval": {
+            "type": "boolean"
+          },
+          "due_date": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "risk_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "properties": {
+        "high": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "medium": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "low": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "family_wellbeing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "workload_status": {
+          "enum": [
+            "Normal",
+            "Elevated",
+            "Overloaded",
+            "Unknown"
+          ]
+        },
+        "rest_status": {
+          "enum": [
+            "Adequate",
+            "NeedsAttention",
+            "Unknown"
+          ]
+        },
+        "support_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "data_classification": {
+      "description": "GitHub 僅允許存放 L1 或 L2 去敏化資料，嚴禁 L3 敏感明細。",
+      "enum": [
+        "L1",
+        "L2"
+      ]
+    }
+  },
+  "$defs": {
+    "rag": {
+      "type": "string",
+      "enum": [
+        "Green",
+        "Amber",
+        "Red",
+        "Pending"
+      ]
+    },
+    "department": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "department_id",
+        "rag",
+        "status"
+      ],
+      "properties": {
+        "department_id": {
+          "enum": [
+            "family-steward",
+            "life-steward",
+            "health-coach",
+            "leisure-planner"
+          ]
+        },
+        "rag": {
+          "$ref": "#/$defs/rag"
+        },
+        "status": {
+          "enum": [
+            "Normal",
+            "Attention",
+            "Blocked"
+          ]
+        },
+        "open_task_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "campaign_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "campaign_id",
+        "status",
+        "rag"
+      ],
+      "properties": {
+        "campaign_id": {
+          "type": "string",
+          "pattern": "^SEREN-[0-9]{4}-[0-9]{3}$"
+        },
+        "status": {
+          "enum": [
+            "Draft",
+            "Ready",
+            "Active",
+            "On Hold",
+            "At Risk",
+            "Completed",
+            "Closed",
+            "Cancelled"
+          ]
+        },
+        "rag": {
+          "$ref": "#/$defs/rag"
+        },
+        "next_milestone_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "progress_percent": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    }
+  },
+  "$comment": "PCS-ARCH-005 P candidate: schema shape retained; not live evidence or permission to install. Canonical Task semantics: protocols/task-lifecycle.md#T02; Campaign semantics: internal-angel/governance/campaign-protocol.md."
+}

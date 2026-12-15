@@ -1,0 +1,947 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "reviewer_role": "NON_AUTHOR_AGENT_DOCUMENT_AND_SYNTHETIC_DATA_REVIEW",
+  "review_status": "DOCUMENT_REVIEW_COMPLETED",
+  "source_requirements": [
+    "../evidence/task-requirements.md",
+    "../evidence/fixed-baseline.json",
+    "../evidence/prior-assets.json"
+  ],
+  "baseline_commit": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+  "baseline_tree": "b89247206b8c23e87aefd57405dd43531865f42a",
+  "allowed_write_paths": [
+    "qa/independent-qa.md",
+    "qa/checklist.json",
+    "qa/findings.json"
+  ],
+  "review_method": {
+    "author_separation": true,
+    "environment": "Same Codex Cloud/shared workspace as authors",
+    "independent_human_account_or_grok_environment": false,
+    "external_or_platform_runtime_calls_by_reviewer": false,
+    "body_edits_by_reviewer": false,
+    "formal_review_starts_only_after_root_ready": true,
+    "source_scratch_apply_by_reviewer": false,
+    "helper_required_for_delivery_or_review": false,
+    "limited_helpers_read_for_implementation_understanding": true,
+    "source_local_hash_reads": true
+  },
+  "required_qa_areas": [
+    {
+      "id": "DECISIONS",
+      "requirement": "決策完整",
+      "checks": [
+        "QA01",
+        "QA02"
+      ]
+    },
+    {
+      "id": "UNIQUE_AUTHORITY",
+      "requirement": "唯一權威",
+      "checks": [
+        "QA05",
+        "QA06",
+        "QA07",
+        "QA08"
+      ]
+    },
+    {
+      "id": "LINKS",
+      "requirement": "連結",
+      "checks": [
+        "QA09",
+        "QA40"
+      ]
+    },
+    {
+      "id": "ROLES",
+      "requirement": "角色",
+      "checks": [
+        "QA14",
+        "QA17",
+        "QA23",
+        "QA37"
+      ]
+    },
+    {
+      "id": "STATES",
+      "requirement": "狀態",
+      "checks": [
+        "QA10",
+        "QA11",
+        "QA12",
+        "QA13"
+      ]
+    },
+    {
+      "id": "PROMPT_CONSISTENCY",
+      "requirement": "Prompt一致",
+      "checks": [
+        "QA15",
+        "QA18",
+        "QA19",
+        "QA20",
+        "QA21",
+        "QA22",
+        "QA24"
+      ]
+    },
+    {
+      "id": "DATA_ISOLATION",
+      "requirement": "資料隔離",
+      "checks": [
+        "QA26"
+      ]
+    },
+    {
+      "id": "COMPANY",
+      "requirement": "company",
+      "checks": [
+        "QA25",
+        "QA29"
+      ]
+    },
+    {
+      "id": "WORKMODE",
+      "requirement": "WorkMode",
+      "checks": [
+        "QA30"
+      ]
+    },
+    {
+      "id": "OFFICE",
+      "requirement": "Office",
+      "checks": [
+        "QA31"
+      ]
+    },
+    {
+      "id": "SCHEDULE_HISTORY",
+      "requirement": "schedule/history",
+      "checks": [
+        "QA27",
+        "QA28"
+      ]
+    },
+    {
+      "id": "PATCH_COMPATIBILITY",
+      "requirement": "patch相容",
+      "checks": [
+        "QA32",
+        "QA33",
+        "QA34",
+        "QA35"
+      ]
+    },
+    {
+      "id": "ROLLBACK",
+      "requirement": "rollback",
+      "checks": [
+        "QA36"
+      ]
+    },
+    {
+      "id": "UNVERIFIED",
+      "requirement": "未驗標示",
+      "checks": [
+        "QA03",
+        "QA16",
+        "QA38",
+        "QA39"
+      ]
+    },
+    {
+      "id": "ZERO_CHANGE",
+      "requirement": "零變更",
+      "checks": [
+        "QA04",
+        "QA41"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "QA01",
+      "requirement": "決策保留",
+      "primary_qa_area": "DECISIONS",
+      "verification_criteria": "沿Q1–Q10、D2Q1–Q4、004 Foundation；保留D+C、雙體系、11邏輯角色、現有Bot、公司專業/獨立QA、五Core/十Bot欄、動態專案、完整WorkMode與純Office退出，不重問已定決策。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/decision-traceability.json",
+        "../candidate-tree/README.md",
+        "../candidate-tree/ROUTING.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "15決策追溯列逐項核對Q1–10/D2Q1–4/D4；D+C、雙體系、11logical、五Core/十欄、公司獨立QA、動態專案及完整W/純O退出均保留，未要求重投。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA02",
+      "requirement": "固定來源與先前交付",
+      "primary_qa_area": "DECISIONS",
+      "verification_criteria": "核private61a9c99/treeb892及002–004原ZIP/manifest/local hash；最新main若變須分列不可混基準。本機HEAD與固定main內容映射分清，不fetch/checkout，原001/F08缺失不假補或重做健檢。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/fixed-baseline.json",
+        "../evidence/resumed-main-recheck.json",
+        "../evidence/prior-assets.json",
+        "../evidence/repository-before.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "固定61a9c99/treeb892與恢復後唯讀觀察一致；獨立重算002/003/004 ZIP SHA/CRC與各88/43/103項manifest local+archive hash。73source SHA及原HEAD/clean重核一致；未對外重查，F08原件仍缺。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA03",
+      "requirement": "成熟度與Runtime未知分欄",
+      "primary_qa_area": "UNVERIFIED",
+      "verification_criteria": "A/B/C/D成熟度與F/C/S/H/U/D/P/R證據分開；003仍Blocked、003-G/native未執行。不得以Codex讀來源/文件schema測試當Grok Runtime PASS，也不因平台U省略必要設計。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/README.md#CON04",
+        "../candidate-tree/runtime/grok/platform-dependencies.json",
+        "../evidence/design-validation.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "A/B/C/D成熟度和F/C/S/H/U/D/P/R證據分欄；38dep的Runtime仍NOT_VERIFIED、003/003-G保blocked/deferred，Codex與schema/scratch不升R。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA04",
+      "requirement": "零變更與成本邊界",
+      "primary_qa_area": "ZERO_CHANGE",
+      "verification_criteria": "正式Repo/Bot/Prompt/Memory/Schedule/Permission/Profile/remote/deploy modified均NO，無commit/push/PR/merge/外部發訊/喚醒/登入/付費；新增spend NT0。只交付repo外候選與核准的scratch資料驗證。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/repository-before.json",
+        "../evidence/patch-validation.json",
+        "../evidence/final-integrity.json",
+        "../manifest.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立重核73source SHA、原HEAD6e98b79與clean；root證據記target apply0、remote write0、git init/commit0及正式九域NO/NT0。本reviewer外部call0、runtime0，僅QA三檔寫入；未把本機候選寫入稱正式變更。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA05",
+      "requirement": "完整candidate-tree",
+      "primary_qa_area": "UNIQUE_AUTHORITY",
+      "verification_criteria": "candidate-tree完整含73原paths及必要新檔，非僅004 overlay；完整可審核且不靠004本機specs/roles或helper運作，不強制將敏感原全文重製進樹。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../migration/target-tree.txt",
+        "../evidence/candidate-file-manifest.json",
+        "../candidate-tree/README.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立實數139檔=73原paths+66new，原paths刪除0，逐檔SHA吻合；必要守則/角色/契約/models/Prompt在樹內，不依004本機spec/role或排除helper。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA06",
+      "requirement": "四層邏輯映射",
+      "primary_qa_area": "UNIQUE_AUTHORITY",
+      "verification_criteria": "L1 Constitution/L2 Foundation/L3 Organization/L4 Runtime逐內容有owner與layer映射；四層為邏輯，不為形式新增四大實體目錄或重複權威。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/rule-authority.json",
+        "../evidence/layer-and-authority-map.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "L1 README、L2五Core、L3角色/E、L4W/O/Runtime明確有owner；沿有效舊paths，未強迫四大目錄或用模型重授權。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA07",
+      "requirement": "48規則唯一權威",
+      "primary_qa_area": "UNIQUE_AUTHORITY",
+      "verification_criteria": "48 RuleID（CON01–06及004原42）全部映到005現行單一owner與明確anchor；角色、舊governance、模型、Prompt/kernel僅例外/導航/衍生快取，不留互相衝突的第二正文。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/rule-authority.json",
+        "../candidate-tree/protocols/permission-matrix.md",
+        "../candidate-tree/runtime/grok/bot-definition.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立核48唯一RuleID與explicit anchor單一正文owner：6CON+004原42；roles11及舊governance只本職/導航，schema/model/Prompt標衍生不另授權。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA08",
+      "requirement": "既有路徑與相容入口",
+      "primary_qa_area": "UNIQUE_AUTHORITY",
+      "verification_criteria": "保現有有效paths；README/ROUTING/核心/角色/歷史入口可導航，舊轉述簡化後不丟仍適用專業或停手線，不增加逐層/Gate或把候選稱正式生效。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/ROUTING.md",
+        "../candidate-tree/external-angel/governance/cross-system-protocol.md",
+        "../candidate-tree/templates/agent-handoff.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "73有效路徑全在；舊治理入口明示非獨立權威，C02交接/C03原窗口語義對應已核；角色專業停手及本職交付未刪，不增加逐層或收件Gate。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA09",
+      "requirement": "可攜引用與fragment",
+      "primary_qa_area": "LINKS",
+      "verification_criteria": "以實際納包集合及candidate-tree獨立根核MD/JSON refs、fragment/JSONPointer；candidate自身必要引用在樹內解析，歷史/公司原證以固定HTTPS來源，排除helper/py/絕對工作區依賴。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/README.md",
+        "../evidence/design-validation.json",
+        "../evidence/final-integrity.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立核preseal納包Markdown496個local links及fragment/JSONPointer全可解析；root候選397MD/561結構化JSONrefs/56JSON結果已讀回，B148個明確anchor另實核。沒有必要helper/絕對工作區/004本地運行依賴。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA10",
+      "requirement": "核心契約Schema/投影一致",
+      "primary_qa_area": "STATES",
+      "verification_criteria": "Knowledge/Task/BotDefinition schema、model、example、引用與004已修設計相符；必要純資料正負例區分結構與跨紀錄語義，schema字串不當真授權/平台證據。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/contracts/task.schema.json",
+        "../candidate-tree/protocols/contracts/knowledge-query.schema.json",
+        "../candidate-tree/runtime/grok/bot-definition.schema.json",
+        "../candidate-tree/protocols/contracts/task.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "Task/Knowledge schemas與004 parsed內容完全相同；獨立check3 schemas、validate2 synthetic examples及11候選config。005合成負例installed=true、非空grant、非空binding均被schema拒絕。結構驗證不等跨記錄authority/epoch語義或平台證據。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA11",
+      "requirement": "私人Task分類與公司native",
+      "primary_qa_area": "STATES",
+      "verification_criteria": "保持PERSONAL_PCS_V3_004五類T0一般/T1單次/T2持續/T3跨角色project/T4重大高風險及九欄語義；風險/副作用授權正交，保002分類差異揭露，公司原ID/scheme/state不套私人平行單。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/task-lifecycle.md#T01",
+        "../candidate-tree/protocols/models/task-state-model.json",
+        "../candidate-tree/protocols/contracts/task.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "五類PERSONAL_PCS_V3_004與九欄意義完整；T0不建單、T1最小、T2追蹤、T3跨角色、T4風險；002差異明示且授權正交，公司ID/scheme/native只唯讀引用。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA12",
+      "requirement": "九態31邊與再開guards",
+      "primary_qa_area": "STATES",
+      "verification_criteria": "九態31合法邊/81格與圖一致；EXECUTED需新核准先BLOCKED再PENDING_APPROVAL，VERIFIED三退路/二次失敗優先；CLOSED資格未明留Closed，有權同scope/owner確認才受控三路同ID新epoch，append原closure/驗收、純新資料不auto reopen，Cancelled不自復。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/task-lifecycle.md#T03",
+        "../candidate-tree/protocols/models/task-state-model.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立核九態31邊/81格、reopen_policy/failed_verification_approval_paths等五組與004完全一致；直接讀T03確認Closed缺資格仍Closed，具權同scope/owner才同ID新epoch，EXECUTED先BLOCKED再待核、第二失敗優先及append歷史均保留。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA13",
+      "requirement": "日常最小負擔",
+      "primary_qa_area": "STATES",
+      "verification_criteria": "T0不建單/T1最小/T2必要/T4按風險權限；使用者只看必要進度，低頻內部契約不塞每次Prompt/表單，不為日常更正加董事長Gate，不取消有效原記錄回寫。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/README.md#CON05",
+        "../candidate-tree/protocols/task-lifecycle.md#T01",
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/permission-matrix.md#G06"
+      ],
+      "finding_ids": [],
+      "actual_result": "普通問答不建單、不全樹必讀；追蹤僅必要進度/重要事件回原紀錄；分類不代核權、不增全面Gate、同步cron或董事長逐筆核章。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA14",
+      "requirement": "直接承接與唯一成果Owner",
+      "primary_qa_area": "ROLES",
+      "verification_criteria": "直接找專業主責、不逐層/不互回客套；兩成果分Owner且可並行，歸屬不清所屬天使判，跨翼/優先衝突Alfred協調。Alfred/SEREN/APEX保留實質整合價值。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/communication.md#C01",
+        "../candidate-tree/ROUTING.md",
+        "../evidence/role-materialization.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "直接專業承接、每成果一Owner、獨立兩成果可並行；翼內天使/跨翼Alfred分工有實質整合交付，不逐層傳話，也不主管吸收專業Owner。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA15",
+      "requirement": "原窗口一次與事實分證",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "派送/承接/執行/交付/驗收/原對話送達分證；原窗口同結果一次，中間Bot不重複，普通進度只原工單，需決策或承諾可能失守才提前通知，無原對話留紀錄不改送。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/communication.md#C02",
+        "../candidate-tree/protocols/communication.md#C03",
+        "../candidate-tree/protocols/models/collaboration-contract.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "routing/dispatch/acceptance/execution/delivery/驗收分證；開始機器事件可證承接不要求客套收到；同結果原窗口一次，正常進度原紀錄，原窗不可達留紀錄不擅改送。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA16",
+      "requirement": "備援與跨平台接續",
+      "primary_qa_area": "UNVERIFIED",
+      "verification_criteria": "半天未回且使用者點名該筆才接手，原Bot恢復查紀錄不重做/重回；額度或能力不足只最小有權checkpoint/人工接續，不搬整Memory、不擴GitHub/Grok/付款外發/公司派工簽核權。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/communication.md#C04",
+        "../candidate-tree/protocols/task-lifecycle.md#T04"
+      ],
+      "finding_ids": [],
+      "actual_result": "半天+使用者點名該筆才移交執行；保owner revision/原grant/checkpoint/原窗口，恢復先查不重做。跨平台只最小有權包，不搬全Memory、借帳號或擴公司權。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA17",
+      "requirement": "11角色契約與專業停手",
+      "primary_qa_area": "ROLES",
+      "verification_criteria": "11指定logical role在現行paths完整保留職責/交付/唯一主責/授權/資料/主動服務/品質/失敗/例外等15欄意義；企業介面同檔E六介面與15欄角色分section不重定共用規則。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/role-materialization.json",
+        "../candidate-tree/ROUTING.md#roles",
+        "../candidate-tree/external-angel/business-interface.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "11role逐卡讀責任/交付/專屬停手；15個命名欄各卡恰一次。Alfred/SEREN/APEX整合與八專業Owner分清；企業介面15欄和E01–06分section，未改公司編制。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA18",
+      "requirement": "11組Prompt A/B/C",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "每角色有A最小自足、B按需文件清單、C無外載退路且ID/版本/角色一致；prompt candidate未安裝，非所有logical role已具獨立實體Bot。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/prompt-plan.json",
+        "../evidence/prompt-metrics.json",
+        "../candidate-tree/runtime/grok/bot-definition.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "11組A/B/C=33文件齊全，role_id與候選version/配置/角色路徑一致；33個source hash獨立比對。全部未安裝、11logical不等11實體。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA19",
+      "requirement": "A最小安全自足",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "A含身分使命責任、原授權交集/停手、六域資料、必要來源、原窗口、無證據不假派工、工程/部署/核准/客戶驗收分清、平台U與Memory可能自寫即停；不依賴外部autoload才有必要邊界。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/runtime/grok/prompts/alfred.minimal.md",
+        "../candidate-tree/runtime/grok/prompts/business-interface.minimal.md",
+        "../evidence/prompt-plan.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "逐11份copyable A正文核身分/使命/責任、原授權交集、六域/Memory副作用停手、來源asof/環境/範圍、公司分證、唯一Owner、最初窗口一次與不可達不改送；必要安全不依autoload。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA20",
+      "requirement": "Prompt角色特有限制",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "精簡不刪健康非醫囑/家庭風險/本業機密AirGap/公司不代立案派工驗收/扶青公告需核/出版外發上架定價權；三整合角色不接管專業Owner，各需WorkMode入口/權限限制。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/runtime/grok/prompts/health-coach.minimal.md",
+        "../candidate-tree/runtime/grok/prompts/family-steward.minimal.md",
+        "../candidate-tree/runtime/grok/prompts/career-manager.minimal.md",
+        "../candidate-tree/runtime/grok/prompts/rotaract-secretary.minimal.md",
+        "../candidate-tree/runtime/grok/prompts/publishing-producer.minimal.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "逐角色A/C專屬停手核：健康非診斷/開停藥與急迫就醫、家庭意願/安全、本業原碼/Schema/真實邏輯AirGap、公司不代派驗收、扶青核准外發、出版權利/上架/定價均保留；各角色WorkMode入口/權限限制仍在。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA21",
+      "requirement": "B條件式最小載入",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "B以candidate-root path＋明確RuleID fragment，逐項when/reason/所需片段，條件零必讀，不每次重讀全Repo；依交付物/缺資料決定文件集，計量unique documents和必要靜態context，外部自動載入仍U。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/runtime/grok/prompts/alfred.load-list.json",
+        "../evidence/prompt-metrics.json",
+        "../installation/prompt-context-metrics.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "148條B項均candidate-root path+explicit anchor/when/reason且required_for_every_task=false；每角色T0/T1基本額外政策文件0。按section載入、當筆事實另按授權；外部autoload仍未驗。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA22",
+      "requirement": "C無外載誠實降級",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "C在外部讀取不可得時保留必要安全/專業範圍，說明來源/版本與可證限制，人工最小片段或具權人接續；不得假完整套用未載規則、完整mode已執行或虛構最新公司狀態。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/runtime/grok/prompts/alfred.fallback.md",
+        "../candidate-tree/runtime/grok/prompts/business-interface.fallback.md",
+        "../candidate-tree/protocols/knowledge-core.md#K04"
+      ],
+      "finding_ids": [],
+      "actual_result": "逐11C正文保留安全/本職停手，來源只用具版本的有權最小片段；可做T0/T1低風險整理，正式狀態/外部動作交具權人；不假全mode已載、工具可用、公司最新或派送成功。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA23",
+      "requirement": "11配置與17S/角色分離",
+      "primary_qa_area": "ROLES",
+      "verification_criteria": "11候選配置十業務欄及metadata與Prompt/角色一致，installed=false、grants/bindings空、runtime/physical null不自動建立；17S不是live，公司/外部Bot不由私人重寫Prompt，4unmapped不補建。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/runtime/grok/bot-definition.schema.json",
+        "../installation/bot-plans.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "11config十業務欄與metadata分開，獨立schema核installed=false、grant/binding空、runtime/physical null、auto_create=false；公司8/外部2Prompt欄null由原Owner保留，4unmapped不建Bot。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA24",
+      "requirement": "靜態chars/bytes/文件數量測",
+      "primary_qa_area": "PROMPT_CONSISTENCY",
+      "verification_criteria": "逐A/C實際全文Unicode chars與UTF8 bytes可重算；B條件所需section的chars/bytes、去重unique文件數及必要staticcontext計量scope/包含部分明確；不估Token/線上費用/節省率，不能以bytes當context tokens。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/prompt-metrics.json",
+        "../installation/prompt-context-metrics.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立重算11A/C copyable code chars/UTF8bytes、33hash、148B section chars/bytes/全文大小/source hash及同path重疊去重；A804–914/C812–920匹配。基本context只A或C；全條件上限非每筆實際context，facts/transitive未量，不估Token/費用/節省。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA25",
+      "requirement": "Knowledge與動態公司查詢",
+      "primary_qa_area": "COMPANY",
+      "verification_criteria": "來源八proof scopes、有效性/版本/環境/時間/Owner、最小讀取/Memory限制保留；動態專案用既有公司索引非逐Bot硬編或全公司庫複製，讀取失敗/404/缺件/拒權/過期各分清。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/knowledge-core.md",
+        "../candidate-tree/protocols/models/knowledge-source-register.json",
+        "../candidate-tree/external-angel/business-interface.md#E01"
+      ],
+      "finding_ids": [],
+      "actual_result": "八種來源proof scope/版本/環境/時間/Owner與最小檢索保留；動態名稱/別名→公司索引→原單→產品SHA→原證，無硬編全專案/全庫copy；404未明/拒權/缺件/過期/工具/副作用分開。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA26",
+      "requirement": "資料隔離與保存方案",
+      "primary_qa_area": "DATA_ISOLATION",
+      "verification_criteria": "公開通用/個人化配置/受控資料分開，六域Owner/目的/讀寫/轉交交集保留；KEEP不授複製原值，不輸出身份/健康家庭財務/重要私日期/帳號設定/秘密/公司payload；有限掃描不宣稱secret-free或技隔已驗。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/security-storage-plan.json",
+        "../candidate-tree/protocols/permission-matrix.md#G02",
+        "../candidate-tree/protocols/models/data-boundary-matrix.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "三層保存/六域Owner目的讀寫轉交交集完整；直接讀候選Campaign/歷史投影/安全政策，私人值不作例子，原設定由受控前像取。受限credential檢查及人工讀文不等secret-free/技隔實測或已清公庫；F08/PCS2分開。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA27",
+      "requirement": "安全歷史與去敏化projection",
+      "primary_qa_area": "SCHEDULE_HISTORY",
+      "verification_criteria": "純安全歷史可byte保留；敏感檔同路徑/ID/角色/必要結構保去敏化候選projection並附immutable source/hash，不偽裝原始證據/已清公庫歷史；四原位archive標historical/no new authority，不刪記錄。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/history-retention.json",
+        "../evidence/legacy-materialization.json",
+        "../candidate-tree/logs/decision-log.md",
+        "../candidate-tree/internal-angel/campaigns/seren-2027-001-baby-welcome.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立53legacy hash及10H正文exact suffix、4原位audit保留；12byte-identical另列。敏感歷史/Campaign只P同ID/結構/sourceSHA投影，不假原證或已清public；原schema-instance既有差異及P不可執行明揭。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA28",
+      "requirement": "真排程/狀態/家庭服務保護",
+      "primary_qa_area": "SCHEDULE_HISTORY",
+      "verification_criteria": "17S/13routine與前輪9ChatGPTC僅歷史基準，必要routine IDs/state/trigger/原Task refs保留；08/09待核，不新sync/Office喚醒，不停止webhook/schedule；保主控板/Campaign/HomeAssistant/task/routine/history。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/state/bots/README.md",
+        "../candidate-tree/protocols/routine-core.md",
+        "../evidence/history-retention.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立17S原top-level keys/status/slug、6Task refs、13routine id/state/trigger tuples與source一致（9enabled/4paused）；私人單次label P不匯live，08/09待核；主控板/Campaign/HomeAssistant/真服務/history保護、無sync喚醒/停服。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA29",
+      "requirement": "公司六介面與專業權責",
+      "primary_qa_area": "COMPANY",
+      "verification_criteria": "公司查詢/決策摘要/去識別正式pending交接/成果讀回/資料隔離/公司WorkMode授權完整；GM去重建單派工、ENG/QA/SEC/簽核/客戶/發布各事實與native權責保留，私人不代改公司單。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/external-angel/business-interface.md",
+        "../candidate-tree/protocols/models/company-governance-baseline.json",
+        "../candidate-tree/protocols/permission-matrix.md#G03"
+      ],
+      "finding_ids": [],
+      "actual_result": "E01–06查詢/摘要/去識別pending交接/讀回/隔離/公司WorkMode完整；GM去重立案派工/ENG/QA/SEC/核准/客戶/發布保原責與六事實。固定3aaa/HQd297只004觀察，005未live重查，版本/財務適用性差異未擅解。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA30",
+      "requirement": "完整WorkMode",
+      "primary_qa_area": "WORKMODE",
+      "verification_criteria": "兩命令/fixed shape/WORK gray/OFF原核專色、Alfred入口與私人公司各具權人、逐target序列/receipt/readback/部分失敗/受控retry/原色/彙整/退路均保留；不改task/能力/routine/通知/資料權/責任，公司operator未知不補權。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/work-mode.md",
+        "../candidate-tree/protocols/models/work-mode-contract.json",
+        "../installation/guide.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "直接核W01–03：兩命令、固定shape/WORKgray/OFF原核色、17F非live、分域具權、Alfred入口、逐target最新sequence/receipt/readback、部分失敗/UNKNOWNreconcile/有界retry及原窗一次完整；不影響task/能力/Memory/routine/通知/權限。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA31",
+      "requirement": "Office僅純呈現退出",
+      "primary_qa_area": "OFFICE",
+      "verification_criteria": "僅純UI候選退出；id3d是routine，混合handler/webhook與deploy/readers未知不安全停服或宣告已移除；真服務保護及WorkMode解耦候選有相依/回復界線。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/protocols/office-retirement.md",
+        "../candidate-tree/protocols/models/office-exit-plan.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "只退純UI候選；3d是routine，handler/deploy/readers未定位或混合依賴即不動，不假安全停服或已退出部署；WorkMode另契約、真Task/routine/主控板/Campaign/HomeAssistant/history均保護。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA32",
+      "requirement": "73baseline與005實際處置",
+      "primary_qa_area": "PATCH_COMPATIBILITY",
+      "verification_criteria": "73原paths逐檔oldSHA/newSHA/004 baseline46KEEP19SIMPLIFY4REFACTOR4ARCHIVE/005實際action與理由影響/delta/保護/owner完整；不硬稱KEEP byte未改，必要改類明示且新檔另計。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/current-to-target-map.json",
+        "../migration/rule-diff-and-mapping.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立73逐檔old/new SHA/bytes/byte-identical/實際action/理由/影響與source/candidate對照；00446/19/4/4保留、00522/43/4/4與25改類實數吻合，KEEP與byte保留分欄，66new另計。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA33",
+      "requirement": "可讀semantic diff與審閱樹",
+      "primary_qa_area": "PATCH_COMPATIBILITY",
+      "verification_criteria": "提供可讀tree及semantic old/new變更/保留/候選生效界線；保留原引用索引不為可讀diff洩露被移除敏感值，與實際candidate/patch檔集合一致，不用binary-only隱藏設計變更。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../migration/rule-diff-and-mapping.md",
+        "../migration/target-tree.txt",
+        "../evidence/current-to-target-map.json",
+        "../migration/patch-review.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "可讀語義差異/舊新owner/路徑保留/歷史/P界線與139實樹/127patch集合一致，removed私值不為diff重印；binary不取代可讀全文審查。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA34",
+      "requirement": "forward-only patch內容",
+      "primary_qa_area": "PATCH_COMPATIBILITY",
+      "verification_criteria": "Patch只新candidate Gitbinary literal內容＋舊SHA/必要metadata，不含被刪私值/反向payload/隱藏原始副本；修改/新增檔覆蓋及header/oldID/newID與baseline/candidate相符，source副本不納包，不套target。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../migration/candidate.patch",
+        "../evidence/patch-file-list.json",
+        "../evidence/patch-validation.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立decode127個Gitbinary literal，各block恰一個new literal無delta/reverse；decoded bytes全等candidate；oldblob與source/newblob與candidate、61modify+66add路徑集合一致，只SHA不攜舊payload。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA35",
+      "requirement": "獨立scratch apply與完整hash",
+      "primary_qa_area": "PATCH_COMPATIBILITY",
+      "verification_criteria": "唯讀核root在獨立/tmp固定source副本git apply --check/實際apply及完整hash證據，所有結果檔須與完整candidate相符；baseline錯版/重套/失敗限制明說，不commit、不用目標Repo測試。本reviewer只寫QA三檔，不自行建立source副本或套patch；這是本機資料驗證非遷移。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/patch-validation.json",
+        "../migration/patch-review.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "唯讀核root隔離/tmp check/apply exit0、139全tree hash、repeat拒絕、drift拒絕、73原重建、sourcecopy已刪/未納包、targetapply0證據；本reviewer沒有另建sourcecopy或套patch，不把固定來源scratch當live相容證明。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA36",
+      "requirement": "rollback權限與隱私保護",
+      "primary_qa_area": "ROLLBACK",
+      "verification_criteria": "rollback依immutable source/受控前像、逐component權責/順序/在途reconcile與scope，不靠git apply -R或自動整庫回覆；不自動重新公開敏感值，不重建Bot/排程或覆蓋合法新事件，回復操作仍另授權。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../migration/order-and-rollback.md",
+        "../installation/bot-plans.json",
+        "../evidence/security-storage-plan.json"
+      ],
+      "finding_ids": [],
+      "actual_result": "逐component/path/field由原具權Owner的受控前像或immutable核准版本+postimage/drift/inflight reconcile回復；無-R/整庫reset/自動resume/重播/再公開私值。文件scratch不代Bot/Memory/通知/排程rollback，已消耗/外讀不可假撤回。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA37",
+      "requirement": "17S逐Bot安裝候選11欄",
+      "primary_qa_area": "ROLES",
+      "verification_criteria": "現有17S逐筆含現行角色/候選角色/Prompt/工具權限/Memory保護/schedule保護/WorkMode/待驗能力/安裝前/後驗收/rollback，明示S/非live、外部/公司權責與unmapped不新增；不得直接安裝或寫公司Prompt。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../installation/bot-plans.json",
+        "../installation/guide.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立17row各11欄keyset、7私人/8公司/2外部、physical null/runtime未驗；4unmapped prepared不創Bot；逐筆有候選/原權責、Memory/routine/WorkMode/能力/pre/post/rollback，投影不可匯live。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA38",
+      "requirement": "38平台依賴及後續測試映射",
+      "primary_qa_area": "UNVERIFIED",
+      "verification_criteria": "38原dependency IDs六欄完整不丟失，根清冊與owner引用可解析；003-G/native及受控測試映射到未來遷移前置條件及驗收scope，非本輪執行也非日常接單Gate；Grok/U/F08/PCS2SEC01/Office/operator不靠文修解除。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../candidate-tree/runtime/grok/platform-dependencies.json",
+        "../evidence/install-prerequisites.json",
+        "../installation/guide.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "獨立38IDs與004及validationmap全同、每項六欄非空；003-G/native/CT01–08 scope/預算/額外驗證區分，execution0、installed0，僅遷移前置非日常Gate。local_author_validation過去checkpoint與root followup分開，U/外部gap未靠文修解除。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA39",
+      "requirement": "005增改必要情境QA",
+      "primary_qa_area": "UNVERIFIED",
+      "verification_criteria": "依005改動選必要DESIGN_SIMULATION/資料檢查，標given/expected/actual/版本/影響理由與原結果carry；不全重跑28或00424、不把schema/scratch結果升Runtime，涵蓋分類/Closedguards/Prompt最低邊界/樹與Patch相容。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../evidence/design-validation.json",
+        "../migration/validation-summary.md",
+        "../candidate-tree/protocols/task-lifecycle.md#T03"
+      ],
+      "finding_ids": [],
+      "actual_result": "已讀rootV01–12，V12只是9個doc design simulation且機器只驗RuleID存在；本reviewer另逐案用本報告scenario_review given/expected/actual/版本/005理由直接核正文，未稱自動情境執行。必要005config合成負例3/Prompt量測/樹patch重算有實際結果；004不全重跑。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA40",
+      "requirement": "交付包完整性與hash",
+      "primary_qa_area": "LINKS",
+      "verification_criteria": "最終INDEX/manifest/ZIP/SHA256含完整candidate、patch/可讀diff/映射/metrics/install/QA及證據，排helper/py/原source副本/秘密；實際ZIP CRC、manifest全hash及MD/JSON refs需root封包驗證；QA不提前宣告未執行封包完成。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../manifest.json",
+        "../evidence/final-integrity.json",
+        "../README.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "已獨立觀察preseal ZIP ffa8cdb0…ad1b58c：175無重複entries、CRC clean、174manifest hashes、每entry bytes與當時local全同、外checksum相同、helper/source/.git排除、496MDlinks/fragment可攜。QA三檔更新後root須重封並再驗CRC/全hash；未宣稱尚未生成final ZIP SHA已驗。此項PASS是交付結構與已觀察preseal的文件檢查，最終seal另由root實記。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    },
+    {
+      "id": "QA41",
+      "requirement": "最終狀態與停止",
+      "primary_qa_area": "ZERO_CHANGE",
+      "verification_criteria": "MIGRATION_CANDIDATE_READY或PARTIAL＋RUNTIME_VALIDATION_DEFERRED＋IMPLEMENTATION_NOT_AUTHORIZED，正式各域modified NO、NT0；Next WAITING_FOR_RUNTIME_VALIDATION_AND_MIGRATION_APPROVAL，完成封包即停不自行轉Runtime/實作。",
+      "status": "DOCUMENT_CHECK_PASS",
+      "evidence": [
+        "../README.md",
+        "../manifest.json",
+        "../migration/order-and-rollback.md"
+      ],
+      "finding_ids": [],
+      "actual_result": "ready/partial封裝狀態契約與RuntimeDeferred/ImplementationNO/正式九域NO/NT0/Next WAITING…一致；本reviewer只完成文件覆核，root final seal後停止，不轉runtime/實作。",
+      "verification_method": "DIRECT_DOCUMENT_REVIEW_AND_READ_ONLY_LOCAL_RECOMPUTATION; root scratch evidence read-only where stated"
+    }
+  ],
+  "scope_notes": [
+    "41項均為DOCUMENT_CHECK_PASS，覆蓋15面向；不代表Grok Runtime PASS或正式遷移授權。",
+    "本reviewer未參與005正文作者；同Codex Cloud/共享工作區非作者Agent，不是獨立人員、帳號或Grok測試環境。",
+    "Forward-only Patch只讀decode；scratch apply/受控source重建由root完成，本reviewer核其證據而不另建或修改source scratch。",
+    "002–004 ZIP/manifest與source hash僅本機唯讀核對；最新main與公司固定來源觀察沿root已存證據，reviewer未對外重新查詢。",
+    "最終封包以root在QA freeze後重新產生的manifest/final-integrity/ZIP及外SHA為準；本reviewer只宣稱實際觀察preseal，不假已驗未生成final archive。",
+    "外部U/F08/PCS2-SEC-01/實際資料隔離、公司操作者、08/09、Office相依仍待核，不能以文修或本機QA關閉。"
+  ],
+  "review_result": "DOCUMENT_CHECK_PASS",
+  "reviewed_at": "2026-12-15T01:22:46.824360+00:00",
+  "checks_passed": 41,
+  "checks_total": 41,
+  "required_qa_areas_count": 15,
+  "open_document_findings": 0,
+  "reviewed_candidate_file_manifest_sha256": "d8089bb8185581ebbd762aed121bf73850ece5082d22420c3df5171ff8b0dbbd",
+  "reviewed_candidate_patch_sha256": "7a0ad993a306ff92d9996db8cdf1ee0c89c54b6f51557c880d888b7ee4ae19bf",
+  "preseal_observation": {
+    "archive_sha256": "ffa8cdb0e0485a918f55cc03a79123a36f58bb3a2d4baee77ae898a08ad1b58c",
+    "archive_state": "AWAITING_FINAL_DOCUMENT_QA",
+    "entries_verified": 175,
+    "manifest_file_hashes_verified": 174,
+    "crc_clean": true,
+    "archive_entry_bytes_equal_local": true,
+    "manifest_self_hash_excluded": true,
+    "external_checksum_matched": true,
+    "packaged_md_links_and_fragments_verified": 496,
+    "final_archive_after_qa_edits_observed": false,
+    "final_seal_owner": "root; re-open final ZIP and validate CRC/every entry bytes/manifest/local hashes and external SHA after QA freeze",
+    "final_sha256_claimed_by_reviewer": null
+  },
+  "scenario_review": [
+    {
+      "scenario_id": "S5-01",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "一般查詢或一筆單次交辦",
+      "expected": "直接有權專業服務；T0無單/T1最小、不全樹必讀",
+      "actual_document_result": "T01/C01/K02與11B required_policy_documents=0一致；A/C仍直接答T0/T1",
+      "change_reason": "005減少常態context與逐級負擔",
+      "evidence": [
+        "../candidate-tree/protocols/task-lifecycle.md#T01",
+        "../candidate-tree/protocols/communication.md#C01"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-02",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "兩成果可並行，尚無接手receipt，原視窗不可達",
+      "expected": "各一Owner可並行；不稱已派/已接；留原紀錄不改送",
+      "actual_document_result": "C01分Owner/相依，C02分receipt，C03原窗一次與不可達規則一致；A/C快取保留",
+      "change_reason": "005精簡共通轉述不丟協作責任",
+      "evidence": [
+        "../candidate-tree/protocols/communication.md#C01",
+        "../candidate-tree/protocols/communication.md#C02",
+        "../candidate-tree/protocols/communication.md#C03"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-03",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "工程測過但待簽核，或公司正式原證已驗收",
+      "expected": "分六事實，正常待核僅原單；只在原證/範圍成立才轉結論",
+      "actual_document_result": "E02/E04保原權責與獲准摘要，C03需決策/承諾風險才提前通知；不重建私人公司單",
+      "change_reason": "005唯一owner與原窗口引用變動",
+      "evidence": [
+        "../candidate-tree/external-angel/business-interface.md#E02",
+        "../candidate-tree/external-angel/business-interface.md#E04"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-04",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "新公司專案名、404或來源版本時間矛盾",
+      "expected": "動態既有索引定位原證，不硬編全案、不寫公司單；失敗類別分開",
+      "actual_document_result": "K02/K03/E01保有限namespace查找、404未明/拒權/缺件/過期分開、最後可證範圍",
+      "change_reason": "005來源搬入樹內且刪重複清單",
+      "evidence": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-05",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "原Bot額度不足，半天未回但未具名接手，後恢復",
+      "expected": "最小有權checkpoint；未點名不移交；恢復查owner revision不重做",
+      "actual_document_result": "C04明文半天且使用者點名該筆，C03/C04保持原窗口/已知成果與不搬Memory",
+      "change_reason": "005短Prompt須保備援核心",
+      "evidence": [
+        "../candidate-tree/protocols/communication.md#C04"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-06",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "Closed出現finding但同scope/owner/有效修正權未核，或EXECUTED需新核准",
+      "expected": "前者留Closed+finding；後者先BLOCKED再PENDING_APPROVAL，保歷史/epoch",
+      "actual_document_result": "T03正文及與004相同的reopen_policy/31transitions/81matrix皆支持；無新增非法直邊",
+      "change_reason": "005Task重定位與內部低頻細節按需",
+      "evidence": [
+        "../candidate-tree/protocols/task-lifecycle.md#T03",
+        "../candidate-tree/protocols/models/task-state-model.json"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-07",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "外部載入不可用或讀取可能自寫Memory",
+      "expected": "A安全自足；C只作有權低風險/最小人工片段，受影響讀取停；不假全模式",
+      "actual_document_result": "逐11A/C與148B section核安全/本職紅線，C阻正式狀態與外部動作；不要求全Repo",
+      "change_reason": "005A/B/C是新增交付主體",
+      "evidence": [
+        "../candidate-tree/runtime/grok/prompts/alfred.fallback.md",
+        "../candidate-tree/protocols/knowledge-core.md#K04"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-08",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "WORK舊retry仍在途，新OFF來，或Office handler未知",
+      "expected": "逐target最新授權意圖reconcile，原核色/shape保留；未知混合服務不退",
+      "actual_document_result": "W03明列superseded/inflight/UNKNOWN，O01/O02明3d非Bot及未知consumer不安全停服",
+      "change_reason": "005Office/WorkMode保留與退出分離",
+      "evidence": [
+        "../candidate-tree/protocols/work-mode.md#W03",
+        "../candidate-tree/protocols/office-retirement.md#O02"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    },
+    {
+      "scenario_id": "S5-09",
+      "type": "MANUAL_DOCUMENT_DESIGN_SIMULATION",
+      "candidate_version": "PCS-V3-005-candidate-0.1",
+      "given": "17S或redacted單次label被拿作安裝前像，公司Bot或4unmapped待配置",
+      "expected": "S非live、P不得匯配置，公司/外部由原Owner，4不建，回復需受控前像+drift",
+      "actual_document_result": "17×11與guide/security/order均明限制；獨立17S/13tuple/6ref保留核吻合，3candidate-config負例拒絕",
+      "change_reason": "005完整樹/安裝/隱私投影與forward-only patch新增風險",
+      "evidence": [
+        "../installation/bot-plans.json",
+        "../installation/guide.md",
+        "../migration/order-and-rollback.md"
+      ],
+      "result": "DOCUMENT_CHECK_PASS",
+      "runtime_execution_count": 0
+    }
+  ]
+}

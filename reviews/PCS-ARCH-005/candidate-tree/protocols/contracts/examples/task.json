@@ -1,0 +1,123 @@
+{
+  "contract_version": "0.4-candidate",
+  "design_status": "P_CANDIDATE",
+  "runtime_status": "NOT_VERIFIED",
+  "governance_domain": "PERSONAL",
+  "task_id": "活-20261215-01",
+  "legacy_record_ref": null,
+  "original_record_ref": "https://example.invalid/original-record",
+  "classification_scheme": "PERSONAL_PCS_V3_004",
+  "classification": "T2",
+  "native_classification": null,
+  "state_scheme": "PERSONAL_PCS_V3_004",
+  "state": "IN_PROGRESS",
+  "native_state": null,
+  "company_task_ref": null,
+  "record_mode": "ORIGINAL_RECORD",
+  "owner_role": "life-steward-example",
+  "ownership_revision": 0,
+  "current_epoch": 1,
+  "record_revision": 6,
+  "deliverables": [
+    {
+      "deliverable_id": "DELIVERABLE-EXAMPLE",
+      "owner_role": "life-steward-example",
+      "expected_output": "補正原合成清單中已具權修正的一項",
+      "scope_ref": "SCOPE-ORIGINAL-EXAMPLE",
+      "version": "candidate-r2",
+      "environment": "DESIGN_ONLY"
+    }
+  ],
+  "authorization": {
+    "action_grant_refs": [
+      "EXISTING-CORRECTION-GRANT-EXAMPLE"
+    ],
+    "allowed_actions": [
+      "prepare_draft"
+    ],
+    "requested_side_effects": [],
+    "stop_lines": [
+      "no_external_send",
+      "no_payment",
+      "no_company_dispatch"
+    ]
+  },
+  "facts": {
+    "execution_status": "NOT_STARTED",
+    "execution_evidence_refs": [],
+    "delivery_status": "NOT_DELIVERED",
+    "delivery_evidence_refs": [],
+    "acceptance_records": [
+      {
+        "epoch": 0,
+        "verdict": "PASS",
+        "actor_role": "life-steward-example",
+        "scope_ref": "SCOPE-ORIGINAL-EXAMPLE",
+        "version": "candidate-r1",
+        "environment": "DESIGN_ONLY",
+        "evidence_refs": [
+          "ACCEPTANCE-EPOCH0-EXAMPLE"
+        ],
+        "deliverable_id": "DELIVERABLE-EXAMPLE"
+      },
+      {
+        "epoch": 0,
+        "verdict": "DISPUTED",
+        "actor_role": "life-steward-example",
+        "scope_ref": "SCOPE-ORIGINAL-EXAMPLE",
+        "version": "candidate-r1",
+        "environment": "DESIGN_ONLY",
+        "evidence_refs": [
+          "FINDING-EXAMPLE"
+        ],
+        "deliverable_id": "DELIVERABLE-EXAMPLE"
+      }
+    ],
+    "publication_status": "NOT_APPLICABLE",
+    "publication_evidence_refs": []
+  },
+  "reply_window": {
+    "original_conversation_ref": "CONVERSATION-ORIGINAL-EXAMPLE",
+    "reply_owner_role": "original-window-example",
+    "new_destination_authority_ref": null
+  },
+  "last_transition": {
+    "from": "CLOSED",
+    "to": "IN_PROGRESS",
+    "event": "AUTHORIZED_REOPEN",
+    "event_evidence_refs": [
+      "REOPEN-EPOCH1-EXAMPLE"
+    ]
+  },
+  "closure_events": [
+    {
+      "epoch": 0,
+      "closure_ref": "CLOSURE-EPOCH0-EXAMPLE",
+      "acceptance_refs": [
+        "ACCEPTANCE-EPOCH0-EXAMPLE"
+      ],
+      "record_location": "https://example.invalid/original-record",
+      "closed_at": "2026-12-15T00:00:00+08:00",
+      "owner_role": "life-steward-example"
+    }
+  ],
+  "reopen_history": [
+    {
+      "new_epoch": 1,
+      "authority_ref": "EXISTING-CORRECTION-GRANT-EXAMPLE",
+      "authority_basis": "EXISTING_CORRECTION_GRANT",
+      "same_scope_confirmed": true,
+      "reason": "原範圍合成清單補正，不新增外部動作",
+      "finding_ref": "FINDING-EXAMPLE",
+      "prior_closure_ref": "CLOSURE-EPOCH0-EXAMPLE",
+      "owner_role": "life-steward-example",
+      "expected_record_revision": 5
+    }
+  ],
+  "finding_refs": [
+    "FINDING-EXAMPLE"
+  ],
+  "lifetime_verification_failure_count": 1,
+  "history_policy": "APPEND_ONLY_KEEP_PRIOR_EPOCHS",
+  "closure_integrity": "CHALLENGED"
+}

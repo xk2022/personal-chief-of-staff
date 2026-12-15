@@ -1,0 +1,20 @@
+{
+  "slug": "external-angel",
+  "name": "曜衡｜黑天使",
+  "zone": "黑天使・對外創造區",
+  "status": "idle",
+  "status_note": "P 固定基準摘要：保原 status／tasks／routine；原私人或非必要敘述由 Owner 於受控來源核對，非 live。",
+  "tasks": [],
+  "routines": [
+    {
+      "id": "automation-1796804386659",
+      "name": "每日對外摘要寫入行事曆",
+      "state": "enabled",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "每日 21:30（CRON_TZ=Asia/Taipei 30 21 * * *）",
+      "token_risk": "active_recurring",
+      "last_run": "2026-12-12 21:53:14 UTC+8 (succeeded)"
+    }
+  ],
+  "updated_at": "2026-12-14 11:25 UTC+8"
+}

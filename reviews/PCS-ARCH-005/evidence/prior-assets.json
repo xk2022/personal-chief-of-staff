@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-15T00:25:28.696574+00:00",
+  "verified": [
+    {
+      "task": "PCS-ARCH-002",
+      "sha256": "044dd04d7384914fd38bcb9499fd1b9f256fe13e1b37d6c029cafe3de769e725",
+      "archive_entries": 89,
+      "manifest_files": 88,
+      "all_local_and_archive_hashes_match": true,
+      "status": "BLUEPRINT_COMPLETED"
+    },
+    {
+      "task": "PCS-ARCH-003",
+      "sha256": "b6dbb08b879ca38a4f7c97db5762b9d0753842884bc41b3d7acf6b3784848c97",
+      "archive_entries": 44,
+      "manifest_files": 43,
+      "all_local_and_archive_hashes_match": true,
+      "status": "GROK_RUNTIME_ACCESS_BLOCKED"
+    },
+    {
+      "task": "PCS-ARCH-004",
+      "sha256": "fa106879172b0a8a24b7673405c65b6ee1f155282b6cebb6dc8cb6d64197e7bd",
+      "archive_entries": 104,
+      "manifest_files": 103,
+      "all_local_and_archive_hashes_match": true,
+      "status": "FOUNDATION_SPEC_COMPLETED"
+    }
+  ]
+}

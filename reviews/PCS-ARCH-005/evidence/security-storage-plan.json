@@ -1,0 +1,76 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "artifact_type": "P_THREE_LAYER_STORAGE_PLAN",
+  "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+  "native_003G_executed": false,
+  "controlled_tests_executed": 0,
+  "implementation_authorization": "IMPLEMENTATION_NOT_AUTHORIZED",
+  "installed_bot_count": 0,
+  "external_tool_calls_this_install_authoring": 0,
+  "next_state": "WAITING_FOR_RUNTIME_VALIDATION_AND_MIGRATION_APPROVAL",
+  "classification_authority": "Data Owner/董事長；公司資料由公司既有權責，外部服務由原Owner。此為保存候選，不作全資料違規/無秘密/已清除結論。",
+  "layers": [
+    {
+      "layer_id": "S1_PUBLIC_GENERIC",
+      "allowed": "通用治理/角色責任/契約/schema/去敏化候選及必要provenance/hash/結構ID；公開前由Owner核必要性。",
+      "excluded": "個人健康/家庭/財務值、重要私日期、帳號全值/登入配置、原實際完整Prompt/Memory與公司敏感payload。",
+      "location_candidate": "現有治理Repo的通用文件候選；不為本輪改visibility/history或新增服務。",
+      "policy_ref": "../candidate-tree/protocols/privacy-and-security.md",
+      "rollback_privacy": "只保新去敏化內容＋舊blob SHA；不以恢復歷史為由再公開removed私值。"
+    },
+    {
+      "layer_id": "S2_CONTROLLED_PERSONALIZATION",
+      "allowed": "個人化角色/工具binding、帳號域alias、獲准設定、必要runtime mapping與受控rollback metadata。",
+      "location_candidate": "Owner既有受控配置保存處；精確地址/ACL/retention/讀寫scope待Owner核，不在公開包宣稱已建vault。",
+      "access": "目的限定/最小權限/逐筆具權授權；公司與私人與外部原配置分域。",
+      "not_importable": "redacted state快照/routine label/Prompt候選均非live配置backup或完整安全前像。"
+    },
+    {
+      "layer_id": "S3_OWNER_SENSITIVE_SOURCE",
+      "allowed": "健康/家庭/財務原值、精確日期/聯絡資料、原始Memory/完整Prompt及必要受控原配置/前像。",
+      "location_candidate": "原Data Owner合法既有受控來源；不集中搬到治理Repo、共享Memory或其他AI。",
+      "retrieval": "僅有當次目的/合法read方法/scope時讀最小slice；未核安全就使用去敏化結論或列gap。",
+      "restore": "只有Owner可按原授權/版本/路徑取原值復原，先核drift及隱私目的，不能將原值重新公開。"
+    }
+  ],
+  "projection_rules": [
+    "同路徑/必要結構/ID/責任與原immutable source/hash保留，但標P candidate projection，不能把去敏化snapshot當原證或live配置。",
+    "需要精確日期/原值/原Prompt時從Owner live或受控preimage取，不用placeholder或例示label重建提醒。",
+    "本輪未建新資料庫/vault/連線、未搬真正敏感原值、未改任何有效ACL/retention、visibility或history。"
+  ],
+  "finding_register": [
+    {
+      "finding_id": "F08",
+      "status": "NOT_VERIFIED_ORIGINAL_TEXT_MISSING",
+      "source_status": "原Finding文字/版本/Owner/severity依據仍缺",
+      "action": "保留待取得，不猜內容、不以本候選關閉或重新健檢。"
+    },
+    {
+      "finding_id": "PCS2-SEC-01",
+      "alias_in_request": "PCS2SEC01",
+      "status": "OPEN_DATA_OWNER_REVIEW",
+      "severity": "NOT_ASSIGNED",
+      "source_status": "003已核固定public範圍/候選資料類型；不是本輪重新查平台或全歷史清除證明。",
+      "action": "Data Owner另核公開必要性、分類與具體處置；不與F08合併、不宣稱已修復。"
+    }
+  ],
+  "independent_future_actions": [
+    "Repo visibility或歷史重寫/清除、憑證rotation/revoke與已公開copy/cache處理須獨立精確scope/Owner/影響/rollback授權。",
+    "外部fork/clone/cache/下載及未知history仍NOT_VERIFIED；candidate去敏化不能代原公庫安全處置完成。"
+  ],
+  "actual_changes": {
+    "visibility": false,
+    "history": false,
+    "permissions": false,
+    "secrets_rotated": false,
+    "services": false,
+    "memory": false,
+    "runtime_configuration": false
+  },
+  "provenance": {
+    "prior_assets_ref": "prior-assets.json",
+    "prior_report": "PCS-ARCH-003/08-security-exposure-review.md (provenance only)",
+    "fixed_baseline_ref": "fixed-baseline.json",
+    "original_policy_ref": "https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/external-angel/governance/security-and-privacy.md#L64-L78"
+  }
+}

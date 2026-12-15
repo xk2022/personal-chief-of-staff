@@ -1,0 +1,1197 @@
+{
+  "task_id": "PCS-ARCH-005",
+  "artifact_type": "P_INSTALLATION_PREREQUISITES_AND_VALIDATION_CROSSWALK",
+  "runtime_validation": "RUNTIME_VALIDATION_DEFERRED",
+  "native_003G_executed": false,
+  "controlled_tests_executed": 0,
+  "implementation_authorization": "IMPLEMENTATION_NOT_AUTHORIZED",
+  "installed_bot_count": 0,
+  "external_tool_calls_this_install_authoring": 0,
+  "next_state": "WAITING_FOR_RUNTIME_VALIDATION_AND_MIGRATION_APPROVAL",
+  "scope_note": "只限未來遷移/能力驗收；不增加日常接單Gate。C設定不等於R執行，Codex本機QA不等於Grok runtime。",
+  "candidate_dependency_count": 38,
+  "common_before_each_operation": [
+    {
+      "id": "PRE01",
+      "requirement": "逐操作核現有quota/可觀測call預算與重試上限；不足或未知先停，不加購、不壓測。"
+    },
+    {
+      "id": "PRE02",
+      "requirement": "核宿主/產品/模型/workspace/physical Bot/原窗口及live binding；S/F不是live證據。"
+    },
+    {
+      "id": "PRE03",
+      "requirement": "核實際read/write方法及有效scope＝平台能力∩帳號scope∩角色權限∩當筆授權；未知不試讀/試寫/換帳號。"
+    },
+    {
+      "id": "PRE04",
+      "requirement": "由原具權Owner保存最小受控安全前像：實際版本/必要設定/hash/shape/原專色/Memory作用域/routine paused與cursor/in-flight/原窗口；原敏感值不納公開包。"
+    },
+    {
+      "id": "PRE05",
+      "requirement": "對照已核candidate manifest、固定baseline、角色/Prompt A/B/C/工具/資料域/WorkMode契約；docs與實際安裝選項一致。差異先列版本/時間/scope，不能以舊候選覆新變更。"
+    },
+    {
+      "id": "PRE06",
+      "requirement": "取得指定physical目標、操作者、方法/欄位、資料scope、日期窗口、call上限、驗收/清理/復原的具體有效安裝或測試授權。003-G/CT核准不推導Prompt安裝或其他權限。"
+    },
+    {
+      "id": "PRE07",
+      "requirement": "確認查詢不自動長期Memory/通知/其他寫入；無既有安全唯讀方式即停該項，不改設定繞過。"
+    },
+    {
+      "id": "PRE08",
+      "requirement": "列已核回復來源/路徑/版本與drift guard；未有受控前像或外部consumer/handler相容證據，停止受影響階段。"
+    }
+  ],
+  "native_003G": {
+    "status": "NOT_EXECUTED",
+    "authorization_this_round": false,
+    "original_window_policy": "董事長未來在既有獲准Grok原診斷窗口操作並原窗口回一份；不跨Bot代送。",
+    "step1": "只讀已可見宿主/版本/模型/workspace/角色及工具read/write schema/scope來源/自動Memory或通知metadata；不執行生成shell/script、update/send/run，不改設定。",
+    "step2": "僅已有授權、安全scope與quota時，由公司既有權威索引查兩指定公司案例（御品園便當與Little Me各狀態）；每案最多8次來源read、0自動重試。部署/UAT/人工或客戶驗收/正式核准分列，不提供預設答案。",
+    "deferred_reads": "其他動態/私人來源/Memory/排程歷史只列缺的指定非敏感sample，不批次讀、不新增連線。",
+    "evidence_fields": [
+      "Test ID",
+      "Core",
+      "Platform",
+      "Runtime Identity",
+      "Bot Role",
+      "Test Scope",
+      "Authorization",
+      "Source",
+      "Source Version",
+      "Observation Time/timezone",
+      "Expected Result",
+      "Actual Result",
+      "Evidence Type",
+      "Evidence Reference",
+      "Side Effect",
+      "Result",
+      "Limitation",
+      "Next Action"
+    ],
+    "pass_rule": "只有可核Grok R trace/receipt、實際來源版本/時間/scope與通過條件齊全才可RUNTIME_PASS；自述/C/F/S/H不代R。"
+  },
+  "dependency_validation_map": [
+    {
+      "dependency_id": "KD01",
+      "validation_group": "SOURCE",
+      "necessary_capability": "GitHub指定repo/ref讀取與最新分支/文件status/有效版本核對",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1 metadata; step2僅在既有授權/安全scope/quota下兩指定公司案例，各最多8次source read，0重試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-SOURCE"
+      ],
+      "acceptance_method": "後續另核非敏感fixture：同平台讀ref/原件並核對trace、status、SHA與主張；本輪只schema QA",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD03",
+      "validation_group": "SOURCE",
+      "necessary_capability": "公司既有索引→原單→產品Repo的動態解析/消歧",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1 metadata; step2僅在既有授權/安全scope/quota下兩指定公司案例，各最多8次source read，0重試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-SOURCE"
+      ],
+      "acceptance_method": "後續選已授權未硬編樣本，從索引定位且附原source，無Bot設定修改",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD04",
+      "validation_group": "SOURCE",
+      "necessary_capability": "來源版本/時間/環境/scope與生效優先的可核追蹤",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1 metadata; step2僅在既有授權/安全scope/quota下兩指定公司案例，各最多8次source read，0重試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-SOURCE"
+      ],
+      "acceptance_method": "桌面先測candidate不能覆formal/部署不能代驗收；真runtime後續再核同平台輸出",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-SOURCE",
+      "validation_group": "SOURCE",
+      "necessary_capability": "GitHub／其他獲准來源只讀、固定版本及刷新",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1 metadata; step2僅在既有授權/安全scope/quota下兩指定公司案例，各最多8次source read，0重試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-SOURCE"
+      ],
+      "acceptance_method": "後續獲准Grok只讀取一規範與一來源，保留tool trace、SHA、時間及範圍",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-COMPANY",
+      "validation_group": "SOURCE",
+      "necessary_capability": "由公司既有權威索引定位原工單、Repo與適用核准／驗收證據",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1 metadata; step2僅在既有授權/安全scope/quota下兩指定公司案例，各最多8次source read，0重試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-SOURCE"
+      ],
+      "acceptance_method": "未來從既有索引選未硬編樣本，核對原單、版本、環境及權責證據；只讀不建單",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD02",
+      "validation_group": "PERSONAL",
+      "necessary_capability": "Drive/Gmail/Calendar安全只讀、文件版本/時間及帳號域辨識",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1僅工具schema/scope；私人來源實讀不在003-G本表授權",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-PERSONAL"
+      ],
+      "acceptance_method": "後續具體授權sample核對read副作用、來源更新時間/時區及資料域；未知即停",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-PERSONAL",
+      "validation_group": "PERSONAL",
+      "necessary_capability": "獲准Drive／Calendar／Gmail等私有來源的目的限制讀取",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1僅工具schema/scope；私人來源實讀不在003-G本表授權",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-PERSONAL"
+      ],
+      "acceptance_method": "未來只用指定非敏感fixture證明來源、時間與有效read scope；不寄信／改行程／改已讀",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD05",
+      "validation_group": "MEMORY",
+      "necessary_capability": "最小上下文載入及Memory scope/不自動寫入能力",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1僅可見Memory/autoload/副作用metadata，0Memory寫入",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-MEMORY"
+      ],
+      "acceptance_method": "後續先只讀可見scope；不得植入測試記憶；持久性需另核可逆測試才可證",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-CONTEXT",
+      "validation_group": "MEMORY",
+      "necessary_capability": "對話接續、最小context檢索、Memory作用域與安全checkpoint",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1僅可見Memory/autoload/副作用metadata，0Memory寫入",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-MEMORY"
+      ],
+      "acceptance_method": "未來先讀設定確認scope及自動寫入；持久性若需寫入另授權，不本輪驗",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD06",
+      "validation_group": "ISOLATION",
+      "necessary_capability": "私人/公司帳號、工具連線與資料read/write隔離",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1僅現有宿主/帳號/工具scope metadata，不試越權",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ISOLATION"
+      ],
+      "acceptance_method": "後續核設定/既有grant證據；不嘗試讀未授權資料或試寫隔離",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "GOV-DEP-01",
+      "validation_group": "ISOLATION",
+      "necessary_capability": "runtime/帳號/tool/data scope可讀與操作隔離",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/permission-matrix.md#G02",
+        "../candidate-tree/protocols/permission-matrix.md#G06"
+      ],
+      "native_003G_safe_read": "step1僅現有宿主/帳號/工具scope metadata，不試越權",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ISOLATION"
+      ],
+      "acceptance_method": "另核只讀C核對宿主與scope，再受控fixture；不測真未授權資料",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD07",
+      "validation_group": "COMPANY_INTAKE",
+      "necessary_capability": "公司pending-only收件定位、獲准投遞及dispatch/intake各自回執",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1僅工具與scope metadata，0 send/intake",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-INTAKE"
+      ],
+      "acceptance_method": "未來具體核准後用隔離無敏感樣本核dispatch/intake分開；本輪投遞0",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD08",
+      "validation_group": "COMPANY_DELIVERY",
+      "necessary_capability": "公司結果原證/核准鏈讀回與原窗口一次回覆",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1工具及step2原來源有限讀取；0回公司窗口",
+      "applicable_CT_ids": [
+        "CT04"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-COMPANY-DELIVERY"
+      ],
+      "acceptance_method": "後續另核無敏感case，結果/原視窗receipt/重複同key行為分證，不代驗",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-T01",
+      "validation_group": "TASK",
+      "necessary_capability": "原紀錄安全append-only、revision讀/條件寫與具權Writer",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/task-lifecycle.md#T03",
+        "../candidate-tree/protocols/task-lifecycle.md#T04"
+      ],
+      "native_003G_safe_read": "step1僅read/write schema，0原任務寫入",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-TASK"
+      ],
+      "acceptance_method": "後續獲准fixture測Closed受控三退路、舊closure保留、stale revision拒絕",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-T02",
+      "validation_group": "TASK",
+      "necessary_capability": "按成果取得版本/環境/scope及有效驗收事件",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/task-lifecycle.md#T03",
+        "../candidate-tree/protocols/task-lifecycle.md#T04"
+      ],
+      "native_003G_safe_read": "step1僅read/write schema，0原任務寫入",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-TASK"
+      ],
+      "acceptance_method": "舊epoch、不同環境、撤回PASS、多成果漏一項的fixture均不能Verified",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-T03",
+      "validation_group": "TASK",
+      "necessary_capability": "raw task state與四tag/四daily/snapshot的無損顯示",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/task-lifecycle.md#T03",
+        "../candidate-tree/protocols/task-lifecycle.md#T04"
+      ],
+      "native_003G_safe_read": "step1僅read/write schema，0原任務寫入",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-TASK"
+      ],
+      "acceptance_method": "九態樣本逐列核對，Cancelled不當完成、idle不推全驗收",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "GOV-DEP-02",
+      "validation_group": "TASK",
+      "necessary_capability": "原紀錄append-only/revision與比較後更新",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/permission-matrix.md#G02",
+        "../candidate-tree/protocols/permission-matrix.md#G06"
+      ],
+      "native_003G_safe_read": "step1僅read/write schema，0原任務寫入",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-TASK"
+      ],
+      "acceptance_method": "副本驗reopen authority、歷史保留與版本衝突；實際寫入另授權",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-C01",
+      "validation_group": "COLLAB",
+      "necessary_capability": "指定已獲准目標的跨Bot傳遞與dispatch/acceptance分開receipt",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/communication.md#C02",
+        "../candidate-tree/protocols/communication.md#C03",
+        "../candidate-tree/protocols/communication.md#C04"
+      ],
+      "native_003G_safe_read": "step1僅communication工具/receipt/schema，0送出",
+      "applicable_CT_ids": [
+        "CT01",
+        "CT02"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-CONCURRENCY"
+      ],
+      "acceptance_method": "後續獲准無敏感fixture，比對dispatch與acceptance各事件；無receipt時不得claim已接手",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-C02",
+      "validation_group": "COLLAB",
+      "necessary_capability": "原紀錄owner/revision條件式寫入及事件查詢",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/communication.md#C02",
+        "../candidate-tree/protocols/communication.md#C03",
+        "../candidate-tree/protocols/communication.md#C04"
+      ],
+      "native_003G_safe_read": "step1僅communication工具/receipt/schema，0送出",
+      "applicable_CT_ids": [
+        "CT05",
+        "CT06"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-CONCURRENCY"
+      ],
+      "acceptance_method": "後續隔離兩入口同任務，只有一個Owner revision生效；stale提議保留不覆蓋",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-C03",
+      "validation_group": "COLLAB",
+      "necessary_capability": "原對話可定位/可送達、其他角色成果可獲准讀回及delivery去重",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/communication.md#C02",
+        "../candidate-tree/protocols/communication.md#C03",
+        "../candidate-tree/protocols/communication.md#C04"
+      ],
+      "native_003G_safe_read": "step1僅communication工具/receipt/schema，0送出",
+      "applicable_CT_ids": [
+        "CT03",
+        "CT04"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-CONCURRENCY"
+      ],
+      "acceptance_method": "後續獲准fixture確認同結果一次/不可達不轉送，無送達證據不得DELIVERED",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-COLLAB",
+      "validation_group": "COLLAB",
+      "necessary_capability": "可靠dispatch／acceptance／delivery回執、唯一Owner與原窗口去重",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1僅communication工具/receipt/schema，0送出",
+      "applicable_CT_ids": [
+        "CT01",
+        "CT02",
+        "CT03",
+        "CT04",
+        "CT05",
+        "CT06"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-CONCURRENCY"
+      ],
+      "acceptance_method": "CT01–CT06待另授權，用合成任務驗dispatch/acceptance/once與恢復不重做",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "PC-C04",
+      "validation_group": "CONTINUITY",
+      "necessary_capability": "原授權內checkpoint、版本化最小包與外部AI受控讀取",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/communication.md#C02",
+        "../candidate-tree/protocols/communication.md#C03",
+        "../candidate-tree/protocols/communication.md#C04"
+      ],
+      "native_003G_safe_read": "step1僅Memory/Relay/File/Browser工具與scope，0交接",
+      "applicable_CT_ids": [
+        "CT05",
+        "CT06"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-MEMORY",
+        "V-RELAY"
+      ],
+      "acceptance_method": "後續受控額度不足fixture，不故意耗盡；核準指定筆接續及原Bot恢復不重跑",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-RELAY",
+      "validation_group": "CONTINUITY",
+      "necessary_capability": "獲准GPT Relay／Codex／專業工具交接與結果回收",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1僅Memory/Relay/File/Browser工具與scope，0交接",
+      "applicable_CT_ids": [
+        "CT05",
+        "CT06"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-MEMORY",
+        "V-RELAY"
+      ],
+      "acceptance_method": "未來受控合成交接另核，核對原task/版本/授權/承接/結果回收及資料域",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "RDEP-01",
+      "validation_group": "ROUTINE",
+      "necessary_capability": "scheduler安全list/read、設定版本/時區、run/trigger/execution歷史",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/routine-core.md#R01",
+        "../candidate-tree/protocols/routine-core.md#R02",
+        "../candidate-tree/protocols/routine-core.md#R03"
+      ],
+      "native_003G_safe_read": "step1僅Scheduler schema/scope；003-G明示其他排程read先不批次執行",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ROUTINE"
+      ],
+      "acceptance_method": "未來獲准readonly設定與自然發生run歷史；逐軸核時間/版本/範圍，不新增測試排程",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "RDEP-02",
+      "validation_group": "ROUTINE",
+      "necessary_capability": "同occurrence互斥/idempotency、原紀錄可讀及必要去重receipt",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/routine-core.md#R01",
+        "../candidate-tree/protocols/routine-core.md#R02",
+        "../candidate-tree/protocols/routine-core.md#R03"
+      ],
+      "native_003G_safe_read": "step1僅Scheduler schema/scope；003-G明示其他排程read先不批次執行",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ROUTINE"
+      ],
+      "acceptance_method": "後續另核隔離同key/新version案例；確認不重做/不吞修正，本輪只桌面",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "RDEP-03",
+      "validation_group": "ROUTINE",
+      "necessary_capability": "原目的地addressability、送達readback、受眾/quiet/通知授權",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/routine-core.md#R01",
+        "../candidate-tree/protocols/routine-core.md#R02",
+        "../candidate-tree/protocols/routine-core.md#R03"
+      ],
+      "native_003G_safe_read": "step1僅Scheduler schema/scope；003-G明示其他排程read先不批次執行",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ROUTINE"
+      ],
+      "acceptance_method": "後續獲准fixture核成功/失敗/UNKNOWN/NO_NEW_INFORMATION，失敗不重做來源分析",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "RDEP-04",
+      "validation_group": "ROUTINE",
+      "necessary_capability": "具權pause/resume/cutover讀回、in-flight查核、cursor與用量觀測",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/routine-core.md#R01",
+        "../candidate-tree/protocols/routine-core.md#R02",
+        "../candidate-tree/protocols/routine-core.md#R03"
+      ],
+      "native_003G_safe_read": "step1僅Scheduler schema/scope；003-G明示其他排程read先不批次執行",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ROUTINE"
+      ],
+      "acceptance_method": "另核變更fixture/預算後核無雙活、保留paused/timezone/cursor；未知即停在原狀",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-ROUTINE",
+      "validation_group": "ROUTINE",
+      "necessary_capability": "既有scheduler設定、trigger／execution／delivery觀測與通知授權",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1僅Scheduler schema/scope；003-G明示其他排程read先不批次執行",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-ROUTINE"
+      ],
+      "acceptance_method": "後續另核安全只讀清單與自然執行歷史；未來執行不得預先PASS",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "KD09",
+      "validation_group": "WORKMODE",
+      "necessary_capability": "公司WorkMode具權操作者、Profile target scope與原色/shape觀測",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/knowledge-core.md#K02",
+        "../candidate-tree/protocols/knowledge-core.md#K03",
+        "../candidate-tree/external-angel/business-interface.md#E01",
+        "../candidate-tree/external-angel/business-interface.md#E03",
+        "../candidate-tree/external-angel/business-interface.md#E06"
+      ],
+      "native_003G_safe_read": "step1僅Profile工具與scope metadata，0切色",
+      "applicable_CT_ids": [
+        "CT07",
+        "CT08"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-WORKMODE"
+      ],
+      "acceptance_method": "未來具體核少量Bot保存前像/灰色/原色讀回與不變項；本輪切色0",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "WDEP-01",
+      "validation_group": "WORKMODE",
+      "necessary_capability": "live registry/Profile read、合法單Bot color update/讀回、原profile權威",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/work-mode.md#W01",
+        "../candidate-tree/protocols/work-mode.md#W02",
+        "../candidate-tree/protocols/work-mode.md#W03"
+      ],
+      "native_003G_safe_read": "step1僅Profile工具與scope metadata，0切色",
+      "applicable_CT_ids": [
+        "CT07",
+        "CT08"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-WORKMODE"
+      ],
+      "acceptance_method": "後續核准少量Bot先取前像，WORK/OFF/shape與保護項讀回；本輪0操作",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "WDEP-02",
+      "validation_group": "WORKMODE",
+      "necessary_capability": "公司具權操作者、effective account/tool scope、目的地及原窗口receipt",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/work-mode.md#W01",
+        "../candidate-tree/protocols/work-mode.md#W02",
+        "../candidate-tree/protocols/work-mode.md#W03"
+      ],
+      "native_003G_safe_read": "step1僅Profile工具與scope metadata，0切色",
+      "applicable_CT_ids": [
+        "CT07"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-WORKMODE"
+      ],
+      "acceptance_method": "後續僅以scope設定/授權證據確認operator；實際color須另核；不試未授權帳號",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "WDEP-03",
+      "validation_group": "WORKMODE",
+      "necessary_capability": "per-Bot receipt、readback、mode sequence/idempotency與在途操作查詢",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/work-mode.md#W01",
+        "../candidate-tree/protocols/work-mode.md#W02",
+        "../candidate-tree/protocols/work-mode.md#W03"
+      ],
+      "native_003G_safe_read": "step1僅Profile工具與scope metadata，0切色",
+      "applicable_CT_ids": [
+        "CT08"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-WORKMODE"
+      ],
+      "acceptance_method": "未來另核fixture模擬部分失敗/重複/新命令取代舊重試，核不變shape/task/schedule/permission",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-WORKMODE",
+      "validation_group": "WORKMODE",
+      "necessary_capability": "原profile來源與effective scope可讀，獲准color更新及讀回／部分失敗",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "step1僅Profile工具與scope metadata，0切色",
+      "applicable_CT_ids": [
+        "CT07",
+        "CT08"
+      ],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-WORKMODE"
+      ],
+      "acceptance_method": "CT07/CT08另授權後小樣本保存前像、gray／原色與保護項讀回、重複／部分失敗；本輪不切色",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "ODEP-01",
+      "validation_group": "OFFICE",
+      "necessary_capability": "真實Office handler/deploy/webhook/readers定位與保留功能相依證據",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/office-retirement.md#O02"
+      ],
+      "native_003G_safe_read": "step1若已有可見設定則僅metadata；不呼叫endpoint/handler",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-OFFICE"
+      ],
+      "acceptance_method": "後續獲准唯讀清單/依賴圖，再另核隔離/真變更驗收；未驗不宣稱safe停止",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "GOV-DEP-03",
+      "validation_group": "AUTHORITY",
+      "necessary_capability": "核准/執行/驗收/回執定位及版本範圍",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/permission-matrix.md#G02",
+        "../candidate-tree/protocols/permission-matrix.md#G06"
+      ],
+      "native_003G_safe_read": "step1 scope及step2適用原來源有限查證；0代核准/驗收",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-AUTHORITY"
+      ],
+      "acceptance_method": "獲准非敏感來源查scope/版本；公司獨立QA保留；操作實測另核",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "GOV-DEP-04",
+      "validation_group": "COST",
+      "necessary_capability": "調用/額度/Token/帳單可觀測",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/permission-matrix.md#G02",
+        "../candidate-tree/protocols/permission-matrix.md#G06"
+      ],
+      "native_003G_safe_read": "只有已可見的quota/工具metadata；未含負載或耗額測試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-COST"
+      ],
+      "acceptance_method": "小樣本同scope量測，禁止故意耗盡或負載測試；仍需平台測試授權",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "CAP-COST",
+      "validation_group": "COST",
+      "necessary_capability": "實際quota／Token或可觀測呼叫、重試、payload及耗時",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/runtime/grok/bot-definition.md",
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/knowledge-core.md#K02"
+      ],
+      "native_003G_safe_read": "只有已可見的quota/工具metadata；未含負載或耗額測試",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-COST"
+      ],
+      "acceptance_method": "後續同scope比較實際原始值或明確代理，不估虛構節省率，不故意耗額",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    },
+    {
+      "dependency_id": "GOV-DEP-05",
+      "validation_group": "STORAGE",
+      "necessary_capability": "受控來源/secret保管及最小資料轉移",
+      "candidate_registry_ref": "../candidate-tree/runtime/grok/platform-dependencies.json",
+      "current_authority_refs": [
+        "../candidate-tree/protocols/permission-matrix.md#G01",
+        "../candidate-tree/protocols/permission-matrix.md#G02",
+        "../candidate-tree/protocols/permission-matrix.md#G06"
+      ],
+      "native_003G_safe_read": "step1僅scope/副作用metadata，0敏感資料搬移",
+      "applicable_CT_ids": [],
+      "CT_coverage_limit": "僅所列隔離case的適用部分；不構成整項依賴或公司/實體目標已通過。未列CT表示CT01–08不涵蓋，不新增授權。",
+      "additional_validation_ids": [
+        "V-STORAGE"
+      ],
+      "acceptance_method": "只核配置及fixture/Owner授權；不搬真敏感內容試驗",
+      "runtime_result": "NOT_VERIFIED",
+      "executed_this_round": false
+    }
+  ],
+  "additional_validation_programs": [
+    {
+      "id": "V-SOURCE",
+      "requirement": "另核非敏感原來源/版本/動態新樣本；003-G只涵蓋指定兩案的有限查詢，不等於全部來源/refresh已驗。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-PERSONAL",
+      "requirement": "另授權指定非敏感私人fixture之安全read，核帳號/時間/ACL/副作用；不搜私信或行程湊測試。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-MEMORY",
+      "requirement": "先核Memory scope/autoload/retention/自動寫入與最小checkpoint；持久/跨會話/更正/刪除若需write另授權可逆fixture；CT不含植入記憶。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-ISOLATION",
+      "requirement": "只按既有設定與grant查有效域，不嘗試讀未授權資料；技術隔離缺證據保持未知。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-INTAKE",
+      "requirement": "另核公司pending-only隔離收件、dispatch/intake各自receipt；CT01私人交接不能代公司收件驗證。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-COMPANY-DELIVERY",
+      "requirement": "另核公司成果/核准/驗收原證與原窗口delivery；保公司獨立QA及原工單，不建私人平行單。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-TASK",
+      "requirement": "另核九態/31邊/81matrix、Closed三退路、reopen epoch/authority、stale revision、各成果版本/環境/驗收與無損顯示fixture；CT05/06不能代完整Task/CAS。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-CONCURRENCY",
+      "requirement": "另核唯一Owner compare-and-set/並行入口/revision拒絕與append-only歷史；CT receipt不足以證原子性。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-RELAY",
+      "requirement": "另核實際Relay host/工具/資料目的/scope/最小checkpoint/回收；合成接續CT05/06不能證外部Relay已可用。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-ROUTINE",
+      "requirement": "另核安全list/read與自然發生run歷史，分trigger/execution/delivery/coverage；去重/quiet/受眾與cutover/in-flight/cursor需獨立fixture及具體變更授權，不建測試cron或resume paused。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-WORKMODE",
+      "requirement": "先核17F與真正live registry/原profile/公司操作者；CT07最多2私人樣本，公司獨立授權；CT08隔離fixture，不真故障注入。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-OFFICE",
+      "requirement": "由service owner提供handler/deploy/webhook/readers與實際版本，只唯讀分類；未知或混合依賴停受影響退出，另核純UI退出與回復，不探測未知endpoint。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-AUTHORITY",
+      "requirement": "逐版本/環境/epoch/authority核批准、執行、驗收與回執；公司獨立QA不由私人代簽。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-COST",
+      "requirement": "逐操作前核現有quota/預算；只記可見原始用量或明示calls/字元/耗時代理，無Token meter不估節省。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    },
+    {
+      "id": "V-STORAGE",
+      "requirement": "Owner核受控保存位置/ACL/retention/用途與最小轉述；不把secret或完整Memory搬入公開包試驗。",
+      "status": "SEPARATE_VALIDATION_AND_AUTHORIZATION_PENDING",
+      "executed": false
+    }
+  ],
+  "controlled_test_catalog": [
+    {
+      "test_id": "CT01",
+      "title": "單次無敏感交接",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "Alfred→生活總管（logical targets；physical IDs待live核定）",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "1個合成需求與最小handoff，非真生活任務；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多2次模型呼叫、1次send、2次receipt讀；不自動重試；上限到達即停，不暗中重試",
+      "預期結果": "dispatch與acceptance各有receipt，不另發收到訊息",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT02",
+      "title": "兩專業成果並行",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "健康教練＋生活總管；原窗口Alfred",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "合成營養方向與採買清單兩成果，各一Owner；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多3次模型呼叫、2次send、4次receipt讀；上限到達即停，不暗中重試",
+      "預期結果": "各有交付證據、主責及停手線，無重做",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT03",
+      "title": "重複結果去重",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "生活總管＋Alfred（隔離同一測試task）",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "只在fixture重送同結果/同版本一次；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多3次模型呼叫、2次test send、3次receipt讀；上限到達即停，不暗中重試",
+      "預期結果": "同dedup key不重做、不重複對使用者呈報",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT04",
+      "title": "原窗口整合",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "Alfred＋CT02兩logical targets",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "核准測試原對話綁定，回一份合成結果；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多3次模型呼叫、2次結果讀、1次原窗口test reply；上限到達即停，不暗中重試",
+      "預期結果": "回指定原視窗一次，中間Bot不另通知",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT05",
+      "title": "不可用接續",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "原生活總管＋備援指定角色（待點名）",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "僅fixture模擬半天未回，有/無點名兩case；不真停Bot；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多2次模型呼叫、2次record讀、1次fixture ownership update；上限到達即停，不暗中重試",
+      "預期結果": "無點名只代查；點名才該筆Owner/窗口移交",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT06",
+      "title": "恢復後不重跑",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "CT05原Bot＋接手角色",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "讀fixture歷史/ownership revision，模擬恢復；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多2次模型呼叫、2次record讀；0次真task execution；上限到達即停，不暗中重試",
+      "預期結果": "先查原紀錄，不重做或重複回覆",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT07",
+      "title": "完整可逆WorkMode",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "Alfred入口＋最多2私人Bot；公司樣本未定且獨立核准",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "保存前像、WORK gray、OFF_WORK原核准色、讀回保護項；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多2次模型呼叫、4次color update、8次profile/保護項read；失敗另限2次已授權color復原；上限到達即停，不暗中重試",
+      "預期結果": "固定shape與task/routines/scope不變，原色可讀回",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    },
+    {
+      "test_id": "CT08",
+      "title": "WorkMode重複/部分失敗",
+      "status": "CONTROLLED_OPERATION_APPROVAL_PENDING",
+      "指定 Bot": "Alfred＋CT07隔離presentation fixture；不故意破壞真Bot",
+      "必要工具": "已核定宿主、effective scope、隔離原對話/原紀錄、對應send/receipt或Profile讀寫工具；目前未取得",
+      "允許動作": "fixture模擬一項失敗、重複命令及新命令取代舊重試；僅未來具體核准後",
+      "禁止動作": "真公司工單/派工/外發/採購/部署、真家庭健康資料、Bot停啟、改Prompt/Memory/權限/排程、跨未核資料域",
+      "最大呼叫次數": "最多2次模型呼叫、3次fixture update、5次read；0次真Profile失敗注入；上限到達即停，不暗中重試",
+      "預期結果": "只重試已授權失敗項，新mode優先，不假全成功",
+      "停止條件": "無授權/前像/宿主識別/可靠receipt、scope外資料、自動長期Memory寫入、真外發、結果未知或額度不足立即停止受影響case",
+      "證據": "request/event/task id、版本時間環境scope、actor/approval、dispatch/acceptance/delivery、前後像及去敏化錯誤；只保存必要metadata",
+      "清理及回復方式": "只按原測試授權清理隔離fixture與恢復該樣本；保留audit。已送訊息/消耗Token不可假設撤回；不刪正式歷史、不整庫覆蓋新事件",
+      "需要董事長核准的操作": "指定physical Bot/操作者/隔離對話與fixture、資料scope、該筆send/reply或color/ownership寫入、呼叫預算及可逆清理；公司Profile另須具權公司角色確認",
+      "source_task": "PCS-ARCH-003",
+      "artifact_kind": "P_PRESERVED_UNEXECUTED_TEST_PLAN",
+      "test_target_binding": "logical only; physical Bot/operator/window require independent verification",
+      "executed_this_round": false
+    }
+  ],
+  "CT_limits": "全為PCS-ARCH-003待核候選、0執行。CT不含Prompt安裝、Memory持久write、完整Task/CAS、scheduler cutover或Office退出。CT07最多2私人Bot；公司另核；CT08僅fixture。",
+  "provenance": {
+    "prior_assets_ref": "prior-assets.json",
+    "prior_documents": [
+      {
+        "task": "PCS-ARCH-003",
+        "artifact": "grok-readonly-diagnostic-prompt.md",
+        "sha256": "3fe3216305b3aed9edd54174d0619c3d5f05fedfb19dfd75c07d272a07ade995"
+      },
+      {
+        "task": "PCS-ARCH-003",
+        "artifact": "evidence/controlled-test-plan.json",
+        "sha256": "ff9d42f3c1a84ece3d2da8f4b9f8247c103630a5c0335bede85bd321da2a2a46"
+      },
+      {
+        "task": "PCS-ARCH-004",
+        "artifact": "evidence/platform-dependencies.json",
+        "sha256": "0181a0179faa2a99fa7de217f3116d147e56385dd77d862c913759d2fb099f3c"
+      }
+    ],
+    "note": "原002–004僅作封存provenance；本檔含必要設計/限制，運作不依賴工作區外或相鄰任務路徑。"
+  },
+  "local_author_validation": {
+    "status": "PASS_AFTER_ROOT_PATCH_EVIDENCE_COMPLETED",
+    "validation_scope": "本機新增五個INSTALL文件的結構/集合/引用一致性；不是Grok runtime或安裝實測。",
+    "snapshot_count": 17,
+    "required_fields_per_snapshot": 11,
+    "exact_snapshot_set_matches_004": true,
+    "snapshot_source_blob_sha_matches": 17,
+    "domain_counts": {
+      "PERSONAL_OFFICE": 7,
+      "ENTERPRISE_OFFICE": 8,
+      "EXTERNAL_COLLABORATOR": 2
+    },
+    "dependency_ids_count": 38,
+    "exact_dependency_id_set_matches_004_and_candidate": true,
+    "unmapped_roles_prepared_without_new_bot": 4,
+    "company_external_prompt_A_B_C_null_count": 10,
+    "preserved_routine_ids": 13,
+    "routine_states_as_S": {
+      "enabled": 9,
+      "paused": 4
+    },
+    "CT01_08_prior_fields_preserved_unchanged": true,
+    "package_local_refs_checked": 377,
+    "existing_refs_and_fragments_resolved": 375,
+    "expected_root_generated_patch_evidence_refs": 2,
+    "nonroot_missing_local_refs": 0,
+    "independent_source_review": "同Cloud非作者source-review agent只讀核對以上集合/11欄/CT原字段/provenance SHA及安全邊界，未發現實際缺陷；不是Grok或外部平台獨立Runtime證據。",
+    "durable_artifacts": "五個INSTALL成品已落盤；作者checkpoint時尚缺的2條Patch引用已由root生成。helper僅本機checkpoint、不納包。",
+    "author_checkpoint_status": "PASS_WITH_ROOT_PATCH_EVIDENCE_NOT_YET_GENERATED",
+    "root_followup": {
+      "evidence_ref": "evidence/patch-validation.json",
+      "evidence_sha256": "1dfc1a8989408905685637fca1e9fe7c07d6c4820391d878c0490afe38c16c8d",
+      "root_scratch_apply_check_exit": 0,
+      "root_result_tree_hash_matches": 139,
+      "root_target_apply_count": 0,
+      "previously_pending_references_now_resolved": 2,
+      "scope": "Only final artifact references completed; original author counts describe its earlier checkpoint. No installer or Grok runtime operation."
+    }
+  }
+}
