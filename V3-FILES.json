@@ -1,6 +1,6 @@
 {
   "task_id": "PCS-V3-005A-DRAFT-READONLY",
-  "status": "DRAFT_NOT_EFFECTIVE_NOT_RUNTIME_VERIFIED",
+  "status": "MERGED_DOCUMENT_CANDIDATE_NOT_EFFECTIVE_NOT_RUNTIME_VERIFIED",
   "repository": "xk2022/personal-chief-of-staff",
   "source005A_ZIP_sha256": "4364d41019c91aaef6463bcca1245f871377ce7403953b2173045a33b0d89611",
   "source_reviewed_README_sha256": "70014c5b2108f60985482b181ab8d649bb8a120fef8f2eed966486f7e628e82e",
@@ -2036,9 +2036,9 @@
     {
       "path": "V3-READONLY-TEST.md",
       "category": "DELIVERY_METADATA",
-      "sha256": "044865d2d8fc5384a256b71f82797c4ef0c835b677146c5e12b77a82cfcfb0cb",
-      "git_blob": "921ef47fc25da1779d8f6ccc4678f072014f772d",
-      "bytes": 2317
+      "sha256": "a5c7ba11c1aa229d301a1311d79df8a7688396cfeac6fb92ab7a62e882d71d08",
+      "git_blob": "0e37db14b14ac3dae90a028547783a4d7ade86d0",
+      "bytes": 2723
     }
   ],
   "manifest_self_hash": "Excluded; exact Git commit protects this manifest",
