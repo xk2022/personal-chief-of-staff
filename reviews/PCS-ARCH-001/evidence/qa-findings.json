@@ -1,0 +1,151 @@
+{
+  "task": "PCS-ARCH-001",
+  "qa_role": "INDEPENDENT_LOCAL_DOCUMENT_ANALYSIS_NOT_OPERATIONAL_ACCEPTANCE",
+  "review_status": "LOCAL_DOCUMENT_QA_COMPLETE_NO_OPEN_CORRECTIVE_FINDINGS",
+  "checked_utc": "2026-12-14T15:51:47.381752+00:00",
+  "findings": [
+    {
+      "id": "QA-001",
+      "severity": "LOW",
+      "status": "RESOLVED_BY_ROOT_REVIEWED",
+      "file": "reports/10-user-scenario-validation.md",
+      "line": 5,
+      "issue": "Evidence path is evidence/manifest/source-integrity.json, which does not exist; actual evidence/source-integrity.json exists.",
+      "requested_correction": "Update reference only; no source or runtime changes.",
+      "resolution": "Corrected report/evidence references or clarified semantics; independently read back without editing reports."
+    },
+    {
+      "id": "QA-002",
+      "severity": "LOW",
+      "status": "RESOLVED_BY_ROOT_REVIEWED",
+      "file": "reports/03-role-and-bot-mapping.md",
+      "line": 79,
+      "issue": "F12 appears as Chinese insufficient-evidence explanation rather than canonical NOT_VERIFIED in the report table. Root confirms final statuses must use user enum; explanation may remain.",
+      "requested_correction": "Normalize primary finding status to NOT_VERIFIED in report and machine findings; retain evidence limitation as reason.",
+      "resolution": "Corrected report/evidence references or clarified semantics; independently read back without editing reports."
+    },
+    {
+      "id": "QA-003",
+      "severity": "LOW",
+      "status": "RESOLVED_BY_ROOT_REVIEWED",
+      "file": "reports/11-architecture-maturity-assessment.md",
+      "line": 13,
+      "issue": "55% is a reviewer-selected assessable-weight share, not empirical evidence coverage. The body discloses this, but the short label may imply objective evidence coverage. System-position dimension fully assessable while its text mentions unmeasured suitability/satisfaction.",
+      "requested_correction": "Prefer model assessable-weight-share wording and specify the first row assesses positioning documents only; retain unknown runtime and no full-system score.",
+      "resolution": "Corrected report/evidence references or clarified semantics; independently read back without editing reports."
+    },
+    {
+      "id": "QA-004",
+      "severity": "LOW",
+      "status": "RESOLVED_BY_ROOT_REVIEWED",
+      "file": "reports/14-risk-and-finding-register.md",
+      "line": 187,
+      "issue": "Some displayed source ranges extend one line beyond frozen files. privacy-and-security max57; permission-matrix max61. Related references in 08 and 11 and consolidated JSON should match.",
+      "requested_correction": "Bound end lines to exact frozen file length without altering substantive claims.",
+      "resolution": "Corrected report/evidence references or clarified semantics; independently read back without editing reports."
+    }
+  ],
+  "checks": {
+    "boundary": "All observed reports are READ_ONLY/PLAN_ONLY; no unsupported runtime PASS observed.",
+    "candidates": "A-E present with exactly 14 comparison dimensions; no winner is selected, as expressly required by user Phase6.",
+    "decisions": "Q1-Q15 each have A/B/C options, pro/con-risk, impact, conditional recommendation and defer fields.",
+    "scenarios": "Exactly10 A-J cases; execution/handoff figures are clearly paper assumptions, not realBot/runtime counts.",
+    "counts": "22=9CONFIRMED+6PARTIALLY_CONFIRMED+4NOT_VERIFIED+2NOT_CONFIRMED+1RESOLVED; active15=Critical0/HIGH1/MEDIUM11/LOW3; 18 unknown categories kept separate.",
+    "links": "391 fixed PCS source links checked offline; zero missing relative Markdown targets, wrong PCS baseline, anchor or displayed line-range errors.",
+    "privacy": "No copied concrete private values found in semantic report review; common credential/email/mobile patterns0. This is bounded document review, not full DLP or incident/runtime assurance.",
+    "report09": "Cost report hash matches static metrics artifact; estimates are not billed runtime token amounts.",
+    "frozen_source_integrity": "Independently recomputed all 66 selected Git blob hashes; zero mismatches.",
+    "register": "22 entries; 9 CONFIRMED + 6 PARTIALLY_CONFIRMED + 4 NOT_VERIFIED + 2 NOT_CONFIRMED + 1 RESOLVED. Active15=HIGH1/MEDIUM11/LOW3; 18 unknown categories counted separately.",
+    "maturity_math": "weights100, assessable55, unknown45, contribution20.8, normalized37.82; zero row partition errors. QA-003 concerns interpretation label, not arithmetic.",
+    "report_coverage": "All 16 numbered Markdown reports reviewed; prefixes01-16 complete. Two supplemental machine reports also inspected.",
+    "source_integrity": "66/66 selected Git blobs independently recomputed from frozen manifest; zero mismatch; excluded private campaign details not loaded.",
+    "domains": "16 master has exactly15 domain sections; each includes all9 specified assessment fields.",
+    "candidate_requirement": "A-E five candidates and14 comparison dimensions complete. Research-only/no-winner boundary is correct per explicit user Phase6.",
+    "decision_agenda": "Q1-Q15 complete with background, ABC, pro/con-risk, existing-capability impact, conditional recommendation and deferability; no decision auto-approved.",
+    "findings_enum": "F01-F15 andN01-N07 total22. Canonical statuses restricted to user enum. F12 NOT_VERIFIED explicitly normalized in03/07 and machine evidence.",
+    "maturity": "100weights=55assessable+45unknown; contribution20.8; normalized37.82. Reviewer-selected weight share now clearly distinguished from empirical coverage, full-system score not issued, satisfaction/runtime U18 remains unknown.",
+    "operational_claims": "No unsupported PCS runtime PASS, liveBot17, active automation13, delivery/approval/UAT proof or zero-total-cost assertions found. Internal analysis collaboration is not presented as PCS execution."
+  },
+  "report_snapshot": [
+    {
+      "file": "reports/01-executive-summary.md",
+      "sha256": "1a4d5b28863c7b3553cce46076e8afff9b1a8d8ea12138b6f961fc7675564961"
+    },
+    {
+      "file": "reports/02-current-architecture-inventory.md",
+      "sha256": "349a12315ed420b3c4635f54acc3c86c259a4858e7d0ba49a89e1d157746c940"
+    },
+    {
+      "file": "reports/03-role-and-bot-mapping.md",
+      "sha256": "530c0e53f4051966e7e2949264104c5c2b8f2e303f5b9763fe20bd33ba95d9ea"
+    },
+    {
+      "file": "reports/04-governance-conflict-matrix.md",
+      "sha256": "3380144b7f440f7f4ab04c85bd7bc80d02cc8fec9504180098f5f667c371ba22"
+    },
+    {
+      "file": "reports/05-task-lifecycle-review.md",
+      "sha256": "c368609bb12e33b7989a90d0184a865683c1472293a54a5583b4c93e156a505b"
+    },
+    {
+      "file": "reports/06-knowledge-and-data-architecture.md",
+      "sha256": "20eede617a37e88655dce6223283609da5f13e5b0ab1ffa55934efe03f88e93b"
+    },
+    {
+      "file": "reports/07-platform-capability-matrix.md",
+      "sha256": "7edb9463f186ef2dd7311920a8726be32e92a4f3b1e000fb8c6a2c60fde5886e"
+    },
+    {
+      "file": "reports/08-security-and-privacy-review.md",
+      "sha256": "6f59f7050dccbb524bb2f6f5c5872f309454167a999bfa94f4deadcfae99cfa0"
+    },
+    {
+      "file": "reports/09-token-and-operational-cost-metrics.json",
+      "sha256": "6225a07f64bde19ce59f60c6a31f9853fad5f56cbfe1df46445099b442b68fa1"
+    },
+    {
+      "file": "reports/09-token-and-operational-cost-review.md",
+      "sha256": "b06288e994ffa2f8b0fbfa57b7680009ae2d80eba569fe1cc8fd7763c16c9e2f"
+    },
+    {
+      "file": "reports/10-user-scenario-validation.md",
+      "sha256": "5d88ca948938027d1536f49f935248f39de4283e7222d79fd1b6e5a801dcefdc"
+    },
+    {
+      "file": "reports/11-architecture-maturity-assessment.md",
+      "sha256": "83619d2a82f26dc4a758980295fc7ea9cc6d601a7a1cbce1aa6ea7fd66bfa6a8"
+    },
+    {
+      "file": "reports/12-candidate-architecture-comparison.md",
+      "sha256": "d65b73ffe9697613c6f90d43fc06cabc196d2f563760d02b7abb876aa7430809"
+    },
+    {
+      "file": "reports/13-asset-disposition-matrix.md",
+      "sha256": "8fc302062c066e495b5290da2ff7092db6229f6942c237acf2d90f434112b14e"
+    },
+    {
+      "file": "reports/14-risk-and-finding-register.md",
+      "sha256": "80d9bdef9eb99ea039340dd4d91259e32709f86f2b0983cb8cd9f877b2988621"
+    },
+    {
+      "file": "reports/15-chairman-decision-agenda.md",
+      "sha256": "81509f1e1b8f25588e4eb0e2e16a8b09620b0c3f7855cc29dbbdbef837da6ac5"
+    },
+    {
+      "file": "reports/16-master-architecture-review.md",
+      "sha256": "9c181f232bad7ca146a9d0fb7cb0555925bbf487338319fc0957c574156ac0d8"
+    },
+    {
+      "file": "reports/scenario-asset-findings.json",
+      "sha256": "64f37d96a6438a9aebd5c9b0f5dfc177efa3c95ce59d235256cc5bf7cc5c75d0"
+    }
+  ],
+  "no_source_or_report_edits_by_qa": true,
+  "no_remote_or_real_bot_calls": true,
+  "package_status_remains": "PARTIAL_REVIEW; runtime and access/automation unknowns remain.",
+  "independence": {
+    "primary_qa": "Did not author root01/02/11/14/16 or role/platform/security/cost/scenario/candidate/asset/agenda reports.",
+    "own_prior_reports": "Primary QA authored04/05 earlier; separate internal reader who did not author them independently cross-checked, no new findings.",
+    "scope": "Internal local document analysis only, not PCS operational acceptance or external Bot dispatch."
+  }
+}

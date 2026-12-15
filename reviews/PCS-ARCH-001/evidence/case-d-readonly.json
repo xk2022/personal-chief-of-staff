@@ -1,0 +1,32 @@
+{
+  "task": "PCS-ARCH-001",
+  "currentReviewAssistantReadSucceeded": true,
+  "alfredReadPermission": "NOT_VERIFIED",
+  "issue96": {
+    "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/96",
+    "updatedAt": "2026-12-13T14:04:58Z",
+    "state": "open",
+    "referencedRef": "release/uat@b3083c8",
+    "reportedStage": "UAT_PREPARATION",
+    "deploymentApproval": "PENDING_AS_RECORDED"
+  },
+  "companyMaster": {
+    "repository": "xk2022/xplore-kaleidoscope",
+    "commit": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+    "blob": "c5d7c52b0b8d8664d81fb88dab5ca615e9a49486",
+    "path": "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+    "line": 26,
+    "recordedAt": "2026-12-13 21:35 UTC+8",
+    "referencedRef": "release/uat@b3083c8"
+  },
+  "productRef": {
+    "repository": "xk2022/xk-app-yupinyuan-ordering",
+    "ref": "refs/heads/release/uat",
+    "commit": "1e4b924c345d6de5fe7c9fded183efb682d4009e",
+    "tree": "2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793",
+    "commitAt": "2026-12-14T02:53:03Z"
+  },
+  "runtimeDeployment": "NOT_VERIFIED",
+  "customerUAT": "NOT_VERIFIED",
+  "conclusion": "Live Git ref differs from authority status index. Newer source is not evidence of deployment or approval. Return timestamped status claims and difference; original company owner must clarify; do not create or dispatch tasks."
+}

@@ -1,0 +1,537 @@
+{
+  "initialExportIssue": "one extra trailing newline introduced by patch transport; independent local exports corrected before final review, no target repository modified",
+  "baselineCommit": "61a9c99f279882eee8c10d3a359fbd47a526294d",
+  "baselineTree": "b89247206b8c23e87aefd57405dd43531865f42a",
+  "verified": 66,
+  "allMatch": true,
+  "files": [
+    {
+      "path": "README.md",
+      "blob": "d2e8a1e1c67e923aa7d792682f7d2739293f2394",
+      "sha256": "8726260c258c1068d07b51c093523fde7433f2d7215483f57eef03311d22e349",
+      "bytes": 11587,
+      "lines": 111,
+      "match": true
+    },
+    {
+      "path": "ROUTING.md",
+      "blob": "b9319148aba8d8b11a2c5208f4cdf2cf61b16914",
+      "sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+      "bytes": 8640,
+      "lines": 86,
+      "match": true
+    },
+    {
+      "path": "TODO_LIST.md",
+      "blob": "2b49e5f593daf39149ce84d4a3a72e1b25edfde2",
+      "sha256": "7bdb7dd15a930cd267f8164631b570092d543527b422ae0547d25608aa43f6d1",
+      "bytes": 1379,
+      "lines": 76,
+      "match": true
+    },
+    {
+      "path": "chief-of-staff.md",
+      "blob": "03c3dd623a095cff65176201bf97b5cc7ebd99c4",
+      "sha256": "dee56ea932d4d1faadde0edc7ea42cae39d3cb83a30051520a9675b5763673b1",
+      "bytes": 9032,
+      "lines": 111,
+      "match": true
+    },
+    {
+      "path": "external-angel/README.md",
+      "blob": "b3e6ebf2f0f9918c07180fcb739b21ed415ac7a1",
+      "sha256": "5baae92a46a86a26fab1654f1f788601979c823d9e1efcc83c47f700a10b2f08",
+      "bytes": 27549,
+      "lines": 394,
+      "match": true
+    },
+    {
+      "path": "external-angel/audits/apex-v2-consistency-audit.md",
+      "blob": "399591a9e4ecc31299383888fd59ade1670d1217",
+      "sha256": "364ab21e48833ed9ea79b06dc85760b7ba3fe9c71c3a83207af409cf21a606ad",
+      "bytes": 23771,
+      "lines": 303,
+      "match": true
+    },
+    {
+      "path": "external-angel/audits/apex-v2-correction-plan.md",
+      "blob": "34d3e41ef20dfb2e2f4be65f0cebe62e9b2f454f",
+      "sha256": "d67ac8c8543ceda1e71753ec425d6dd585c024d6b84125995eb6bab342ecf40c",
+      "bytes": 16199,
+      "lines": 161,
+      "match": true
+    },
+    {
+      "path": "external-angel/audits/apex-v2-cross-review.md",
+      "blob": "4ac607b208353affca03f3e7f1e59e5d7e6fef85",
+      "sha256": "1390c69196d9130a4584cdef1843e488a9f82430892a4ca3a6303da974cb2f53",
+      "bytes": 20331,
+      "lines": 263,
+      "match": true
+    },
+    {
+      "path": "external-angel/audits/apex-v2-gate1-acceptance.md",
+      "blob": "f796978dc07cf98f6eaf8d9248abba80766721df",
+      "sha256": "c9bbe2368ef6fc87cb93b07b3a29a51f9d87d9ffc6ebb4e4497ea3e05157e0f3",
+      "bytes": 10651,
+      "lines": 166,
+      "match": true
+    },
+    {
+      "path": "external-angel/business-interface.md",
+      "blob": "4e2fc58aba678a7995e3321ea2e5a416038438ec",
+      "sha256": "ffdd7a812c29b51c92f1b4d84af55d992716b0bc65a12a4ac83f0183191745e4",
+      "bytes": 4696,
+      "lines": 56,
+      "match": true
+    },
+    {
+      "path": "external-angel/career-manager.md",
+      "blob": "b590bca971b3478d5cafbfc73c8059236f63bb3c",
+      "sha256": "28d4d532b391668727fbf7776c4918a45367cb48ae8bfe04a62870046c11ba4c",
+      "bytes": 2758,
+      "lines": 38,
+      "match": true
+    },
+    {
+      "path": "external-angel/governance/cross-system-protocol.md",
+      "blob": "928f02206cfdad51cbdf8741233369c5197b7d45",
+      "sha256": "b42684a9735bc71f20ce347540d398d042a8de337b3e50c5b74492379a965a27",
+      "bytes": 18461,
+      "lines": 274,
+      "match": true
+    },
+    {
+      "path": "external-angel/governance/responsibility-matrix.md",
+      "blob": "2b403280ae8115342693699e556936149af59d9d",
+      "sha256": "ba4678432bc04241b2c931185f3164a12d5919e330c62357bbcd8dd6002cec5f",
+      "bytes": 13499,
+      "lines": 188,
+      "match": true
+    },
+    {
+      "path": "external-angel/governance/security-and-privacy.md",
+      "blob": "d1ea17108eb589a7d2c110453905c1a083a70de6",
+      "sha256": "f5ae198b523f7798e684711d4efcc1fc8960a7c5cf51d20cd1a6cdb9dfd7965e",
+      "bytes": 17703,
+      "lines": 214,
+      "match": true
+    },
+    {
+      "path": "external-angel/protocols/access-control.md",
+      "blob": "e03f5d48a625eb378a7b2f733dfe7ceeb3518850",
+      "sha256": "7a7d8a0854dde044f7136cd383b42d8798df227293f336f8540737aea379a6d7",
+      "bytes": 14195,
+      "lines": 229,
+      "match": true
+    },
+    {
+      "path": "external-angel/protocols/incident-response.md",
+      "blob": "e91f5f0db90b452ca6912bea178d501b18bbe1a6",
+      "sha256": "2f17b1126c9ab12fd2bdb2599e522f5e43a6bc2a268cb330e709ca994700d763",
+      "bytes": 35006,
+      "lines": 357,
+      "match": true
+    },
+    {
+      "path": "external-angel/publishing-producer.md",
+      "blob": "630b579839a6c224603387923cda94ff76619a5d",
+      "sha256": "4851e266673b1b25917c2b118d2f37ad667d35ada10f80e2d4744e7d8fc3e1ad",
+      "bytes": 3515,
+      "lines": 44,
+      "match": true
+    },
+    {
+      "path": "external-angel/rotaract-secretary.md",
+      "blob": "fe8f0f74e70c58562c1686cb7f4ca7827f92d5d4",
+      "sha256": "ef37d2f06886ba0dfc08654ed731a95e58cc9397f81336069dbc6da4fc12025d",
+      "bytes": 2006,
+      "lines": 43,
+      "match": true
+    },
+    {
+      "path": "internal-angel/README.md",
+      "blob": "2d49a39c1bb8f364de919cd483da6fa6fb73733c",
+      "sha256": "24e9688d7824bc9bbb7c511b00e5505632ccbfecdaa607b2d97d8079711a6093",
+      "bytes": 19383,
+      "lines": 304,
+      "match": true
+    },
+    {
+      "path": "internal-angel/campaigns/README.md",
+      "blob": "02a4cf809f1ca9387ab7461dc2d32648511cf0a3",
+      "sha256": "1be16a0da83890ea86a5decf08025303067e65add46218f0674728534387932a",
+      "bytes": 24588,
+      "lines": 306,
+      "match": true
+    },
+    {
+      "path": "internal-angel/campaigns/campaign-template.md",
+      "blob": "e03218d0fec0324211b073f3a23254c23ee962fb",
+      "sha256": "3d6d778cd5f45198a4df5609aa8e38b4e0af92696e45a5f8cfce4f61a1b02e16",
+      "bytes": 16721,
+      "lines": 348,
+      "match": true
+    },
+    {
+      "path": "internal-angel/departments/family-steward.md",
+      "blob": "5f290be4af2faa65602ab0115c3fadd3c962e696",
+      "sha256": "9774427d348f3a650972d8fe410718337a7e485846285b2cd1813f159e4ca096",
+      "bytes": 13809,
+      "lines": 166,
+      "match": true
+    },
+    {
+      "path": "internal-angel/departments/health-coach.md",
+      "blob": "f653fb90e7fab4589b5ccc278ad7e6d1e625f253",
+      "sha256": "90dbcde90268b8570d20087a9f932ca56be0f19d6d674f4b9395ee794f8e8144",
+      "bytes": 13167,
+      "lines": 135,
+      "match": true
+    },
+    {
+      "path": "internal-angel/departments/leisure-planner.md",
+      "blob": "7344526a51807da47ffa79eccf50353728a88f39",
+      "sha256": "0016fc14918674943dc955068a1c29721849f5b9dfd0218509e1aa9eaf47d3e8",
+      "bytes": 7939,
+      "lines": 75,
+      "match": true
+    },
+    {
+      "path": "internal-angel/departments/life-steward.md",
+      "blob": "48be2ee1c67a95519790fa290ffac9db76495b1a",
+      "sha256": "3a732e1b574ff3421a854c4c2e38e55ac56016e36ef5656d8b110aad5247033e",
+      "bytes": 9803,
+      "lines": 132,
+      "match": true
+    },
+    {
+      "path": "internal-angel/governance/campaign-protocol.md",
+      "blob": "5ede63308af5a9ab292f77bb40f1af64eb058478",
+      "sha256": "2cf724c24052b3207f1eba1e81d0851d05b11191e6bda9708ea44debb7122546",
+      "bytes": 12890,
+      "lines": 180,
+      "match": true
+    },
+    {
+      "path": "internal-angel/governance/responsibility-matrix.md",
+      "blob": "7d56a1e493842957bc755393ce9d5ca48ae96f62",
+      "sha256": "4b2366a57578812951d03889ecb26a87a43e6e622d12fee6055d4712d85ee9af",
+      "bytes": 11459,
+      "lines": 136,
+      "match": true
+    },
+    {
+      "path": "internal-angel/governance/task-lifecycle.md",
+      "blob": "2b2b2c00229adca195382fd84872060bb31602f2",
+      "sha256": "67afab8055286ad66f419a8b8a5d21bf7403257bc7341637f92512be324124fa",
+      "bytes": 25607,
+      "lines": 378,
+      "match": true
+    },
+    {
+      "path": "internal-angel/state/campaign-schema.json",
+      "blob": "57bfbeb83633edca007b2bb2e85e52b649455d72",
+      "sha256": "709939626a4449f9b23fd3a3a2213b54233c50e5661ef3aac973638a7cd6f5bb",
+      "bytes": 7446,
+      "lines": 325,
+      "match": true
+    },
+    {
+      "path": "internal-angel/state/dashboard-schema.json",
+      "blob": "ffefebad6e0280a19251c0bb3527aee5ce761409",
+      "sha256": "fb19af1e2f31cb51a1dfb13bb6c2de71b079509f52ec032c52d39f40c0337992",
+      "bytes": 5764,
+      "lines": 243,
+      "match": true
+    },
+    {
+      "path": "internal-angel/templates/campaign-review.md",
+      "blob": "65dd9715129ce0feebf9760c90e4cafdf57944e4",
+      "sha256": "b6ac2d84056a7785321e6697a81975f43684b79382bd2f29d1bbc002ce9da098",
+      "bytes": 6139,
+      "lines": 163,
+      "match": true
+    },
+    {
+      "path": "internal-angel/templates/weekly-ops-report.md",
+      "blob": "de9a6732d51c625b44f25f57521691c623ebe654",
+      "sha256": "f97b8930aa6cf88cdd8f34151e9eaa45e2a3a262dc5c8c08591c78527befc643",
+      "bytes": 5741,
+      "lines": 141,
+      "match": true
+    },
+    {
+      "path": "logs/briefing-runs.md",
+      "blob": "a4e2503c6320249ea2d71eb5689686db1f4c18dd",
+      "sha256": "2a75adadfd73becfdbbaec31f523db7767f8e52e56f490d7202f54a409fc1bce",
+      "bytes": 271,
+      "lines": 7,
+      "match": true
+    },
+    {
+      "path": "logs/daily/2026-12-14.md",
+      "blob": "de035bd8ef45fdff239215d616097166a07c656a",
+      "sha256": "cc0910673fa644fbe4ceb0416aecfc4081b8b8f2b90059599bb828e737c0db34",
+      "bytes": 769,
+      "lines": 7,
+      "match": true
+    },
+    {
+      "path": "logs/decision-log.md",
+      "blob": "1518a6303d4e36c3789c394512abb6d6db0bd7b3",
+      "sha256": "d4bb563a2db3105eb6b1f57e39b08ccfd8052fbeb745d891b1fb3d369f663d1c",
+      "bytes": 5992,
+      "lines": 39,
+      "match": true
+    },
+    {
+      "path": "logs/gpt-migration.md",
+      "blob": "2487888cb43ff189ef69bedbcc6b15fa7a2aff0d",
+      "sha256": "a13cf49215ce23c776d2850a78c170f2bc61e4c2dc436d28c6c9dbafb322f578",
+      "bytes": 2285,
+      "lines": 29,
+      "match": true
+    },
+    {
+      "path": "logs/pending-items.md",
+      "blob": "1085c424afa567214861e425a0da5d05b782cf51",
+      "sha256": "f7cb70604b40922f3d0da8e9ffbf4f930f82eea332bdf30c16c0b40121e1695c",
+      "bytes": 3480,
+      "lines": 30,
+      "match": true
+    },
+    {
+      "path": "protocols/communication.md",
+      "blob": "a042e7fe61354b5984ce56f090ce537ea8eb7e09",
+      "sha256": "03a405e8ae55f35d07a0862a1a7b4f883133b08b1e6b00bb1b1081f53ed45b1e",
+      "bytes": 16002,
+      "lines": 145,
+      "match": true
+    },
+    {
+      "path": "protocols/escalation.md",
+      "blob": "c42ea4dce8387e7441d6d8294f753e31b9be739d",
+      "sha256": "518f9ce7da06aa366a4e0a488d52c11ac42aaa6ed563c25766f37cc132346a16",
+      "bytes": 2117,
+      "lines": 43,
+      "match": true
+    },
+    {
+      "path": "protocols/identity.md",
+      "blob": "5bde47e14ce88f491a3af3d1d8ec055a70646b9c",
+      "sha256": "f5ee015a9a17c1f509febf60b7be3c0209a1e275c91755eff2bb9b09da16f4d5",
+      "bytes": 3030,
+      "lines": 51,
+      "match": true
+    },
+    {
+      "path": "protocols/incident-response.md",
+      "blob": "977476213104a5c3260b12bbc3a98e13c093997e",
+      "sha256": "662830a99e46ac21fb2faddfd590b3c59f1fba64dff41a393a0e40c6f92f9a62",
+      "bytes": 30994,
+      "lines": 361,
+      "match": true
+    },
+    {
+      "path": "protocols/permission-matrix.md",
+      "blob": "5cec101e146f830b0eebd41e49a2e66c7bc70b22",
+      "sha256": "44dd2bd884b1d5255f7902334aed3e2557879714b8190873127445cd3f683e0a",
+      "bytes": 7582,
+      "lines": 61,
+      "match": true
+    },
+    {
+      "path": "protocols/privacy-and-security.md",
+      "blob": "e607c160d0a0b8cffed21bef7b260f4a6ce1fbb1",
+      "sha256": "726d9cf945f88106683ecf24aad89763488da611b6e018ecd0f5f67445aaddd3",
+      "bytes": 4750,
+      "lines": 57,
+      "match": true
+    },
+    {
+      "path": "protocols/task-lifecycle.md",
+      "blob": "a99b2304dff7d2b7b7f2901f45fffecdb603ea8b",
+      "sha256": "a0ce87b4a09588912c5e10c6e13a45f0023891f54d67616e2916ee0ff02f120f",
+      "bytes": 7702,
+      "lines": 112,
+      "match": true
+    },
+    {
+      "path": "state/bots/README.md",
+      "blob": "5d7426b19f09c19e0fb8540cf49124970bc18ee3",
+      "sha256": "8b7154bf2f69aa6528770ceafc9102bc32de23fcc9a0c08645756184ba1fbb3f",
+      "bytes": 2288,
+      "lines": 43,
+      "match": true
+    },
+    {
+      "path": "state/bots/chief-of-staff.json",
+      "blob": "04b835e79c7dcc5cdeba28202dd31c3ce9573a10",
+      "sha256": "ef21ef2db565669186513dd9c182c09f63dee8ea535aa2722f006fc9900cb0f2",
+      "bytes": 1145,
+      "lines": 36,
+      "match": true
+    },
+    {
+      "path": "state/bots/dr-eggbot-v2.json",
+      "blob": "78ec012a5207f7527d5d946ec8775b1cfbe01ade",
+      "sha256": "47f8d8cc13dc7b6e4c91ec31cab002b673a9505c70f74264b0fa86e7c918ec0d",
+      "bytes": 834,
+      "lines": 29,
+      "match": true
+    },
+    {
+      "path": "state/bots/external-angel.json",
+      "blob": "72b8b7538c0005cc9ec3d7e8830131577c04bd6c",
+      "sha256": "ae7166e40c8726d3a3b5039b12e2533f0f4b2ef616d23f324326198e2248909d",
+      "bytes": 746,
+      "lines": 20,
+      "match": true
+    },
+    {
+      "path": "state/bots/grok-bot.json",
+      "blob": "42b3893bf3b9ceb275c0225348f52893d076c0c5",
+      "sha256": "bb26197fd398b1f3ddbaa69fdfeda2e5563d735c2f8cb1f6f9e15f149a307922",
+      "bytes": 505,
+      "lines": 20,
+      "match": true
+    },
+    {
+      "path": "state/bots/headhunter.json",
+      "blob": "39449949d593cdf4d446eb5e155a383879b3b8ee",
+      "sha256": "740f6b13256a0c478fe59a40b9a25a3916ddd7d635852faa11e5d6c7814d1d6c",
+      "bytes": 274,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/health-coach.json",
+      "blob": "29cef6a9d30713942ef81712e7b880e6409e5f08",
+      "sha256": "88212a8675341fade07bfc8ea012ff23d0cb645337d183524f25fe5083872d08",
+      "bytes": 602,
+      "lines": 20,
+      "match": true
+    },
+    {
+      "path": "state/bots/internal-angel.json",
+      "blob": "8b4ad0000f496f55d7b8063173064895b0fddcfc",
+      "sha256": "c84609d58c38c5af44bb954bf28fb7d38569dc3ef1c93e474ed3f4b62095faec",
+      "bytes": 907,
+      "lines": 29,
+      "match": true
+    },
+    {
+      "path": "state/bots/life-steward.json",
+      "blob": "be6b77cce22b3c374db825d466c3d43261e6b8cc",
+      "sha256": "c8350ac4858d9a75c2b12e62f0fb8f1671c3e0eded84a26f271b375c1d9cc586",
+      "bytes": 600,
+      "lines": 20,
+      "match": true
+    },
+    {
+      "path": "state/bots/publishing-producer.json",
+      "blob": "8fd7f095a1c11f33a8ff2524d3d8f66960c86c2f",
+      "sha256": "cba4a5e39483e5a0b05536c2e65260d99bfa08d016cb0462b0958caa277ec03a",
+      "bytes": 273,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/rotaract-secretary.json",
+      "blob": "bee5e841aad09b4ae781f5cd9833161a58c99b41",
+      "sha256": "a259c3a72b84061bb85c165f1f09f66fc046dc39538c7115745047eb3f7b2494",
+      "bytes": 269,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-architect.json",
+      "blob": "aa12f264dc6ecf40f808bb27d791013228af9d93",
+      "sha256": "a5b628db78e2cf89c633f04bf536722e82475d29e6d5098aa6ef751dcb9d1a0e",
+      "bytes": 270,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-design.json",
+      "blob": "29e8b837dfc523cab49e20eb2946c0ce192ae1c4",
+      "sha256": "55a35e3fee510fac30e121e437d34f07f54ee7b2a51596255fe00348bce0ea02",
+      "bytes": 261,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-dev.json",
+      "blob": "56fe5ea6b1117e75b4747433459351e0ea99706a",
+      "sha256": "2bbd2ab07c7f88cf63b9bacc0ffea5478ea81f22b32b8ac09831164eec0f200c",
+      "bytes": 598,
+      "lines": 20,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-gm.json",
+      "blob": "088b12919edcb3c666a2c8fc751edc6ba3415217",
+      "sha256": "b3ff7391684ea488a8f079cdbcecb0a045cc6330521db5196e8f70652a1080bc",
+      "bytes": 2056,
+      "lines": 60,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-ops.json",
+      "blob": "bf8a8bb07f4af16ed10cdfdc4dbe2a11754b213d",
+      "sha256": "7fdc4f0698a6edda30362a924071b709b67383163306362b14da17909d62be83",
+      "bytes": 264,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-qa-security.json",
+      "blob": "97f6574538da62692e3066eb1fe1cd79d7f32954",
+      "sha256": "417c84fd88459ce97177a1fb8009eb20acb742e69b62b5a2b98ef9957c3eadd6",
+      "bytes": 275,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "state/bots/xk-sales.json",
+      "blob": "0cbd26f834f479a31e1d38b7b7b4d0e1a359e616",
+      "sha256": "e7a52023a19c4b56c6e4519a57ac5082df27145853ba34d1cf60a4dce50ceb4d",
+      "bytes": 269,
+      "lines": 10,
+      "match": true
+    },
+    {
+      "path": "templates/agent-handoff.md",
+      "blob": "18418cbe3a01af5d26d382a3aa898b561093ee18",
+      "sha256": "6d0fb8989a4e4f224f23c8ddccb6236493eb9abc97c759bb4dee240c3442d9c2",
+      "bytes": 2053,
+      "lines": 37,
+      "match": true
+    },
+    {
+      "path": "templates/briefing-run-record.md",
+      "blob": "94593396afe00a5bbbff61ea6e2fa8233ac53c7d",
+      "sha256": "baff89db86a152d3e77de6359b590542f016bccd3f491aeacd8b69bb8b30cdeb",
+      "bytes": 592,
+      "lines": 11,
+      "match": true
+    },
+    {
+      "path": "templates/weekly-review.md",
+      "blob": "8d1146889eea5961eb349f5f3567ce8043e4583a",
+      "sha256": "031b6a0f543bd40284bec3181af409171b589bbf5f2c77d8b853761f52411590",
+      "bytes": 2380,
+      "lines": 55,
+      "match": true
+    },
+    {
+      "path": "vision/group-vision.md",
+      "blob": "f9a049cdde98972da3b37befcb15b50b4d4f09e1",
+      "sha256": "13264b7a0d362441da74fecf8701996cf2afc85a28c7949463113ec7fd2f8b8c",
+      "bytes": 10007,
+      "lines": 159,
+      "match": true
+    }
+  ]
+}
