@@ -1,6 +1,6 @@
-# Grok 唯讀鎖版測試入口｜PCS V3.0 005A 草稿
+# Grok 唯讀鎖版測試入口｜PCS V3.0 005A 候選
 
-此草稿未正式生效、未安裝；RUNTIME_VALIDATION_DEFERRED／IMPLEMENTATION_NOT_AUTHORIZED。現在只建立工作分支與draft PR，沒有執行任何Grok測試，也不合併。
+V3.0 005A 文件候選已由 [PR #27](https://github.com/xk2022/personal-chief-of-staff/pull/27) 合併至 `main`（`48508a400049c7fe389503b1c36acba5d4bec11b`）。合併僅保存文件候選，不代表規則正式生效，亦未在 Grok 安裝或實測；仍為 RUNTIME_VALIDATION_DEFERRED／IMPLEMENTATION_NOT_AUTHORIZED。原定唯讀測試固定讀取 #27 的候選 Head `97b2daaac5c1ae3acb6dd77353387c43edff0caf`；不改用可變動的 `main`。清冊的 `merge_authorized` 記錄候選封包製作當時的授權，並非目前 GitHub 合併狀態，也不是對後續操作的授權。
 
 ## 鎖定版本及範圍
 
