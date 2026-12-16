@@ -1,5 +1,7 @@
 # Work Mode｜上下班換色
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
 完整保留「董事長上班了／董事長下班了」。虛擬辦公室已移除，換色與它無關。
 
 ## 1. 規則
@@ -30,3 +32,7 @@
 - 某個 Bot 沒切換成功：只重試該 Bot，而且只在最新指令仍有效時重試。
 - 之後有新的上下班指令時，以最新指令為準，不補做舊指令。
 - 讀到的顏色和登記的專色不一致時，列出差異，不自行改登記的專色。
+
+---
+
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)

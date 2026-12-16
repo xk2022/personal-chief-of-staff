@@ -1,5 +1,7 @@
 # 平台能力清單｜Grok Bot 實際做得到什麼
 
+[🏠 PCS 首頁](README.md)｜[任務分流 ROUTING](ROUTING.md)｜[Bot 設定總覽](bots/README.md)｜[全體排程](bots/ROUTINES.md)
+
 依據：2026-12-16 10:47（UTC+8）原生環境唯讀診斷（PCS-ARCH-003-G）。之後實測結果不同時，以新的實測為準並更新本檔。
 
 **規則：任何需要「平台不支援」能力的規則都不成立，改用本檔寫的實際做法。**
@@ -49,3 +51,7 @@
 ## 已知平台問題
 
 - 設定 Profile 職稱時，職稱會被合併進名稱。目前掌樞、白天使、黑天使的名稱都連著職稱。
+
+---
+
+[🏠 PCS 首頁](README.md)｜[任務分流 ROUTING](ROUTING.md)｜[Bot 設定總覽](bots/README.md)｜[全體排程](bots/ROUTINES.md)

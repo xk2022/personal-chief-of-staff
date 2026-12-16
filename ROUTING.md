@@ -1,5 +1,7 @@
 # 任務分流與角色索引
 
+[🏠 PCS 首頁](README.md)｜[任務分流 ROUTING](ROUTING.md)｜[Bot 設定總覽](bots/README.md)｜[全體排程](bots/ROUTINES.md)
+
 先看交付物屬於哪一類，交給唯一主責。董事長可以直接找專業角色，不必逐級轉述。
 歸屬不清先交所屬天使；跨白天使與黑天使、或優先順序衝突，由掌樞｜首席私人管家協調。
 
@@ -72,3 +74,7 @@ Bot ID 與形狀取自共用電腦上的 Bot 設定（2026-12-16）；下班專�
 
 1. 一般詢問只需要本檔和當下必要的來源，不讀全庫。
 2. 需要時再讀對應核心檔：權限看 [permission-matrix.md](protocols/permission-matrix.md)，狀態看 [task-lifecycle.md](protocols/task-lifecycle.md)，交接看 [templates/agent-handoff.md](templates/agent-handoff.md)。
+
+---
+
+[🏠 PCS 首頁](README.md)｜[任務分流 ROUTING](ROUTING.md)｜[Bot 設定總覽](bots/README.md)｜[全體排程](bots/ROUTINES.md)

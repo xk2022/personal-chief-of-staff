@@ -56,3 +56,13 @@
 | 各 Bot 狀態與排程 | [state/bots/](state/bots/README.md) |
 | 工作紀錄 | [logs/](logs/daily/) |
 | 交接與簡報紀錄格式 | [templates/agent-handoff.md](templates/agent-handoff.md)、[templates/briefing-run-record.md](templates/briefing-run-record.md) |
+
+## 文件導覽
+
+| 區塊 | 文件 |
+|---|---|
+| 入口 | [任務分流 ROUTING](ROUTING.md)、[平台實際能力 CAPABILITIES](CAPABILITIES.md)、[首席管家守則](chief-of-staff.md) |
+| 協定 | [知識核心](protocols/knowledge-core.md)、[任務生命週期](protocols/task-lifecycle.md)、[溝通](protocols/communication.md)、[排程](protocols/routine-core.md)、[權限矩陣](protocols/permission-matrix.md)、[上下班換色](protocols/work-mode.md) |
+| Bot | [Bot 設定總覽（含組織圖）](bots/README.md)、[全體排程總表](bots/ROUTINES.md)、[各 Bot 狀態檔](state/bots/README.md) |
+| 範本 | [派工交接](templates/agent-handoff.md)、[簡報執行紀錄](templates/briefing-run-record.md)、[週復盤](templates/weekly-review.md) |
+| 紀錄 | [每日工作日誌](logs/daily/) |

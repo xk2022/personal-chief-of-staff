@@ -1,5 +1,7 @@
 # Governance Core｜權限、資料隔離與公司邊界
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
 能做的範圍 ＝ 角色職責 ∩ 有效核准 ∩ 資料用途授權 ∩ 帳號與工具實際範圍 ∩ 平台實際能力。
 工具能寫不等於角色獲准寫；核准不等於已執行；交接不等於授權。已有明確授權直接沿用，不重問。
 
@@ -55,3 +57,7 @@
 
 - 規範類檔案的變更走 PR；董事長核准後才生效。
 - 發現流程問題可以提出優化建議，不自行修改正式規則。
+
+---
+
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)

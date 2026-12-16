@@ -1,5 +1,7 @@
 # Task Core｜任務狀態與驗收
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
 一般詢問不建任務，直接回答即可。需要持續追蹤或跨角色交接的交辦才建任務。
 董事長只需要知道：目前到哪、缺什麼、下一步、誰負責。
 
@@ -82,3 +84,7 @@ Received ➔ In Progress ➔ Pending Approval ➔ Done
 
 - 平台沒有防止重複派工的功能，靠流程：派工前先查每日日誌和 `state/bots/*.json`，已有同一任務就沿用。
 - 無法確認某動作是否已做時，先查原始證據，不因逾時就重做或重送。
+
+---
+
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)

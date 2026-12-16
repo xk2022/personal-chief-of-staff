@@ -1,5 +1,7 @@
 # state/bots｜既有助理狀態與排程基準
 
+[🏠 PCS 首頁](../../README.md)｜[Bot 設定總覽](../../bots/README.md)｜[全體排程](../../bots/ROUTINES.md)
+
 > **S 固定基準快照・P 相容文件候選；PCS-ARCH-005／READ_ONLY・PLAN_ONLY。** 同一路徑供審核；不是原執行證據、live 狀態或已安裝配置。原始歷史未改；本投影不表示公開歷史已清除。
 > 原始固定來源：[source](https://github.com/xk2022/personal-chief-of-staff/blob/61a9c99f279882eee8c10d3a359fbd47a526294d/state/bots/README.md)；SHA-256 `8b7154bf2f69aa6528770ceafc9102bc32de23fcc9a0c08645756184ba1fbb3f`。非必要私值只由 Owner 在 live 或受控前像核對，不要求重新公開。
 
@@ -40,3 +42,7 @@
 - [R02 執行／送達](../../protocols/routine-core.md#R02)
 - [T02 Task狀態](../../protocols/task-lifecycle.md#T02)
 - [Bot候選契約](../../runtime/grok/bot-definition.md)
+
+---
+
+[🏠 PCS 首頁](../../README.md)｜[Bot 設定總覽](../../bots/README.md)｜[全體排程](../../bots/ROUTINES.md)
