@@ -13,8 +13,9 @@
       "trigger_type": "recurring_cron",
       "schedule_label": "每日 21:30（CRON_TZ=Asia/Taipei 30 21 * * *）",
       "token_risk": "active_recurring",
-      "last_run": "2026-12-12 21:53:14 UTC+8 (succeeded)"
+      "last_run": "2026-12-15 21:53:09 UTC+8 (failed：Grok Bot 用量額度用完)",
+      "updated_at": "2026-12-16 11:48 UTC+8"
     }
   ],
-  "updated_at": "2026-12-14 11:25 UTC+8"
+  "updated_at": "2026-12-16 11:48 UTC+8"
 }
