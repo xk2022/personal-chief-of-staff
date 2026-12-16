@@ -1,5 +1,7 @@
 # Bot 設定總覽
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
+
 > 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 13:48 UTC+8
 > 全體排程請看 [ROUTINES.md](ROUTINES.md)；分流規則以 [ROUTING.md](../ROUTING.md) 為準。
 

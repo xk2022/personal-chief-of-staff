@@ -1,5 +1,7 @@
 # 全體 Bot 排程總表
 
+[⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[排程協定](../protocols/routine-core.md)
+
 > 彙整自各 Bot 的 `state/bots/*.json` routines 欄位（各 Bot 排程 CRUD 當輪自行更新）。最後彙整：2026-12-16 13:48 UTC+8
 
 | Bot | 排程 | 狀態 | 時間／觸發 | 更新 |
