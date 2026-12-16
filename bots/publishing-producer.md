@@ -1,6 +1,8 @@
 # 出版製作人
 
-> 自動快照：2026-12-16 13:25 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
+[⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
+
+> 自動快照：2026-12-16 13:48 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
 
 | 欄位 | 值 |
 |---|---|
@@ -77,3 +79,14 @@
 - 以私有 repo xk2022/personal-chief-of-staff 的 GitHub main 為準
 - 本描述與 main 衝突時以 main 為準
 - 規範變更走 PR，經董事長合併才生效
+
+## 相關文件
+
+- 工作狀態與排程紀錄：[state/bots/publishing-producer.json](../state/bots/publishing-producer.json)
+- 上層：[曜衡｜黑天使](external-angel.md)
+- 協定：[溝通](../protocols/communication.md)｜[任務生命週期](../protocols/task-lifecycle.md)｜[權限矩陣](../protocols/permission-matrix.md)｜[排程](../protocols/routine-core.md)｜[上下班換色](../protocols/work-mode.md)｜[知識核心](../protocols/knowledge-core.md)
+- 平台能力限制：[CAPABILITIES.md](../CAPABILITIES.md)
+
+---
+
+[⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)

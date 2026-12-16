@@ -1,6 +1,8 @@
 # XK 業務與需求部
 
-> 自動快照：2026-12-16 13:25 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
+[⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
+
+> 自動快照：2026-12-16 13:48 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
 
 | 欄位 | 值 |
 |---|---|
@@ -66,3 +68,14 @@
 
 - 以上為摘要，一切以 GitHub 正式文件為準（xk2022/company-brain-docs 的 02_ORGANIZATION/prompts/SALES_AGENT.md、protocols/communication.md，及 xk2022/personal-chief-of-staff）
 - 有衝突時以正式文件為準並回報總經理
+
+## 相關文件
+
+- 工作狀態與排程紀錄：[state/bots/xk-sales.json](../state/bots/xk-sales.json)
+- 上層：[XK SYSTEM 總經理](xk-gm.md)
+- 協定：[溝通](../protocols/communication.md)｜[任務生命週期](../protocols/task-lifecycle.md)｜[權限矩陣](../protocols/permission-matrix.md)｜[排程](../protocols/routine-core.md)｜[上下班換色](../protocols/work-mode.md)｜[知識核心](../protocols/knowledge-core.md)
+- 平台能力限制：[CAPABILITIES.md](../CAPABILITIES.md)
+
+---
+
+[⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
