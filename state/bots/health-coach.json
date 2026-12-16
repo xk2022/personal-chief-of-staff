@@ -14,8 +14,9 @@
       "schedule_label": "每週六 08:00（CRON_TZ=Asia/Taipei 0 8 * * 6）",
       "token_risk": "active_recurring",
       "last_run": "2026-12-12 08:04:41 UTC+8 (succeeded)",
-      "updated_at": "2026-12-16 11:48 UTC+8"
+      "updated_at": "2026-12-16 13:58 UTC+8",
+      "note": "prompt 稱呼改為「ㄚ元」（白天使 12/16 轉達）"
     }
   ],
-  "updated_at": "2026-12-16 11:48 UTC+8"
+  "updated_at": "2026-12-16 13:58 UTC+8"
 }
