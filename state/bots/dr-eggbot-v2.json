@@ -1,6 +1,6 @@
 {
   "slug": "dr-eggbot-v2",
-  "name": "dr eggbot v2",
+  "name": "顧問|dr eggbot v2",
   "zone": "獨立工具與顧問區",
   "status": "idle",
   "status_note": "日誌無進行中或待核准事項，休眠待機",
@@ -25,5 +25,5 @@
       "last_run": null
     }
   ],
-  "updated_at": "2026-12-16 11:50 UTC+8"
+  "updated_at": "2026-12-16 14:40 UTC+8"
 }
