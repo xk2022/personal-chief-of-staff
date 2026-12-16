@@ -13,7 +13,8 @@
       "trigger_type": "one_off_cron",
       "schedule_label": "2026/12/16 20:00 單次",
       "token_risk": "one_off",
-      "last_run": null
+      "last_run": null,
+      "updated_at": "2026-12-16 11:48 UTC+8"
     },
     {
       "id": "automation-1796805373478",
@@ -22,8 +23,9 @@
       "trigger_type": "one_off_cron",
       "schedule_label": "2027/01/12 20:00 單次",
       "token_risk": "one_off",
-      "last_run": null
+      "last_run": null,
+      "updated_at": "2026-12-16 11:48 UTC+8"
     }
   ],
-  "updated_at": "2026-12-14 11:25 UTC+8"
+  "updated_at": "2026-12-16 11:48 UTC+8"
 }
