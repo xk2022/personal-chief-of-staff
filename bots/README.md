@@ -17,7 +17,7 @@ flowchart TD
   COS --> W["煦安｜白天使"]
   COS --> B["曜衡｜黑天使"]
   W --> LS["恆舍｜家庭生活總管"]
-  W --> HC["韌峰｜健康教練"]
+  W --> HC["朗衡｜健康教練"]
   W --> HOME["家庭總管（白天使代管）"]
   W --> FUN["休閒規劃師（白天使代管）"]
   B --> CAR["職涯與本業經理（黑天使代管）"]
@@ -60,7 +60,7 @@ flowchart TD
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
 | [恆舍｜家庭生活總管](life-steward.md) | house／gray | idle | 1878 字 |
-| [韌峰｜健康教練](health-coach.md) | heart／gray | idle | 1874 字 |
+| [朗衡｜健康教練](health-coach.md) | heart／gray | idle | 1874 字 |
 
 尚無專屬 Bot、由白天使代管：家庭總管、休閒規劃師。
 
