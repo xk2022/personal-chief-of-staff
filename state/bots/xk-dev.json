@@ -12,9 +12,80 @@
       "state": "paused",
       "trigger_type": "recurring_cron",
       "schedule_label": "@every 15m（高頻，已暫停）",
-      "token_risk": "paused_zero",
-      "last_run": null
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-rmp-d-08-medium-01",
+      "name": "追蹤三張 Codex Cloud PR（RMP 骨架／御品園 D-08／隆通貨運 MEDIUM-01）",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 15m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-rmp-s4-01-and-logistics-s4p2-01",
+      "name": "codex-cloud-pr-rmp-s4-01-and-logistics-s4p2-01",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 15m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-littleme-uat-neon-wildcard-san",
+      "name": "codex-cloud-pr-littleme-uat-neon-wildcard-san",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 10m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-rmp-s4-02-and-logistics-s4p2-02",
+      "name": "codex-cloud-pr-rmp-s4-02-and-logistics-s4p2-02",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 15m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-rmp-s4-03",
+      "name": "codex-cloud-pr-rmp-s4-03",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 15m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-logistics-s4p2-02-rate-limit-defa",
+      "name": "codex-cloud-pr-logistics-s4p2-02-rate-limit-default",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 10m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "codex-cloud-pr-littleme-neon-pg-stat-ssl-proxy",
+      "name": "codex-cloud-pr-littleme-neon-pg-stat-ssl-proxy",
+      "state": "paused",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "@every 10m（高頻，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "little-me-pr",
+      "name": "Little Me PR 開啟追蹤",
+      "state": "enabled",
+      "trigger_type": "github_event",
+      "schedule_label": "xk2022/xk-app-littleme pr-opened（事件觸發，非輪詢）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
+    },
+    {
+      "id": "pr",
+      "name": "隆通限流修補 PR 開啟追蹤",
+      "state": "paused",
+      "trigger_type": "github_event",
+      "schedule_label": "xk2022/xk-app-logistics pr-opened（事件觸發，已暫停）",
+      "updated_at": "2026-12-16 11:52 UTC+8"
     }
   ],
-  "updated_at": "2026-12-13 15:58 UTC+8"
+  "updated_at": "2026-12-16 11:52 UTC+8"
 }
