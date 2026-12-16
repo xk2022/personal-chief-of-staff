@@ -13,7 +13,7 @@
 flowchart TD
   CEO["董事長 陳祿元"] --> COS["掌樞 Alfred｜首席私人管家"]
   CEO -.-> GB["Grok Bot"]
-  CEO -.-> EGG["dr eggbot v2"]
+  CEO -.-> EGG["顧問|dr eggbot v2"]
   COS --> W["煦安 SEREN｜白天使"]
   COS --> B["曜衡 APEX｜黑天使"]
   W --> LS["恆舍 Arthur｜家庭生活總管"]
@@ -91,4 +91,4 @@ flowchart TD
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
 | [Grok Bot](grok-bot.md) | sparkle／gray | idle | 1567 字 |
-| [dr eggbot v2](dr-eggbot-v2.md) | egg／gray | idle | 1386 字 |
+| [顧問\|dr eggbot v2](dr-eggbot-v2.md) | egg／gray | idle | 1386 字 |

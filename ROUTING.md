@@ -84,7 +84,7 @@ Bot ID 與形狀取自共用電腦上的 Bot 設定（2026-12-16）；下班專�
 | 14 | XK 維運商務部 | 待核定 | `4ac06b81-192e-4512-857c-b258bc43058a` | `gem` | `blue` | 公司 |
 | 15 | 傳產客戶獵頭專員 | 待核定 | `0396b5ea-bd4f-40a1-9466-f840cf04dc61` | `hex` | `orange` | 公司 |
 | 16 | Grok Bot | 待核定 | `3d12f08f-75d5-4feb-a6a3-ca3c5795c4e5` | `sparkle` | `cyan` | 獨立工具 |
-| 17 | dr eggbot v2 | 待核定 | `64ba7934-298e-4e51-9a71-4ea735ffae03` | `egg` | `cyan` | 獨立工具 |
+| 17 | 顧問\|dr eggbot v2 | 待核定 | `64ba7934-298e-4e51-9a71-4ea735ffae03` | `egg` | `cyan` | 獨立工具 |
 
 上班色一律 `gray`。換色做法見 [protocols/work-mode.md](protocols/work-mode.md)。
 
