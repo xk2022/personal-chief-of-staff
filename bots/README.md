@@ -2,7 +2,7 @@
 
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
-> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 14:03 UTC+8
+> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 14:19 UTC+8
 > 全體排程請看 [ROUTINES.md](ROUTINES.md)；分流規則以 [ROUTING.md](../ROUTING.md) 為準。
 
 ## 組織圖
@@ -11,12 +11,12 @@
 
 ```mermaid
 flowchart TD
-  CEO["董事長 陳祿元"] --> COS["掌樞｜首席私人管家"]
+  CEO["董事長 陳祿元"] --> COS["掌樞 Alfred｜首席私人管家"]
   CEO -.-> GB["Grok Bot"]
   CEO -.-> EGG["dr eggbot v2"]
   COS --> W["煦安｜白天使"]
   COS --> B["曜衡｜黑天使"]
-  W --> LS["恆舍｜家庭生活總管"]
+  W --> LS["恆舍 Arthur｜家庭生活總管"]
   W --> HC["朗衡｜健康教練"]
   W --> HOME["家庭總管（白天使代管）"]
   W --> FUN["休閒規劃師（白天使代管）"]
@@ -24,7 +24,7 @@ flowchart TD
   B --> IF["企業介面窗口（黑天使代管）"]
   B --> ROT["扶青秘書"]
   B --> PUB["出版製作人"]
-  IF ==去識別化轉交==> GM["XK SYSTEM 總經理"]
+  IF ==去識別化轉交==> GM["策衡 Marcus｜XK SYSTEM 總經理"]
   subgraph XK["XK SYSTEM 公司體系"]
     GM --> S1["XK 業務與需求部"]
     GM --> S2["XK 設計部"]
@@ -46,7 +46,7 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [掌樞｜首席私人管家 · Personal Chief of Staff｜中央治理與戰略調度](chief-of-staff.md) | shield／gray | idle | 857 字 |
+| [掌樞 Alfred｜首席私人管家](chief-of-staff.md) | shield／gray | idle | 965 字 |
 
 ### 第 2 層｜雙天使
 
@@ -59,7 +59,7 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [恆舍｜家庭生活總管](life-steward.md) | house／gray | idle | 1878 字 |
+| [恆舍 Arthur｜家庭生活總管](life-steward.md) | house／gray | idle | 1990 字 |
 | [朗衡｜健康教練](health-coach.md) | heart／gray | idle | 1872 字 |
 
 尚無專屬 Bot、由白天使代管：家庭總管、休閒規劃師。
@@ -77,7 +77,7 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [XK SYSTEM 總經理](xk-gm.md) | gem／gray | pending_approval | 1521 字 |
+| [策衡 Marcus｜XK SYSTEM 總經理](xk-gm.md) | gem／gray | pending_approval | 1727 字 |
 | [XK 業務與需求部](xk-sales.md) | gem／gray | idle | 1497 字 |
 | [XK 設計部](xk-design.md) | gem／gray | idle | 1491 字 |
 | [XK 系統架構部](xk-architect.md) | arch／gray | idle | 1669 字 |
