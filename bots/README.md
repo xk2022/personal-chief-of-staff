@@ -2,7 +2,7 @@
 
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
-> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 13:48 UTC+8
+> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 13:58 UTC+8
 > 全體排程請看 [ROUTINES.md](ROUTINES.md)；分流規則以 [ROUTING.md](../ROUTING.md) 為準。
 
 ## 組織圖
@@ -17,7 +17,7 @@ flowchart TD
   COS --> W["煦安｜白天使"]
   COS --> B["曜衡｜黑天使"]
   W --> LS["恆舍｜家庭生活總管"]
-  W --> HC["健康教練"]
+  W --> HC["韌峰｜健康教練"]
   W --> HOME["家庭總管（白天使代管）"]
   W --> FUN["休閒規劃師（白天使代管）"]
   B --> CAR["職涯與本業經理（黑天使代管）"]
@@ -52,15 +52,15 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [煦安｜白天使 · Internal Angel｜對內守護主管](internal-angel.md) | cloud／gray | idle | 1395 字 |
+| [煦安｜白天使 · Internal Angel｜對內守護主管](internal-angel.md) | cloud／gray | idle | 1451 字 |
 | [曜衡｜黑天使 · External Angel｜對外創造主管](external-angel.md) | hex／gray | idle | 1687 字 |
 
 ### 第 3 層｜白天使線（對內守護）
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [恆舍｜家庭生活總管](life-steward.md) | house／gray | idle | 1827 字 |
-| [健康教練](health-coach.md) | heart／gray | idle | 1816 字 |
+| [恆舍｜家庭生活總管](life-steward.md) | house／gray | idle | 1878 字 |
+| [韌峰｜健康教練](health-coach.md) | heart／gray | idle | 1874 字 |
 
 尚無專屬 Bot、由白天使代管：家庭總管、休閒規劃師。
 
