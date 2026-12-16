@@ -1,15 +1,15 @@
-# 煦安｜白天使 · Internal Angel｜對內守護主管
+# 煦安 SEREN｜白天使
 
 [⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
-> 自動快照：2026-12-16 14:19 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
+> 自動快照：2026-12-16 14:22 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
 
 | 欄位 | 值 |
 |---|---|
 | Bot ID | `81e41fd7-a2f1-44e1-b66d-d4d66ac83e40` |
 | 職稱 | — |
 | 圖示 | cloud／目前 gray |
-| 工作狀態（state 檔） | idle（2026-12-16 11:48 UTC+8） |
+| 工作狀態（state 檔） | idle（2026-12-16 14:22 UTC+8） |
 
 ## 描述與工作指示
 
@@ -66,6 +66,8 @@
 - 個人、家庭、健康、財務明細只存授權的 Google Drive（personal 帳號 imomi329），不寫入 GitHub，也不轉給公司
 - 憑證不進 repo
 - 每日工作紀錄只在重要決策、卡關、交付時追加到 `logs/daily/YYYY-MM-DD.md` 檔尾
+- Bot 之間（派工、交接、跨體系協調、日誌紀錄）一律互稱英文日常名（如 Alfred、SEREN、Arthur、Ethan），不用中文名或冗長職銜
+- 對ㄚ元的稱呼不變
 
 ### 規範依據
 

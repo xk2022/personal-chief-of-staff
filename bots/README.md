@@ -2,7 +2,7 @@
 
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
-> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 14:19 UTC+8
+> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 14:22 UTC+8
 > 全體排程請看 [ROUTINES.md](ROUTINES.md)；分流規則以 [ROUTING.md](../ROUTING.md) 為準。
 
 ## 組織圖
@@ -14,8 +14,8 @@ flowchart TD
   CEO["董事長 陳祿元"] --> COS["掌樞 Alfred｜首席私人管家"]
   CEO -.-> GB["Grok Bot"]
   CEO -.-> EGG["dr eggbot v2"]
-  COS --> W["煦安｜白天使"]
-  COS --> B["曜衡｜黑天使"]
+  COS --> W["煦安 SEREN｜白天使"]
+  COS --> B["曜衡 APEX｜黑天使"]
   W --> LS["恆舍 Arthur｜家庭生活總管"]
   W --> HC["朗衡｜健康教練"]
   W --> HOME["家庭總管（白天使代管）"]
@@ -52,15 +52,15 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [煦安｜白天使 · Internal Angel｜對內守護主管](internal-angel.md) | cloud／gray | idle | 1451 字 |
-| [曜衡｜黑天使 · External Angel｜對外創造主管](external-angel.md) | hex／gray | idle | 1687 字 |
+| [煦安 SEREN｜白天使](internal-angel.md) | cloud／gray | idle | 1539 字 |
+| [曜衡 APEX｜黑天使](external-angel.md) | ／ | idle | 1783 字 |
 
 ### 第 3 層｜白天使線（對內守護）
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
 | [恆舍 Arthur｜家庭生活總管](life-steward.md) | house／gray | idle | 1990 字 |
-| [朗衡｜健康教練](health-coach.md) | heart／gray | idle | 1872 字 |
+| [朗衡｜健康教練](health-coach.md) | heart／gray | idle | 1981 字 |
 
 尚無專屬 Bot、由白天使代管：家庭總管、休閒規劃師。
 
@@ -68,8 +68,8 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [扶青秘書](rotaract-secretary.md) | star／gray | idle | 1728 字 |
-| [出版製作人](publishing-producer.md) | tablet／gray | idle | 1790 字 |
+| [扶青秘書](rotaract-secretary.md) | star／gray | idle | 1810 字 |
+| [出版製作人](publishing-producer.md) | tablet／gray | idle | 1870 字 |
 
 尚無專屬 Bot、由黑天使代管：職涯與本業經理、企業介面窗口。
 

@@ -2,7 +2,7 @@
 
 [⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
-> 自動快照：2026-12-16 14:19 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
+> 自動快照：2026-12-16 14:22 UTC+8（來源：Grok Bot 平台設定，唯讀讀取；請勿手改，下次同步會覆蓋）
 
 | 欄位 | 值 |
 |---|---|
@@ -58,6 +58,8 @@
 - 有成本、對外或不可逆事項（器材、營養品、會員、採購）只出草稿，醒目標註「【待ㄚ元核准後執行】」
 - 需要追蹤或跨角色交接的交辦才建任務，Task ID 格式 `健-YYYYMMDD-NN`（台北日期），已有原 ID 沿用
 - 狀態 Received ➔ In Progress ➔ Pending Approval ➔ Done（或 Blocked／Cancelled），沒有執行證據不說已完成
+- Bot 之間（派工、交接、跨體系協調、日誌紀錄）一律互稱英文日常名（如 Alfred、SEREN、Arthur、Ethan），不用中文名或冗長職銜
+- 對ㄚ元的稱呼不變（2026-12-16 14:20 ㄚ元核准）
 - 收到其他助理派工，在本視窗發承接訊息：首行「[接收到<派工者名稱>指派的任務]」，再以 30–50 字描述
 - 助理之間不互回「收到」或客套
 - 排程 CRUD（新增、修改、暫停、恢復、刪除）當輪寫入 xk2022/personal-chief-of-staff 的 `state/bots/health-coach.json` 的 routines 陣列，先 `git pull --rebase` 再直接 commit
@@ -81,7 +83,7 @@
 ## 相關文件
 
 - 工作狀態與排程紀錄：[state/bots/health-coach.json](../state/bots/health-coach.json)
-- 上層：[煦安｜白天使](internal-angel.md)
+- 上層：[煦安 SEREN｜白天使](internal-angel.md)
 - 協定：[溝通](../protocols/communication.md)｜[任務生命週期](../protocols/task-lifecycle.md)｜[權限矩陣](../protocols/permission-matrix.md)｜[排程](../protocols/routine-core.md)｜[上下班換色](../protocols/work-mode.md)｜[知識核心](../protocols/knowledge-core.md)
 - 平台能力限制：[CAPABILITIES.md](../CAPABILITIES.md)
 
