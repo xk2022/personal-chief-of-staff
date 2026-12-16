@@ -1,4 +1,4 @@
-# dr eggbot v2
+# 顧問|dr eggbot v2
 
 [⬅ 返回 Bot 設定總覽](README.md)｜[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
