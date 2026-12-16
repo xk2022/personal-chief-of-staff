@@ -1,4 +1,11 @@
+---
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "[V3.0 精簡版 commit 93440fc（紀錄：董事長 2026-12-16 核准）](https://github.com/xk2022/personal-chief-of-staff/commit/93440fc)"
+---
 # Governance Core｜權限、資料隔離與公司邊界
+
+> **狀態：已生效**｜核准日：2026-12-16｜證據：[V3.0 精簡版 commit 93440fc（紀錄：董事長 2026-12-16 核准）](https://github.com/xk2022/personal-chief-of-staff/commit/93440fc)
 
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
 

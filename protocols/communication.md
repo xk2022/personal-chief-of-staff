@@ -1,6 +1,18 @@
+---
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "[V3.0 精簡版 commit 93440fc（紀錄：董事長 2026-12-16 核准）](https://github.com/xk2022/personal-chief-of-staff/commit/93440fc)"
+topic_authority: true
+authority_for: ["Bot 協作協定（全體 Bot 通用協作協定）"]
+---
 # Collaboration Core｜協作、派工與回報
 
+> **狀態：已生效**｜核准日：2026-12-16｜證據：[V3.0 精簡版 commit 93440fc（紀錄：董事長 2026-12-16 核准）](https://github.com/xk2022/personal-chief-of-staff/commit/93440fc)
+
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
+> **正文定位**：本檔是全體 Bot 通用協作協定的唯一正文（董事長 2026-12-16〈11｜Bot 協作協定與公司派工規則〉）：承接訊息格式、Bot 之間的英文日常互稱、交接格式、進度回報基本原則，以及不互回客套等精簡要求。其他文件與角色卡只放連結。
+> **分工**：XK SYSTEM 公司專屬管理規則（派工要求、部門回報 ≤10 行、派工一次給齊、內部升級路徑）的唯一正文為 CB [01_EXECUTIVE/GM_ROUTING_MANUAL.md](https://github.com/xk2022/company-brain-docs/blob/main/01_EXECUTIVE/GM_ROUTING_MANUAL.md)，本檔只放連結。兩者衝突時：通用協作格式依本檔，公司管理要求依 CB。
 
 ## 1. 稱呼與語氣
 
