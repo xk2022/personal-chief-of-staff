@@ -1,9 +1,9 @@
 {
   "slug": "internal-angel",
-  "name": "煦安｜白天使",
+  "name": "煦安 SEREN｜白天使",
   "zone": "白天使・對內守護區",
   "status": "idle",
-  "status_note": "已依董事長指示完成 profile 左右翼對稱調整；title 欄遇平台 bug（被接到 name 後面），依指示保持原狀待平台修復",
+  "status_note": "2026-12-16 依新命名格式改名為「煦安 SEREN｜白天使」，並加入 Bot 之間互稱英文日常名條款",
   "tasks": [],
   "routines": [
     {
@@ -27,5 +27,5 @@
       "updated_at": "2026-12-16T13:54:34+08:00"
     }
   ],
-  "updated_at": "2026-12-16 11:48 UTC+8"
+  "updated_at": "2026-12-16 14:22 UTC+8"
 }
