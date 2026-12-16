@@ -85,15 +85,7 @@
       "trigger_type": "github_event",
       "schedule_label": "xk2022/xk-app-logistics pr-opened（事件觸發，已暫停）",
       "updated_at": "2026-12-16 11:52 UTC+8"
-    },
-    {
-      "id": "company-brain-pr",
-      "name": "Company Brain 看板 PR 開啟追蹤",
-      "state": "enabled",
-      "trigger_type": "github_event",
-      "schedule_label": "xk2022/xk-company-brain-board pr-opened（事件觸發，非輪詢）",
-      "updated_at": "2026-12-16 12:37 UTC+8"
     }
   ],
-  "updated_at": "2026-12-16 12:37 UTC+8"
+  "updated_at": "2026-12-16 12:46 UTC+8"
 }
