@@ -57,7 +57,7 @@ Bot ID 與形狀取自共用電腦上的 Bot 設定（2026-12-16）；下班專�
 | 5 | 曜衡｜黑天使 | `eefb9d92-e1db-40ec-9f71-c7d698961281` | `crystal` | `black` | 黑天使 |
 | 6 | 扶青秘書 | `69133793-f587-40bd-bc31-8e171bbfa981` | `star` | `magenta` | 黑天使 |
 | 7 | 出版製作人 | `4b81e5dc-855d-4119-946a-4c49c16ca7ec` | `tablet` | `magenta` | 黑天使 |
-| 8 | XK SYSTEM 總經理 | `957d3c2b-7d7c-4cc0-b0c8-861dac94fd78` | `gem` | `blue` | 公司 |
+| 8 | 策衡｜XK SYSTEM 總經理（Marcus；別名：XK SYSTEM 總經理、XK 總經理） | `957d3c2b-7d7c-4cc0-b0c8-861dac94fd78` | `gem` | `blue` | 公司 |
 | 9 | XK 業務與需求部 | `3e8c9bc7-ce00-4844-9955-314ee22a363b` | `gem` | `orange` | 公司 |
 | 10 | XK 設計部 | `0ced45a6-0226-44f5-ac5b-6283bcd1f4c1` | `gem` | `blue` | 公司 |
 | 11 | XK 系統架構部 | `9e9560bf-1e0f-44ef-85ce-77af1f099e24` | `arch` | `blue` | 公司 |
