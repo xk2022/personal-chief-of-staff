@@ -14,7 +14,7 @@
       "schedule_label": "2026/12/16 20:00 單次",
       "token_risk": "one_off",
       "last_run": null,
-      "updated_at": "2026-12-16 11:48 UTC+8"
+      "updated_at": "2026-12-16T13:54:34+08:00"
     },
     {
       "id": "automation-1796805373478",
@@ -24,7 +24,7 @@
       "schedule_label": "2027/01/12 20:00 單次",
       "token_risk": "one_off",
       "last_run": null,
-      "updated_at": "2026-12-16 11:48 UTC+8"
+      "updated_at": "2026-12-16T13:54:34+08:00"
     }
   ],
   "updated_at": "2026-12-16 11:48 UTC+8"
