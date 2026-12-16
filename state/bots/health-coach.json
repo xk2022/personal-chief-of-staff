@@ -1,6 +1,6 @@
 {
   "slug": "health-coach",
-  "name": "健康教練",
+  "name": "朗衡｜健康教練（Ethan）",
   "zone": "白天使・對內守護區",
   "status": "idle",
   "status_note": "日誌無進行中或待核准事項，休眠待機",
@@ -18,5 +18,5 @@
       "note": "prompt 稱呼改為「ㄚ元」（白天使 12/16 轉達）"
     }
   ],
-  "updated_at": "2026-12-16 13:58 UTC+8"
+  "updated_at": "2026-12-16 14:02 UTC+8"
 }
