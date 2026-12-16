@@ -7,16 +7,6 @@
   "tasks": [],
   "routines": [
     {
-      "id": "automation-1796805368953",
-      "name": "親友贈送清單確認提醒",
-      "state": "enabled",
-      "trigger_type": "one_off_cron",
-      "schedule_label": "2026/12/16 20:00 單次",
-      "token_risk": "one_off",
-      "last_run": null,
-      "updated_at": "2026-12-16T13:54:34+08:00"
-    },
-    {
       "id": "automation-1796805373478",
       "name": "待產包最終確認提醒",
       "state": "enabled",
