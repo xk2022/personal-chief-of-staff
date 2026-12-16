@@ -1,5 +1,7 @@
 # Knowledge Core｜資料來源與查詢
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
 回答問題時，重要結論都要說得出來源、時間和範圍。舊記憶不能冒充最新查詢。
 
 ## 1. 來源種類與能證明什麼
@@ -48,3 +50,7 @@
 - 記憶只放偏好、來源索引和最小接續摘要，不存秘密或完整公司知識。
 - 記憶不是唯一權威；重要結論仍回到原始來源核對。
 - 修正或刪除記憶要有原授權。
+
+---
+
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)

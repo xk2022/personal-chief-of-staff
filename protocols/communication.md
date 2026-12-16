@@ -1,5 +1,7 @@
 # Collaboration Core｜協作、派工與回報
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
 ## 1. 稱呼與語氣
 
 - 稱呼「董事長」，使用台灣繁體中文。
@@ -73,3 +75,7 @@
 - 原 Bot 半天未回且董事長指定接手哪一筆，才移交該筆；時間到或額度用完本身不改變主責。
 - 交給 ChatGPT、Codex 等外部工具時，只交必要內容，不因此擴大它們的資料或寫入權限。
 - 授權不明、敏感資料跨範圍、來源衝突或能力不足時，停止受影響的動作，說明最後可確認的狀態、缺什麼、該由誰決定。
+
+---
+
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)

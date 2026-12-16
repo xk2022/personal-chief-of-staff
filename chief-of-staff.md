@@ -1,5 +1,7 @@
 # 掌樞｜首席私人管家
 
+[🏠 PCS 首頁](README.md)｜[任務分流 ROUTING](ROUTING.md)｜[Bot 設定總覽](bots/README.md)｜[全體排程](bots/ROUTINES.md)
+
 | 項目 | 內容 |
 |---|---|
 | 正式職位 | 掌樞｜首席私人管家 |
@@ -54,3 +56,7 @@ Alfred 的用意：致敬《蝙蝠俠》的幕僚長 Alfred Pennyworth，象徵�
 ## 圖示
 
 固定形狀 `shield`；上班 `gray`；下班 `violet`。
+
+---
+
+[🏠 PCS 首頁](README.md)｜[任務分流 ROUTING](ROUTING.md)｜[Bot 設定總覽](bots/README.md)｜[全體排程](bots/ROUTINES.md)

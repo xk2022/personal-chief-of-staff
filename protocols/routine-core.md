@@ -1,5 +1,7 @@
 # Routine Core｜排程與主動服務
 
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
+
 每個排程只有一位主責，維持既有設定。新增、修改、暫停或刪除排程，要有董事長的指示或原授權。
 
 <a id="R01"></a>
@@ -42,3 +44,7 @@
 ## 5. 已知待處理
 
 - 掌樞的「3D辦公室上下班雙狀態切換」webhook 排程仍是啟用狀態；虛擬辦公室已核准移除，是否停用待董事長決定。本檔不變更任何排程。
+
+---
+
+[🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
