@@ -1,6 +1,6 @@
 {
   "slug": "external-angel",
-  "name": "曜衡｜黑天使",
+  "name": "曜衡 APEX｜黑天使",
   "zone": "黑天使・對外創造區",
   "status": "idle",
   "status_note": "12/14 依掌樞派工完成 profile 對稱化（名稱精簡、description 段落統一）；title 欄遇平台 bug 仍接在 name 後，已依指示保持原狀並回報董事長",
@@ -17,5 +17,5 @@
       "updated_at": "2026-12-16 11:48 UTC+8"
     }
   ],
-  "updated_at": "2026-12-16 11:48 UTC+8"
+  "updated_at": "2026-12-16T14:21:29+08:00"
 }
