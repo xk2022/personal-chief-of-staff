@@ -1,6 +1,13 @@
 {
   "slug": "xk-gm",
-  "name": "XK SYSTEM 總經理",
+  "name": "策衡｜XK SYSTEM 總經理",
+  "nickname": "Marcus",
+  "aliases": [
+    "策衡",
+    "Marcus",
+    "XK SYSTEM 總經理",
+    "XK 總經理"
+  ],
   "zone": "XK SYSTEM 研發與商務區",
   "status": "pending_approval",
   "status_note": "5 筆客戶案草案待董事長核准或裁示（logs/daily/2026-12-12.md）",
@@ -56,5 +63,5 @@
       "last_run": null
     }
   ],
-  "updated_at": "2026-12-16T11:50:00+08:00"
+  "updated_at": "2026-12-16T14:20:00+08:00"
 }
