@@ -1,6 +1,6 @@
 # 全體 Bot 排程總表
 
-> 彙整自各 Bot 的 `state/bots/*.json` routines 欄位（各 Bot 排程 CRUD 當輪自行更新）。最後彙整：2026-12-16 13:15 UTC+8
+> 彙整自各 Bot 的 `state/bots/*.json` routines 欄位（各 Bot 排程 CRUD 當輪自行更新）。最後彙整：2026-12-16 13:25 UTC+8
 
 | Bot | 排程 | 狀態 | 時間／觸發 | 更新 |
 |---|---|---|---|---|
