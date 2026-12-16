@@ -76,7 +76,7 @@
       "state": "enabled",
       "trigger_type": "github_event",
       "schedule_label": "xk2022/xk-app-littleme pr-opened（事件觸發，非輪詢）",
-      "updated_at": "2026-12-16 11:52 UTC+8"
+      "updated_at": "2026-12-16T21:55:39+08:00"
     },
     {
       "id": "pr",
@@ -93,6 +93,14 @@
       "trigger_type": "github",
       "schedule_label": "pr-opened xk2022/xk-company-brain-board（第2張卡 feat/company-brain-real-snapshot，一次性）",
       "updated_at": "2026-12-16T13:00:40+08:00"
+    },
+    {
+      "id": "pr-2",
+      "name": "御品園頁尾簽名 PR 開啟追蹤",
+      "state": "enabled",
+      "trigger_type": "github",
+      "schedule_label": "xk2022/xk-app-yupinyuan-ordering pr-opened",
+      "updated_at": "2026-12-16T21:55:39+08:00"
     }
   ],
   "updated_at": "2026-12-16T13:00:40+08:00"
