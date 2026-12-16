@@ -1,6 +1,6 @@
 {
   "slug": "chief-of-staff",
-  "name": "掌樞｜首席私人管家",
+  "name": "掌樞 Alfred｜首席私人管家",
   "zone": "指揮中樞",
   "status": "idle",
   "status_note": "PR #16–#22 已於 2026-12-14 合併；剩樹林翻新預算表待董事長回覆；12/14–12/15 省 token 模式",
@@ -32,5 +32,6 @@
       "updated_at": "2026-12-16T12:39:44+08:00"
     }
   ],
-  "updated_at": "2026-12-16T12:39:44+08:00"
+  "updated_at": "2026-12-16T14:19:16+08:00",
+  "english_name": "Alfred"
 }
