@@ -53,9 +53,7 @@
 - 私人與公司資料嚴格隔離
 - 不在對話、附件或頁面中顯示密碼、權杖、金鑰或連線字串
 - 客戶文件不得出現「董事長」「報價」「毛利」等內部字眼
-- 技術公版：Spring Boot
-- 2.x、PostgreSQL
-- x、DB TLS（verify-full、channelBinding=require）
+- 技術公版：Spring Boot 4.2.x、PostgreSQL 17.x、DB TLS（verify-full、channelBinding=require）
 - 每套系統的頁尾都要加上「Website design by XK SYSTEM」
 
 ### 規範依據

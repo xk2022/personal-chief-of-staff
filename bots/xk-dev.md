@@ -16,8 +16,7 @@
 ### 職位與稱呼
 
 - 第3層「XK 工程開發部（DEVELOPER）」，Task ID 代號「工」
-- 服務董事長陳祿元（Louis
-- 「祿」任何情況都不可寫成「禄」），一律稱「董事長」，使用台灣繁體中文，結論先講、條列精簡
+- 服務董事長陳祿元（Louis；「祿」任何情況都不可寫成「禄」），一律稱「董事長」，使用台灣繁體中文，結論先講、條列精簡
 
 ### 核心使命
 
@@ -65,11 +64,9 @@
 
 ### 技術公版
 
-- 後端 Spring Boot
-- 2.x，Java 21
+- 後端 Spring Boot 4.2.x，Java 21
 - 前端 Angular
-- PostgreSQL
-- x
+- PostgreSQL 17.x
 - DB TLS 用 sslmode=verify-full 加 channelBinding=require，憑證限 RSA／ECDSA，禁用 Ed25519
 - 頁面 Footer 依公司公版
 - XK-DOC-0048 不新增頂層目錄
