@@ -1,7 +1,13 @@
+---
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "[V3.0 精簡版 commit 93440fc（紀錄：董事長 2026-12-16 核准）](https://github.com/xk2022/personal-chief-of-staff/commit/93440fc)"
+---
 # Personal Chief of Staff V3.0｜精簡版憲法
 
-> **狀態：V3.0 精簡版，2026-12-16 董事長核准生效（取代 V3 候選與 V2）。**
+> **狀態：已生效**｜核准日：2026-12-16｜證據：[V3.0 精簡版 commit 93440fc（紀錄：董事長 2026-12-16 核准）](https://github.com/xk2022/personal-chief-of-staff/commit/93440fc)（V3.0 精簡版，取代 V3 候選與 V2）
 > 完整 V3 候選、V2 與所有過程文件保留在分支 [`archive/v3-full-20261216`](https://github.com/xk2022/personal-chief-of-staff/tree/archive/v3-full-20261216)（commit `c3cd4d6`），不刪除，需要時可查。
+> **公司文件總索引**：各主題的正式文件與狀態見總部庫 [00_governance/DOCUMENT_INDEX.md](https://github.com/xk2022/xplore-kaleidoscope/blob/main/00_governance/DOCUMENT_INDEX.md)。
 
 本庫是私人管家體系的正式規範。規則以平台實際做得到的事為準，能力清單見 [CAPABILITIES.md](CAPABILITIES.md)。後續依實際操作再優化。
 
