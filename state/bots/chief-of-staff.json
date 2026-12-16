@@ -2,16 +2,9 @@
   "slug": "chief-of-staff",
   "name": "掌樞｜首席私人管家",
   "zone": "指揮中樞",
-  "status": "pending_approval",
+  "status": "idle",
   "status_note": "PR #16–#22 已於 2026-12-14 合併；剩樹林翻新預算表待董事長回覆；12/14–12/15 省 token 模式",
-  "tasks": [
-    {
-      "title": "樹林老家翻新預算與時程表",
-      "status": "待董事長回覆",
-      "ref": "截止 2026/12/21",
-      "updated_at": "2026-12-14 10:35 UTC+8"
-    }
-  ],
+  "tasks": [],
   "routines": [
     {
       "id": "automation-1797043525820",
@@ -21,16 +14,7 @@
       "schedule_label": "週一至五 08:00（CRON_TZ=Asia/Taipei 0 8 * * 1-5）",
       "token_risk": "active_recurring",
       "last_run": "2026-12-14 08:27 UTC+8（成功，已送出）"
-    },
-    {
-      "id": "3d",
-      "name": "3D辦公室上下班雙狀態切換",
-      "state": "enabled",
-      "trigger_type": "webhook",
-      "schedule_label": "Webhook（頁面按鈕觸發）",
-      "token_risk": "idle_zero",
-      "last_run": null
     }
   ],
-  "updated_at": "2026-12-14 11:10 UTC+8"
+  "updated_at": "2026-12-16 11:42 UTC+8"
 }
