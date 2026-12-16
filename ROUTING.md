@@ -44,29 +44,47 @@
 黑天使 ➔ 企業介面窗口（去識別化） ➔ XK SYSTEM 總經理（去重、編號、立案、派工）。
 細節見 [protocols/permission-matrix.md](protocols/permission-matrix.md#公司邊界)。
 
+## 角色命名規範
+
+- 核定：2026-12-16 14:18 董事長核准全體系 Bot 命名格式升級。
+- 平台顯示名稱（name）格式：`<中文名> <英文名>｜<正式職位>`，先中文名、半形空格、再英文名。沒有英文名者維持 `<中文名>｜<正式職位>`。
+- 對董事長的稱呼不變：稱「董事長」；白天使線稱「ㄚ元」，見 [protocols/communication.md](protocols/communication.md)。
+- Bot 之間互稱：派工、交接、跨體系協調與日誌紀錄一律用英文日常稱呼，不用中文名或冗長職銜，見 [protocols/communication.md](protocols/communication.md) 第 1 節。
+- 健康教練與其餘部門：待董事長核定名字後依同格式套用。
+
+| Bot | 平台顯示名稱 | 英文互稱 | 狀態 |
+|---|---|---|---|
+| 首席私人管家 | 掌樞 Alfred｜首席私人管家 | Alfred | 已定案 |
+| 家庭生活總管 | 恆舍 Arthur｜家庭生活總管 | Arthur | 已定案 |
+| XK SYSTEM 總經理 | 策衡 Marcus｜XK SYSTEM 總經理 | Marcus | 已定案 |
+| 白天使 | 煦安｜白天使（維持原格式） | SEREN | 顯示名稱不變 |
+| 黑天使 | 曜衡｜黑天使（維持原格式） | APEX | 顯示名稱不變 |
+| 健康教練 | 朗衡｜健康教練 | Ethan | 待董事長核定是否套用格式 |
+| 其餘部門 | 現行名稱 | 待核定 | 待董事長核定 |
+
 ## 17 個現有 Bot
 
 Bot ID 與形狀取自共用電腦上的 Bot 設定（2026-12-16）；下班專色依 v0.7 登記。
 
-| # | Bot | Bot ID | 固定形狀 | 下班專色 | 體系 |
-|---|---|---|---|---|---|
-| 1 | 掌樞｜首席私人管家 | `9b704671-8739-45b3-b82b-6c9a6f3e0007` | `shield` | `violet` | 指揮中樞 |
-| 2 | 煦安｜白天使 | `81e41fd7-a2f1-44e1-b66d-d4d66ac83e40` | `cloud` | `cyan` | 白天使 |
-| 3 | 家庭生活總管 | `3247b0c8-17aa-4ed2-889c-0494d9a6a5a9` | `house` | `orange` | 白天使 |
-| 4 | 朗衡｜健康教練 | `98f1d03f-ac76-4654-a86f-3b6b067284f0` | `heart` | `green` | 白天使 |
-| 5 | 曜衡｜黑天使 | `eefb9d92-e1db-40ec-9f71-c7d698961281` | `crystal` | `black` | 黑天使 |
-| 6 | 扶青秘書 | `69133793-f587-40bd-bc31-8e171bbfa981` | `star` | `magenta` | 黑天使 |
-| 7 | 出版製作人 | `4b81e5dc-855d-4119-946a-4c49c16ca7ec` | `tablet` | `magenta` | 黑天使 |
-| 8 | XK SYSTEM 總經理 | `957d3c2b-7d7c-4cc0-b0c8-861dac94fd78` | `gem` | `blue` | 公司 |
-| 9 | XK 業務與需求部 | `3e8c9bc7-ce00-4844-9955-314ee22a363b` | `gem` | `orange` | 公司 |
-| 10 | XK 設計部 | `0ced45a6-0226-44f5-ac5b-6283bcd1f4c1` | `gem` | `blue` | 公司 |
-| 11 | XK 系統架構部 | `9e9560bf-1e0f-44ef-85ce-77af1f099e24` | `arch` | `blue` | 公司 |
-| 12 | XK 工程開發部 | `2d2173be-2cd9-4ec9-ac04-df86229e1e55` | `hex` | `cyan` | 公司 |
-| 13 | XK 品保與資安部 | `12774b70-953c-4285-9d7a-0e491bd05306` | `shield` | `cyan` | 公司 |
-| 14 | XK 維運商務部 | `4ac06b81-192e-4512-857c-b258bc43058a` | `gem` | `blue` | 公司 |
-| 15 | 傳產客戶獵頭專員 | `0396b5ea-bd4f-40a1-9466-f840cf04dc61` | `hex` | `orange` | 公司 |
-| 16 | Grok Bot | `3d12f08f-75d5-4feb-a6a3-ca3c5795c4e5` | `sparkle` | `cyan` | 獨立工具 |
-| 17 | dr eggbot v2 | `64ba7934-298e-4e51-9a71-4ea735ffae03` | `egg` | `cyan` | 獨立工具 |
+| # | Bot（平台顯示名稱） | 英文互稱 | Bot ID | 固定形狀 | 下班專色 | 體系 |
+|---|---|---|---|---|---|---|
+| 1 | 掌樞 Alfred｜首席私人管家 | Alfred | `9b704671-8739-45b3-b82b-6c9a6f3e0007` | `shield` | `violet` | 指揮中樞 |
+| 2 | 煦安｜白天使 | SEREN | `81e41fd7-a2f1-44e1-b66d-d4d66ac83e40` | `cloud` | `cyan` | 白天使 |
+| 3 | 恆舍 Arthur｜家庭生活總管 | Arthur | `3247b0c8-17aa-4ed2-889c-0494d9a6a5a9` | `house` | `orange` | 白天使 |
+| 4 | 朗衡｜健康教練 | Ethan（待格式升級） | `98f1d03f-ac76-4654-a86f-3b6b067284f0` | `heart` | `green` | 白天使 |
+| 5 | 曜衡｜黑天使 | APEX | `eefb9d92-e1db-40ec-9f71-c7d698961281` | `crystal` | `black` | 黑天使 |
+| 6 | 扶青秘書 | 待核定 | `69133793-f587-40bd-bc31-8e171bbfa981` | `star` | `magenta` | 黑天使 |
+| 7 | 出版製作人 | 待核定 | `4b81e5dc-855d-4119-946a-4c49c16ca7ec` | `tablet` | `magenta` | 黑天使 |
+| 8 | 策衡 Marcus｜XK SYSTEM 總經理 | Marcus | `957d3c2b-7d7c-4cc0-b0c8-861dac94fd78` | `gem` | `blue` | 公司 |
+| 9 | XK 業務與需求部 | 待核定 | `3e8c9bc7-ce00-4844-9955-314ee22a363b` | `gem` | `orange` | 公司 |
+| 10 | XK 設計部 | 待核定 | `0ced45a6-0226-44f5-ac5b-6283bcd1f4c1` | `gem` | `blue` | 公司 |
+| 11 | XK 系統架構部 | 待核定 | `9e9560bf-1e0f-44ef-85ce-77af1f099e24` | `arch` | `blue` | 公司 |
+| 12 | XK 工程開發部 | 待核定 | `2d2173be-2cd9-4ec9-ac04-df86229e1e55` | `hex` | `cyan` | 公司 |
+| 13 | XK 品保與資安部 | 待核定 | `12774b70-953c-4285-9d7a-0e491bd05306` | `shield` | `cyan` | 公司 |
+| 14 | XK 維運商務部 | 待核定 | `4ac06b81-192e-4512-857c-b258bc43058a` | `gem` | `blue` | 公司 |
+| 15 | 傳產客戶獵頭專員 | 待核定 | `0396b5ea-bd4f-40a1-9466-f840cf04dc61` | `hex` | `orange` | 公司 |
+| 16 | Grok Bot | 待核定 | `3d12f08f-75d5-4feb-a6a3-ca3c5795c4e5` | `sparkle` | `cyan` | 獨立工具 |
+| 17 | dr eggbot v2 | 待核定 | `64ba7934-298e-4e51-9a71-4ea735ffae03` | `egg` | `cyan` | 獨立工具 |
 
 上班色一律 `gray`。換色做法見 [protocols/work-mode.md](protocols/work-mode.md)。
 
