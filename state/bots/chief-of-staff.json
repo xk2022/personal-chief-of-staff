@@ -14,7 +14,15 @@
       "schedule_label": "週一至五 08:00（CRON_TZ=Asia/Taipei 0 8 * * 1-5）",
       "token_risk": "active_recurring",
       "last_run": "2026-12-14 08:27 UTC+8（成功，已送出）"
+    },
+    {
+      "id": "bot-github",
+      "name": "每週一 Bot 設定同步到 GitHub",
+      "state": "enabled",
+      "trigger_type": "recurring_cron",
+      "schedule_label": "每週一 09:00（CRON_TZ=Asia/Taipei 0 9 * * 1）",
+      "updated_at": "2026-12-16 11:49 UTC+8"
     }
   ],
-  "updated_at": "2026-12-16 11:42 UTC+8"
+  "updated_at": "2026-12-16 11:49 UTC+8"
 }
