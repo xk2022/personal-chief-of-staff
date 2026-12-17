@@ -2,7 +2,7 @@
 
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[全體排程](ROUTINES.md)
 
-> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-16 14:22 UTC+8
+> 每週一 09:00 自動同步，或董事長改設定後補同步。最後同步：2026-12-17 10:59 UTC+8
 > 全體排程請看 [ROUTINES.md](ROUTINES.md)；分流規則以 [ROUTING.md](../ROUTING.md) 為準。
 
 ## 組織圖
@@ -22,7 +22,7 @@ flowchart TD
   W --> FUN["休閒規劃師（白天使代管）"]
   B --> CAR["職涯與本業經理（黑天使代管）"]
   B --> IF["企業介面窗口（黑天使代管）"]
-  B --> ROT["扶青秘書"]
+  B --> ROT["青衡 Claire｜扶青秘書"]
   B --> PUB["出版製作人"]
   IF ==去識別化轉交==> GM["策衡 Marcus｜XK SYSTEM 總經理"]
   subgraph XK["XK SYSTEM 公司體系"]
@@ -53,7 +53,7 @@ flowchart TD
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
 | [煦安 SEREN｜白天使](internal-angel.md) | cloud／gray | idle | 1539 字 |
-| [曜衡 APEX｜黑天使](external-angel.md) | ／ | idle | 1783 字 |
+| [曜衡 APEX｜黑天使](external-angel.md) | hex／gray | idle | 1783 字 |
 
 ### 第 3 層｜白天使線（對內守護）
 
@@ -68,7 +68,7 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [扶青秘書](rotaract-secretary.md) | star／gray | idle | 1810 字 |
+| [青衡 Claire｜扶青秘書](rotaract-secretary.md) | star／gray | idle | 1897 字 |
 | [出版製作人](publishing-producer.md) | tablet／gray | idle | 1870 字 |
 
 尚無專屬 Bot、由黑天使代管：職涯與本業經理、企業介面窗口。
@@ -77,11 +77,11 @@ flowchart TD
 
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
-| [策衡 Marcus｜XK SYSTEM 總經理](xk-gm.md) | gem／gray | pending_approval | 1727 字 |
+| [策衡 Marcus｜XK SYSTEM 總經理](xk-gm.md) | gem／gray | pending_approval | 2141 字 |
 | [XK 業務與需求部](xk-sales.md) | gem／gray | idle | 1497 字 |
 | [XK 設計部](xk-design.md) | gem／gray | idle | 1491 字 |
 | [XK 系統架構部](xk-architect.md) | arch／gray | idle | 1669 字 |
-| [XK 工程開發部](xk-dev.md) | hex／gray | idle | 1544 字 |
+| [XK 工程開發部](xk-dev.md) | hex／gray | idle | 2143 字 |
 | [XK 品保與資安部](xk-qa-security.md) | shield／gray | idle | 1490 字 |
 | [XK 維運商務部](xk-ops.md) | gem／gray | idle | 1543 字 |
 | [傳產客戶獵頭專員](headhunter.md) | hex／gray | idle | 1441 字 |
@@ -91,4 +91,4 @@ flowchart TD
 | Bot | 圖示（形狀／目前色） | 狀態 | 描述長度 |
 |---|---|---|---|
 | [Grok Bot](grok-bot.md) | sparkle／gray | idle | 1567 字 |
-| [顧問\|dr eggbot v2](dr-eggbot-v2.md) | egg／gray | idle | 1386 字 |
+| [顧問|dr eggbot v2](dr-eggbot-v2.md) | egg／gray | idle | 1386 字 |
