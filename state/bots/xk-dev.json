@@ -97,10 +97,10 @@
     {
       "id": "xk-adm-pr",
       "name": "xk-adm 頁尾簽名 PR 開啟追蹤",
-      "state": "enabled",
+      "state": "deleted",
       "trigger_type": "github",
       "schedule_label": "xk2022/xk-adm pr-opened",
-      "updated_at": "2026-12-16T21:56:53+08:00"
+      "updated_at": "2026-12-17T13:04:00+08:00"
     },
     {
       "id": "xk-foundation-identity-pr",
