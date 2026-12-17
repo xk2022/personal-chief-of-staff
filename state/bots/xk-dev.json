@@ -108,7 +108,7 @@
       "state": "enabled",
       "trigger_type": "github pr-opened",
       "schedule_label": "xk2022/xk-foundation-identity PR 開啟時",
-      "updated_at": "2026-12-16T22:02:00+08:00"
+      "updated_at": "2026-12-17T08:55:07+08:00"
     }
   ],
   "updated_at": "2026-12-16T22:09:00+08:00"
