@@ -95,14 +95,6 @@
       "updated_at": "2026-12-16T13:00:40+08:00"
     },
     {
-      "id": "xk-foundation-identity-pr",
-      "name": "xk-foundation-identity PR 開啟追蹤",
-      "state": "enabled",
-      "trigger_type": "github pr-opened",
-      "schedule_label": "xk2022/xk-foundation-identity PR 開啟時",
-      "updated_at": "2026-12-17T13:38:00+08:00"
-    },
-    {
       "id": "ops-template-pr-1",
       "name": "ops-template PR #1 新推送追蹤",
       "state": "deleted",
@@ -135,5 +127,5 @@
       "updated_at": "2026-12-17T13:37:00+08:00"
     }
   ],
-  "updated_at": "2026-12-17T11:34:58+08:00"
+  "updated_at": "2026-12-17T13:47:32+08:00"
 }
