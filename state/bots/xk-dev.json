@@ -95,14 +95,6 @@
       "updated_at": "2026-12-16T13:00:40+08:00"
     },
     {
-      "id": "xk-adm-pr",
-      "name": "xk-adm 頁尾簽名 PR 開啟追蹤",
-      "state": "deleted",
-      "trigger_type": "github",
-      "schedule_label": "xk2022/xk-adm pr-opened",
-      "updated_at": "2026-12-17T13:04:00+08:00"
-    },
-    {
       "id": "xk-foundation-identity-pr",
       "name": "xk-foundation-identity PR 開啟追蹤",
       "state": "enabled",
@@ -125,6 +117,22 @@
       "trigger_type": "github",
       "schedule_label": "xk2022/xk-foundation-identity PR #9 pr-pushed/merged/closed（結案自刪）",
       "updated_at": "2026-12-17T13:12:00+08:00"
+    },
+    {
+      "id": "xk-adm-pr",
+      "name": "xk-adm 頁尾全畫面 PR 開啟追蹤",
+      "state": "enabled",
+      "trigger_type": "github",
+      "schedule_label": "GitHub pr-opened",
+      "updated_at": "2026-12-17T13:37:00+08:00"
+    },
+    {
+      "id": "ops-template-pr",
+      "name": "ops-template 資安修正 PR 開啟追蹤",
+      "state": "enabled",
+      "trigger_type": "github",
+      "schedule_label": "GitHub pr-opened",
+      "updated_at": "2026-12-17T13:37:00+08:00"
     }
   ],
   "updated_at": "2026-12-17T11:34:58+08:00"
