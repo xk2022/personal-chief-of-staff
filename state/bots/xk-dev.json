@@ -109,14 +109,6 @@
       "trigger_type": "github pr-opened",
       "schedule_label": "xk2022/xk-foundation-identity PR 開啟時",
       "updated_at": "2026-12-17T08:55:07+08:00"
-    },
-    {
-      "id": "identity-pr-7-sec-03",
-      "name": "identity PR #7 SEC-03 推送複驗",
-      "state": "enabled",
-      "trigger_type": "github",
-      "schedule_label": "identity PR #7 推送／合併／關閉時",
-      "updated_at": "2026-12-17T11:34:58+08:00"
     }
   ],
   "updated_at": "2026-12-17T11:34:58+08:00"
