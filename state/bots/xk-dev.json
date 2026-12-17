@@ -117,15 +117,7 @@
       "trigger_type": "github",
       "schedule_label": "GitHub pr-opened",
       "updated_at": "2026-12-17T13:37:00+08:00"
-    },
-    {
-      "id": "core-p0-12-pr",
-      "name": "core P0-12 鎖檔 PR 開啟追蹤",
-      "state": "enabled",
-      "trigger_type": "github",
-      "schedule_label": "pr-opened xk2022/xk-foundation-core（doc/XKS-2026-0009-core-p0-12-lock）",
-      "updated_at": "2026-12-17T14:06:49+08:00"
     }
   ],
-  "updated_at": "2026-12-17T14:06:49+08:00"
+  "updated_at": "2026-12-17T14:18:31+08:00"
 }
