@@ -91,6 +91,45 @@ authority_for: ["Bot 協作協定（全體 Bot 通用協作協定）"]
 - 交給 ChatGPT、Codex 等外部工具時，只交必要內容，不因此擴大它們的資料或寫入權限。
 - 授權不明、敏感資料跨範圍、來源衝突或能力不足時，停止受影響的動作，說明最後可確認的狀態、缺什麼、該由誰決定。
 
+## 9. Git 提交身分
+
+- 核定：2026-12-17 10:43（台北時間）董事長決定。
+- 適用範圍：所有 Bot 提交的任何 repo，不限本 repo。
+  - 公司 Bot 由 Marcus 轉達。
+  - 公司 repo 的規範由公司自行決定；本節只是私人體系規則與轉達依據。
+- 每筆提交使用的身分：
+  - `user.name`：`<英文日常名>_GROK`，例如 `Alfred_GROK`、`SEREN_GROK`。
+  - `user.email`：`90815560+xk2022@users.noreply.github.com`。
+    - 只有這個信箱會把提交連到 xk2022 的 GitHub 帳號。
+    - 一律不用真實信箱（Gmail、本業或公司信箱等）。
+- 提交說明最後一行加 trailer：`Bot-Id: <該 Bot 的 Grok Bot id>`。
+- 不永久修改共用電腦的 git 設定，每次提交時個別指定身分：
+  - `git -c user.name=Alfred_GROK -c user.email=90815560+xk2022@users.noreply.github.com commit -m "..." -m "Bot-Id: 9b704671-8739-45b3-b82b-6c9a6f3e0007"`
+- 尚無核定英文名的 Bot，提交前先經所屬指揮鏈詢問董事長；不得自行取名。
+- 已存在的舊提交紀錄不改寫。
+
+| Bot | 英文日常名 | user.name | Bot-Id | 狀態 |
+|---|---|---|---|---|
+| 掌樞｜首席私人管家 | Alfred | `Alfred_GROK` | `9b704671-8739-45b3-b82b-6c9a6f3e0007` | 可用 |
+| 煦安｜白天使 | SEREN | `SEREN_GROK` | `81e41fd7-a2f1-44e1-b66d-d4d66ac83e40` | 可用 |
+| 曜衡｜黑天使 | APEX | `APEX_GROK` | `eefb9d92-e1db-40ec-9f71-c7d698961281` | 可用 |
+| 恆舍｜家庭生活總管 | Arthur | `Arthur_GROK` | `3247b0c8-17aa-4ed2-889c-0494d9a6a5a9` | 可用 |
+| 策衡｜XK SYSTEM 總經理 | Marcus | `Marcus_GROK` | `957d3c2b-7d7c-4cc0-b0c8-861dac94fd78` | 可用 |
+| 朗衡｜健康教練 | Ethan | `Ethan_GROK` | `98f1d03f-ac76-4654-a86f-3b6b067284f0` | 可用（英文名已定；顯示名稱格式待核定） |
+| 青衡｜扶青秘書 | Claire | `Claire_GROK` | `69133793-f587-40bd-bc31-8e171bbfa981` | 可用（2026-12-17 核定） |
+| 出版製作人 | — | — | `4b81e5dc-855d-4119-946a-4c49c16ca7ec` | 尚無英文名，提交前先問董事長 |
+| Grok Bot | — | — | `3d12f08f-75d5-4feb-a6a3-ca3c5795c4e5` | 尚無英文名，提交前先問董事長 |
+| 顧問\|dr eggbot v2 | — | — | `64ba7934-298e-4e51-9a71-4ea735ffae03` | 尚無英文名，提交前先問董事長 |
+| 傳產客戶獵頭專員 | — | — | `0396b5ea-bd4f-40a1-9466-f840cf04dc61` | 尚無英文名，提交前先問董事長 |
+| XK 系統架構部 | — | — | `9e9560bf-1e0f-44ef-85ce-77af1f099e24` | 尚無英文名，提交前先問董事長 |
+| XK 設計部 | — | — | `0ced45a6-0226-44f5-ac5b-6283bcd1f4c1` | 尚無英文名，提交前先問董事長 |
+| XK 工程開發部 | — | — | `2d2173be-2cd9-4ec9-ac04-df86229e1e55` | 尚無英文名，提交前先問董事長 |
+| XK 品保與資安部 | — | — | `12774b70-953c-4285-9d7a-0e491bd05306` | 尚無英文名，提交前先問董事長 |
+| XK 業務與需求部 | — | — | `3e8c9bc7-ce00-4844-9955-314ee22a363b` | 尚無英文名，提交前先問董事長 |
+| XK 維運商務部 | — | — | `4ac06b81-192e-4512-857c-b258bc43058a` | 尚無英文名，提交前先問董事長 |
+
+- 英文名以 [ROUTING.md](../ROUTING.md) 的英文互稱與董事長後續核定為準；董事長核定新英文名後，依同格式套用。
+
 ---
 
 [🏠 PCS 首頁](../README.md)｜[任務分流 ROUTING](../ROUTING.md)｜[Bot 設定總覽](../bots/README.md)｜[全體排程](../bots/ROUTINES.md)
