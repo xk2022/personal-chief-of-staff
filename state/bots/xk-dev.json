@@ -113,10 +113,10 @@
     {
       "id": "ops-template-pr-1",
       "name": "ops-template PR #1 新推送追蹤",
-      "state": "enabled",
+      "state": "deleted",
       "trigger_type": "github",
       "schedule_label": "xk2022/xk-ops-template PR #1 pr-pushed/merged/closed（結案自刪）",
-      "updated_at": "2026-12-17T13:02:00+08:00"
+      "updated_at": "2026-12-17T13:11:00+08:00"
     },
     {
       "id": "identity-pr-9",
