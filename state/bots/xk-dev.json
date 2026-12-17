@@ -111,13 +111,13 @@
       "updated_at": "2026-12-17T08:55:07+08:00"
     },
     {
-      "id": "identity-pr-6-i2",
-      "name": "identity PR #6 I2 推送複驗",
-      "state": "active",
+      "id": "identity-pr-7-sec-03",
+      "name": "identity PR #7 SEC-03 推送複驗",
+      "state": "enabled",
       "trigger_type": "github",
-      "schedule_label": "PR #6 pr-pushed／merged／closed（結案自動刪除）",
-      "updated_at": "2026-12-17T10:57:07+08:00"
+      "schedule_label": "identity PR #7 推送／合併／關閉時",
+      "updated_at": "2026-12-17T11:34:58+08:00"
     }
   ],
-  "updated_at": "2026-12-17T10:57:07+08:00"
+  "updated_at": "2026-12-17T11:34:58+08:00"
 }
