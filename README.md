@@ -9,6 +9,7 @@
 | 資料夾 | 內容 |
 |---|---|
 | [`constitution/`](constitution/) | V4.0 個人側憲法 [`constitution.md`](constitution/constitution.md)、Alfred V4.0 守則 [`alfred-v4.md`](constitution/alfred-v4.md) |
+| [`constitution/gemini-steward-v4.md`](constitution/gemini-steward-v4.md) | Gemini 首席管家 V4.0 的私人幕僚協作、公司需求轉譯與回報界線 |
 | [`knowledge/`](knowledge/) | 長期知識：[`rotaract/`](knowledge/rotaract/) 扶青社團、[`publishing/`](knowledge/publishing/) 個人出版、[`health_life/`](knowledge/health_life/) 健康與生活 |
 | [`archive/v3_legacy/`](archive/v3_legacy/) | 已廢除的 V3.0 內容，僅供備查，任何 AI 讀取本庫時完全忽略 |
 
